@@ -1,0 +1,7 @@
+# Anaconda
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anaconda/Anaconda.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,anaconda.cloud
+DOMAIN-SUFFIX,anaconda.com
+DOMAIN-SUFFIX,anaconda.org
+DOMAIN-SUFFIX,conda.io

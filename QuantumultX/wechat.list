@@ -1,0 +1,24 @@
+# Wechat
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Wechat.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,qlogo.cn,PROXY
+HOST-SUFFIX,qpic.cn,PROXY
+HOST-SUFFIX,servicewechat.com,PROXY
+HOST-SUFFIX,tenpay.com,PROXY
+HOST-SUFFIX,wechat.com,PROXY
+HOST-SUFFIX,wechatlegal.net,PROXY
+HOST-SUFFIX,wechatpay.com,PROXY
+HOST-SUFFIX,weixin.com,PROXY
+HOST-SUFFIX,weixin.qq.com,PROXY
+HOST-SUFFIX,weixinbridge.com,PROXY
+HOST-SUFFIX,weixinsxy.com,PROXY
+HOST-SUFFIX,wxapp.tc.qq.com,PROXY
+IP-CIDR,101.32.104.4/32,PROXY
+IP-CIDR,101.32.104.41/32,PROXY
+IP-CIDR,101.32.104.56/32,PROXY
+IP-CIDR,101.32.118.25/32,PROXY
+IP-CIDR,101.32.133.16/32,PROXY
+IP-CIDR,101.32.133.53/32,PROXY
+IP-CIDR,101.32.133.209/32,PROXY
+IP-CIDR,129.226.3.47/32,PROXY
+IP-CIDR,129.226.107.244/32,PROXY

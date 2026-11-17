@@ -1,0 +1,10 @@
+# Origin
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Origin.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cloudsync-prod.s3.amazonaws.com,PROXY
+HOST-SUFFIX,ea.com,PROXY
+HOST-SUFFIX,eaasserts-a.akamaihd.net,PROXY
+HOST-SUFFIX,origin-a.akamaihd.net,PROXY
+HOST-SUFFIX,origin.com,PROXY
+HOST-SUFFIX,originasserts.akamaized.net,PROXY
+HOST-SUFFIX,rtm.tnt-ea.com,PROXY

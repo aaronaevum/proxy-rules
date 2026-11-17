@@ -1,0 +1,5 @@
+# AirChina
+# Source: blackmatrix7/ios_rule_script rule/Loon/AirChina/AirChina.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,airchina.com.cn
+DOMAIN-SUFFIX,airchinacargo.com

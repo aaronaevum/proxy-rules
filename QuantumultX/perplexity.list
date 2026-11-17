@@ -1,0 +1,8 @@
+# Perplexity
+# Source: VPSDance/ai-proxy-rules — rules/loon/perplexity.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,ppl-ai-file-upload.s3.amazonaws.com,PROXY
+HOST,pplx-res.cloudinary.com,PROXY
+HOST-SUFFIX,perplexity.ai,PROXY
+HOST-SUFFIX,perplexity.com,PROXY
+HOST-SUFFIX,pplx.ai,PROXY

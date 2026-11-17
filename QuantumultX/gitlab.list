@@ -1,0 +1,9 @@
+# GitLab
+# Source: blackmatrix7/ios_rule_script rule/Loon/GitLab/GitLab.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com,PROXY
+HOST-SUFFIX,gitlab-static.net,PROXY
+HOST-SUFFIX,gitlab.com,PROXY
+HOST-SUFFIX,gitlab.net,PROXY
+HOST-SUFFIX,gitter-static.net,PROXY
+HOST-SUFFIX,gitter.im,PROXY

@@ -1,0 +1,7 @@
+# CGB
+# Source: blackmatrix7/ios_rule_script rule/Loon/CGB/CGB.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,95508.com,PROXY
+HOST-SUFFIX,cgbchina.cn,PROXY
+HOST-SUFFIX,cgbchina.com.cn,PROXY
+HOST-SUFFIX,gdb.com.cn,PROXY

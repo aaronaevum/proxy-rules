@@ -1,0 +1,15 @@
+# Tesla
+# Source: blackmatrix7/ios_rule_script rule/Loon/Tesla/Tesla.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,solarcity.com,PROXY
+HOST-SUFFIX,tesla-cdn.thron.cn,PROXY
+HOST-SUFFIX,tesla-cdn.thron.com,PROXY
+HOST-SUFFIX,tesla.com,PROXY
+HOST-SUFFIX,tesla.com.cn,PROXY
+HOST-SUFFIX,tesla.services,PROXY
+HOST-SUFFIX,teslaenergy.services,PROXY
+HOST-SUFFIX,teslamotors.cn,PROXY
+HOST-SUFFIX,teslamotors.com,PROXY
+HOST-SUFFIX,teslamotors.com.cn,PROXY
+HOST-SUFFIX,teslazta.net,PROXY
+HOST-SUFFIX,ts.la,PROXY

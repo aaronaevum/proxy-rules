@@ -1,0 +1,22 @@
+# Bilibili
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Bilibili.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,acg.tv,PROXY
+HOST-SUFFIX,acgvideo.com,PROXY
+HOST-SUFFIX,b23.tv,PROXY
+HOST-SUFFIX,bigfun.cn,PROXY
+HOST-SUFFIX,bigfunapp.cn,PROXY
+HOST-SUFFIX,biliapi.com,PROXY
+HOST-SUFFIX,biliapi.net,PROXY
+HOST-SUFFIX,bilibili.co,PROXY
+HOST-SUFFIX,bilibili.com,PROXY
+HOST-SUFFIX,bilibili.tv,PROXY
+HOST-SUFFIX,biligame.com,PROXY
+HOST-SUFFIX,biligame.net,PROXY
+HOST-SUFFIX,biliintl.co,PROXY
+HOST-SUFFIX,bilivideo.cn,PROXY
+HOST-SUFFIX,bilivideo.com,PROXY
+HOST-SUFFIX,hdslb.com,PROXY
+HOST-SUFFIX,im9.com,PROXY
+HOST-SUFFIX,smtcdns.net,PROXY
+HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net,PROXY

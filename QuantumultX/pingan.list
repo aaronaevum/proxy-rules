@@ -1,0 +1,30 @@
+# PingAn
+# Source: blackmatrix7/ios_rule_script rule/Loon/PingAn/PingAn.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,1010-0000.com,PROXY
+HOST-SUFFIX,18ebank.com,PROXY
+HOST-SUFFIX,1qianbao.cn,PROXY
+HOST-SUFFIX,1qianbao.com,PROXY
+HOST-SUFFIX,1qianbao.com.cn,PROXY
+HOST-SUFFIX,1qianbao.net,PROXY
+HOST-SUFFIX,4008000000.com,PROXY
+HOST-SUFFIX,4008824365.com,PROXY
+HOST-SUFFIX,4008880999.cn,PROXY
+HOST-SUFFIX,4008880999.com,PROXY
+HOST-SUFFIX,4008880999.net,PROXY
+HOST-SUFFIX,eka.cn,PROXY
+HOST-SUFFIX,ekapay.cn,PROXY
+HOST-SUFFIX,mingyuanfund.com,PROXY
+HOST-SUFFIX,olatop.cn,PROXY
+HOST-SUFFIX,olatop.com,PROXY
+HOST-SUFFIX,olatop.net,PROXY
+HOST-SUFFIX,pingan.com,PROXY
+HOST-SUFFIX,pingan.com.cn,PROXY
+HOST-SUFFIX,pingan.com.hk,PROXY
+HOST-SUFFIX,pinganonline.com.cn,PROXY
+HOST-SUFFIX,pinganventures.com,PROXY
+HOST-SUFFIX,yiqianbao.com.cn,PROXY
+HOST-SUFFIX,yiqianbao.net,PROXY
+HOST-SUFFIX,yqb.com,PROXY
+HOST-SUFFIX,yqbimg.com,PROXY
+HOST-SUFFIX,yqbimg.net,PROXY

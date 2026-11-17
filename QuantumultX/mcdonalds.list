@@ -1,0 +1,28 @@
+# McDonalds
+# Source: blackmatrix7/ios_rule_script rule/Loon/McDonalds/McDonalds.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,4008-517-517.cn,PROXY
+HOST-SUFFIX,aboutmcdonalds.com,PROXY
+HOST-SUFFIX,happymeal.co.nz,PROXY
+HOST-SUFFIX,happymeal.com.au,PROXY
+HOST-SUFFIX,mcd.com,PROXY
+HOST-SUFFIX,mcdelivery.co.id,PROXY
+HOST-SUFFIX,mcdelivery.co.kr,PROXY
+HOST-SUFFIX,mcdelivery.com.au,PROXY
+HOST-SUFFIX,mcdelivery.com.my,PROXY
+HOST-SUFFIX,mcdelivery.com.sg,PROXY
+HOST-SUFFIX,mcdelivery.com.tw,PROXY
+HOST-SUFFIX,mcdindonesia.com,PROXY
+HOST-SUFFIX,mcdonalds.ca,PROXY
+HOST-SUFFIX,mcdonalds.co.uk,PROXY
+HOST-SUFFIX,mcdonalds.com,PROXY
+HOST-SUFFIX,mcdonalds.com.cn,PROXY
+HOST-SUFFIX,mcdonalds.com.hk,PROXY
+HOST-SUFFIX,mcdonalds.hk,PROXY
+HOST-SUFFIX,mcdonalds.it,PROXY
+HOST-SUFFIX,mcdonalds.no,PROXY
+HOST-SUFFIX,mcdonalds.se,PROXY
+HOST-SUFFIX,mcdonaldsarabia.com,PROXY
+HOST-SUFFIX,mcdonaldsparties.co.nz,PROXY
+HOST-SUFFIX,mcdonaldsparties.com.au,PROXY
+HOST-SUFFIX,xn--qhrx81fxh2a.xn--55qx5d.hk,PROXY

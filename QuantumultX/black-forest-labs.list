@@ -1,0 +1,4 @@
+# Black Forest Labs
+# Source: VPSDance/ai-proxy-rules — rules/loon/black-forest-labs.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bfl.ai,PROXY

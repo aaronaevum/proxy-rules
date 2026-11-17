@@ -1,0 +1,47 @@
+# ByteDance
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/ByteDance.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,amemv.com,PROXY
+HOST-SUFFIX,bdxiguaimg.com,PROXY
+HOST-SUFFIX,bdxiguastatic.com,PROXY
+HOST-SUFFIX,byted-static.com,PROXY
+HOST-SUFFIX,bytedance.com,PROXY
+HOST-SUFFIX,bytedance.net,PROXY
+HOST-SUFFIX,bytedns.net,PROXY
+HOST-SUFFIX,bytednsdoc.com,PROXY
+HOST-SUFFIX,bytegoofy.com,PROXY
+HOST-SUFFIX,byteimg.com,PROXY
+HOST-SUFFIX,bytescm.com,PROXY
+HOST-SUFFIX,bytetos.com,PROXY
+HOST-SUFFIX,bytexservice.com,PROXY
+HOST-SUFFIX,douyin.com,PROXY
+HOST-SUFFIX,douyincdn.com,PROXY
+HOST-SUFFIX,douyinpic.com,PROXY
+HOST-SUFFIX,douyinstatic.com,PROXY
+HOST-SUFFIX,douyinvod.com,PROXY
+HOST-SUFFIX,feelgood.cn,PROXY
+HOST-SUFFIX,feiliao.com,PROXY
+HOST-SUFFIX,gifshow.com,PROXY
+HOST-SUFFIX,huoshan.com,PROXY
+HOST-SUFFIX,huoshanzhibo.com,PROXY
+HOST-SUFFIX,ibytedapm.com,PROXY
+HOST-SUFFIX,iesdouyin.com,PROXY
+HOST-SUFFIX,ixigua.com,PROXY
+HOST-SUFFIX,kspkg.com,PROXY
+HOST-SUFFIX,pstatp.com,PROXY
+HOST-SUFFIX,snssdk.com,PROXY
+HOST-SUFFIX,toutiao.com,PROXY
+HOST-SUFFIX,toutiao13.com,PROXY
+HOST-SUFFIX,toutiaoapi.com,PROXY
+HOST-SUFFIX,toutiaocdn.com,PROXY
+HOST-SUFFIX,toutiaocdn.net,PROXY
+HOST-SUFFIX,toutiaocloud.com,PROXY
+HOST-SUFFIX,toutiaohao.com,PROXY
+HOST-SUFFIX,toutiaohao.net,PROXY
+HOST-SUFFIX,toutiaoimg.com,PROXY
+HOST-SUFFIX,toutiaopage.com,PROXY
+HOST-SUFFIX,wukong.com,PROXY
+HOST-SUFFIX,zijieapi.com,PROXY
+HOST-SUFFIX,zijieimg.com,PROXY
+HOST-SUFFIX,zjbyte.com,PROXY
+HOST-SUFFIX,zjcdn.com,PROXY

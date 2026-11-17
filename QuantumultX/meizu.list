@@ -1,0 +1,18 @@
+# MeiZu
+# Source: blackmatrix7/ios_rule_script rule/Loon/MeiZu/MeiZu.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,flyme.cn,PROXY
+HOST-SUFFIX,flyme.com,PROXY
+HOST-SUFFIX,flyme.net,PROXY
+HOST-SUFFIX,flymeauto.com,PROXY
+HOST-SUFFIX,lipro.com,PROXY
+HOST-SUFFIX,lipro.net,PROXY
+HOST-SUFFIX,mblu.com,PROXY
+HOST-SUFFIX,meiklife.cn,PROXY
+HOST-SUFFIX,meizu.cn,PROXY
+HOST-SUFFIX,meizu.com,PROXY
+HOST-SUFFIX,meizu.com.hk,PROXY
+HOST-SUFFIX,meizuapi.com,PROXY
+HOST-SUFFIX,mklink.com.cn,PROXY
+HOST-SUFFIX,mzres.com,PROXY
+HOST-SUFFIX,mzssp.cn,PROXY

@@ -1,0 +1,7 @@
+# AcFun
+# Source: blackmatrix7/ios_rule_script rule/Loon/AcFun/AcFun.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,acfun.cn,PROXY
+HOST-SUFFIX,acfun.com,PROXY
+HOST-SUFFIX,acfun.tv,PROXY
+HOST-SUFFIX,aixifan.com,PROXY

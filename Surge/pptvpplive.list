@@ -1,0 +1,5 @@
+# PPTVPPLive
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/PPTVPPLive.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,pplive.com
+DOMAIN-SUFFIX,pptv.com

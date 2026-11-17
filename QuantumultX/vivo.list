@@ -1,0 +1,17 @@
+# Vivo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Vivo/Vivo.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bbk.com,PROXY
+HOST-SUFFIX,bbktel.com.cn,PROXY
+HOST-SUFFIX,funtouchos.com,PROXY
+HOST-SUFFIX,gdbbk.com,PROXY
+HOST-SUFFIX,iqoo.com,PROXY
+HOST-SUFFIX,vivo.cn,PROXY
+HOST-SUFFIX,vivo.com,PROXY
+HOST-SUFFIX,vivo.com.cn,PROXY
+HOST-SUFFIX,vivo.xyz,PROXY
+HOST-SUFFIX,vivoglobal.com,PROXY
+HOST-SUFFIX,vivosjpt.com,PROXY
+HOST-SUFFIX,vivotc.com,PROXY
+HOST-SUFFIX,vmic.xyz,PROXY
+HOST-SUFFIX,vsearch.club,PROXY

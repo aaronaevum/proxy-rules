@@ -1,0 +1,40 @@
+# UCloud
+# Source: blackmatrix7/ios_rule_script rule/Loon/UCloud/UCloud.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cdndo.com,PROXY
+HOST-SUFFIX,ecloud-gdu.com,PROXY
+HOST-SUFFIX,fshark.cn,PROXY
+HOST-SUFFIX,ibusre.cn,PROXY
+HOST-SUFFIX,ipbaohe.com,PROXY
+HOST-SUFFIX,ipssh.net,PROXY
+HOST-SUFFIX,u-cdn.com,PROXY
+HOST-SUFFIX,u-cdn.net,PROXY
+HOST-SUFFIX,ucgslb.cn,PROXY
+HOST-SUFFIX,ucgslb.com,PROXY
+HOST-SUFFIX,ucgslb.info,PROXY
+HOST-SUFFIX,ucgslb.net,PROXY
+HOST-SUFFIX,ucgslb.top,PROXY
+HOST-SUFFIX,ucloud.cn,PROXY
+HOST-SUFFIX,ucloud.com.cn,PROXY
+HOST-SUFFIX,ucloud365.com,PROXY
+HOST-SUFFIX,ucloudadmin.com,PROXY
+HOST-SUFFIX,ucloudapi.com,PROXY
+HOST-SUFFIX,ucloudgda.com,PROXY
+HOST-SUFFIX,ucloudoss.com,PROXY
+HOST-SUFFIX,ucloudstack.cn,PROXY
+HOST-SUFFIX,ucloudstack.com,PROXY
+HOST-SUFFIX,ucloudstack.net,PROXY
+HOST-SUFFIX,uclouduewaf.com,PROXY
+HOST-SUFFIX,ucloudufile.com,PROXY
+HOST-SUFFIX,uewaf.com,PROXY
+HOST-SUFFIX,ufileos.com,PROXY
+HOST-SUFFIX,ugslb.cn,PROXY
+HOST-SUFFIX,ugslb.com,PROXY
+HOST-SUFFIX,ugslb.info,PROXY
+HOST-SUFFIX,ugslb.net,PROXY
+HOST-SUFFIX,ugslb.top,PROXY
+HOST-SUFFIX,ugslb2.net,PROXY
+HOST-SUFFIX,uhasadmin.com,PROXY
+HOST-SUFFIX,unaming.net,PROXY
+HOST-SUFFIX,urome.cn,PROXY
+HOST-SUFFIX,urtc.com.cn,PROXY

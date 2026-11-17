@@ -1,0 +1,24 @@
+# TVB
+# Source: blackmatrix7/ios_rule_script rule/Loon/TVB/TVB.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bcbolt446c5271-a.akamaihd.net,PROXY
+HOST-SUFFIX,edge.api.brightcove.com,PROXY
+HOST-SUFFIX,tvbtracking.azurewebsites.net,PROXY
+HOST-SUFFIX,bigbigchannel.com.hk,PROXY
+HOST-SUFFIX,bigbigshop.com,PROXY
+HOST-SUFFIX,content.jwplatform.com,PROXY
+HOST-SUFFIX,encoretvb.com,PROXY
+HOST-SUFFIX,mytvsuper.com,PROXY
+HOST-SUFFIX,mytvsuperlimited.hb.omtrdc.net,PROXY
+HOST-SUFFIX,mytvsuperlimited.sc.omtrdc.net,PROXY
+HOST-SUFFIX,tvb.com,PROXY
+HOST-SUFFIX,tvb.com.au,PROXY
+HOST-SUFFIX,tvbanywhere.com,PROXY
+HOST-SUFFIX,tvbanywhere.com.sg,PROXY
+HOST-SUFFIX,tvbc.com.cn,PROXY
+HOST-SUFFIX,tvbeventpower.com.hk,PROXY
+HOST-SUFFIX,tvbusa.com,PROXY
+HOST-SUFFIX,tvbweekly.com,PROXY
+HOST-SUFFIX,tvmedia.net.au,PROXY
+HOST-SUFFIX,videos-f.jwpsrv.com,PROXY
+HOST-SUFFIX,youboranqs01.com,PROXY

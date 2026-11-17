@@ -1,0 +1,5 @@
+# Bing
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Bing.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bing.com,PROXY
+HOST-SUFFIX,copilot.microsoft.com,PROXY

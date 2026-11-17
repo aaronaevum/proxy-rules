@@ -1,0 +1,25 @@
+# Bloomberg
+# Source: blackmatrix7/ios_rule_script rule/Loon/Bloomberg/Bloomberg.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bloomberg.co.kr,PROXY
+HOST-SUFFIX,bloomberg.com,PROXY
+HOST-SUFFIX,bloomberg.com.br,PROXY
+HOST-SUFFIX,bloomberg.fm,PROXY
+HOST-SUFFIX,bloomberg.tv,PROXY
+HOST-SUFFIX,bloombergapps.com,PROXY
+HOST-SUFFIX,bloombergarcade.com,PROXY
+HOST-SUFFIX,bloombergbeta.com,PROXY
+HOST-SUFFIX,blpprofessional.com,PROXY
+HOST-SUFFIX,bmia.org,PROXY
+HOST-SUFFIX,bnef.com,PROXY
+HOST-SUFFIX,businessweek.com,PROXY
+HOST-SUFFIX,businessweekmag.com,PROXY
+HOST-SUFFIX,bwbx.io,PROXY
+HOST-SUFFIX,citylab.com,PROXY
+HOST-SUFFIX,gotraffic.net,PROXY
+HOST-SUFFIX,londonmithraeum.com,PROXY
+HOST-SUFFIX,neweconomyforum.com,PROXY
+HOST-SUFFIX,newenergyfinance.com,PROXY
+HOST-SUFFIX,quicktake.video,PROXY
+HOST-SUFFIX,techatbloomberg.com,PROXY
+HOST-SUFFIX,tictoc.video,PROXY

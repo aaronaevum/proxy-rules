@@ -1,0 +1,8 @@
+# Clubhouse
+# Source: blackmatrix7/ios_rule_script rule/Loon/Clubhouse/Clubhouse.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,clubhouse.pubnub.com
+DOMAIN-SUFFIX,clubhouseprod.s3.amazonaws.com
+DOMAIN-SUFFIX,clubhouse.com
+DOMAIN-SUFFIX,clubhouseapi.com
+DOMAIN-SUFFIX,joinclubhouse.com

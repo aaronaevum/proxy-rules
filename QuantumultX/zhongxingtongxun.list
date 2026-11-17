@@ -1,0 +1,23 @@
+# ZhongXingTongXun
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhongXingTongXun/ZhongXingTongXun.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,3gcare.cn,PROXY
+HOST-SUFFIX,nubia.cc,PROXY
+HOST-SUFFIX,nubia.cn,PROXY
+HOST-SUFFIX,nubia.com,PROXY
+HOST-SUFFIX,nubia.com.cn,PROXY
+HOST-SUFFIX,nubia.mobi,PROXY
+HOST-SUFFIX,nubia.net.cn,PROXY
+HOST-SUFFIX,redmagic.com,PROXY
+HOST-SUFFIX,shouhubao.com.cn,PROXY
+HOST-SUFFIX,zte.com.cn,PROXY
+HOST-SUFFIX,zte.net,PROXY
+HOST-SUFFIX,ztedevice.com,PROXY
+HOST-SUFFIX,ztedevice.com.cn,PROXY
+HOST-SUFFIX,ztedevices.com,PROXY
+HOST-SUFFIX,ztehotel.com,PROXY
+HOST-SUFFIX,ztehotel.com.cn,PROXY
+HOST-SUFFIX,ztehotel.net,PROXY
+HOST-SUFFIX,ztemall.com,PROXY
+HOST-SUFFIX,ztems.com,PROXY
+HOST-SUFFIX,zxingyun.com,PROXY

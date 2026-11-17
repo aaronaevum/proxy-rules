@@ -1,0 +1,17 @@
+# OneDrive
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/OneDrive.list — checked 2026-11-17
+# Note: kept DOMAIN-KEYWORD verbatim (only way upstream covers those hosts): 1drv
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,livefilestore.com,PROXY
+HOST-SUFFIX,microsoftpersonalcontent.com,PROXY
+HOST-SUFFIX,oneclient.sfx.ms,PROXY
+HOST-SUFFIX,onedrive.com,PROXY
+HOST-SUFFIX,onedrive.live.com,PROXY
+HOST-SUFFIX,photos.live.com,PROXY
+HOST-SUFFIX,sharepoint.com,PROXY
+HOST-SUFFIX,sharepointonline.com,PROXY
+HOST-SUFFIX,skydrive.wns.windows.com,PROXY
+HOST-SUFFIX,spoprod-a.akamaihd.net,PROXY
+HOST-SUFFIX,storage.live.com,PROXY
+HOST-SUFFIX,storage.msn.com,PROXY
+HOST-KEYWORD,1drv,PROXY

@@ -1,0 +1,5 @@
+# Adobe Firefly
+# Source: VPSDance/ai-proxy-rules — rules/loon/adobe-firefly.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,firefly.adobe.com
+DOMAIN-SUFFIX,firefly.adobe.io

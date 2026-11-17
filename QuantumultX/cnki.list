@@ -1,0 +1,20 @@
+# CNKI
+# Source: blackmatrix7/ios_rule_script rule/Loon/CNKI/CNKI.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bbf.org.cn,PROXY
+HOST-SUFFIX,bjsbnet.com,PROXY
+HOST-SUFFIX,chndoi.cn,PROXY
+HOST-SUFFIX,chndoi.com,PROXY
+HOST-SUFFIX,chndoi.com.cn,PROXY
+HOST-SUFFIX,chndoi.net,PROXY
+HOST-SUFFIX,chndoi.org,PROXY
+HOST-SUFFIX,cnki.net,PROXY
+HOST-SUFFIX,cnkidoi.cn,PROXY
+HOST-SUFFIX,cnkidoi.com,PROXY
+HOST-SUFFIX,cnkidoi.net,PROXY
+HOST-SUFFIX,cnkidoi.org,PROXY
+HOST-SUFFIX,wuxizazhi.cn,PROXY
+HOST-SUFFIX,wuxizazhi.com,PROXY
+HOST-SUFFIX,wuxizazhi.com.cn,PROXY
+HOST-SUFFIX,wuxizazhi.net,PROXY
+HOST-SUFFIX,wuxizazhi.net.cn,PROXY

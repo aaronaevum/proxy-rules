@@ -1,0 +1,13 @@
+# Mogujie
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mogujie/Mogujie.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,juangua.com,PROXY
+HOST-SUFFIX,linkeye.net,PROXY
+HOST-SUFFIX,meili-inc.com,PROXY
+HOST-SUFFIX,mogu.com,PROXY
+HOST-SUFFIX,mogucdn.com,PROXY
+HOST-SUFFIX,mogujie.com,PROXY
+HOST-SUFFIX,mogujielive.com,PROXY
+HOST-SUFFIX,styledata.cn,PROXY
+HOST-SUFFIX,uniny.com,PROXY
+HOST-SUFFIX,xdgogogo.com,PROXY

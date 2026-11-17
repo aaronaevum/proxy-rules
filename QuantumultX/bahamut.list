@@ -1,0 +1,8 @@
+# Bahamut
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Bahamut.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bahamut.akamaized.net,PROXY
+HOST-SUFFIX,bahamut.com.tw,PROXY
+HOST-SUFFIX,gamer-cds.cdn.hinet.net,PROXY
+HOST-SUFFIX,gamer.com.tw,PROXY
+HOST-SUFFIX,gamer2-cds.cdn.hinet.net,PROXY

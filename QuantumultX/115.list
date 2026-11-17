@@ -1,0 +1,13 @@
+# 115
+# Source: blackmatrix7/ios_rule_script rule/Loon/115/115.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,fhnfile.oss-cn-shenzhen.aliyuncs.com,PROXY
+HOST-SUFFIX,115.com,PROXY
+HOST-SUFFIX,115cdn.com,PROXY
+HOST-SUFFIX,115cdn.net,PROXY
+HOST-SUFFIX,115img.com,PROXY
+HOST-SUFFIX,116cd.cn,PROXY
+HOST-SUFFIX,116cd.com,PROXY
+HOST-SUFFIX,116cd.net,PROXY
+HOST-SUFFIX,anxia.com,PROXY
+HOST-SUFFIX,sq.cc,PROXY

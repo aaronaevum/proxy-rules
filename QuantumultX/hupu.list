@@ -1,0 +1,15 @@
+# Hupu
+# Source: blackmatrix7/ios_rule_script rule/Loon/Hupu/Hupu.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,afpchinesesports.com,PROXY
+HOST-SUFFIX,goalhi.cn,PROXY
+HOST-SUFFIX,hellof1.com,PROXY
+HOST-SUFFIX,hoopchina.com,PROXY
+HOST-SUFFIX,hoopchina.com.cn,PROXY
+HOST-SUFFIX,hupu.com,PROXY
+HOST-SUFFIX,hupu.gg,PROXY
+HOST-SUFFIX,hupu.io,PROXY
+HOST-SUFFIX,hupucdn.com,PROXY
+HOST-SUFFIX,hupujrs.com,PROXY
+HOST-SUFFIX,shihuo.cn,PROXY
+HOST-SUFFIX,vwanjia.com,PROXY

@@ -1,0 +1,7 @@
+# AcFun
+# Source: blackmatrix7/ios_rule_script rule/Loon/AcFun/AcFun.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,acfun.cn
+DOMAIN-SUFFIX,acfun.com
+DOMAIN-SUFFIX,acfun.tv
+DOMAIN-SUFFIX,aixifan.com

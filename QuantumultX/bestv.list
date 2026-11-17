@@ -1,0 +1,10 @@
+# BesTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/BesTV/BesTV.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bbtv.cn,PROXY
+HOST-SUFFIX,bestv.com.cn,PROXY
+HOST-SUFFIX,bestvcdn.cn,PROXY
+HOST-SUFFIX,bestvcdn.com,PROXY
+HOST-SUFFIX,bestvcdn.com.cn,PROXY
+HOST-SUFFIX,bestvcdn.net,PROXY
+HOST-SUFFIX,smgbb.cn,PROXY

@@ -1,0 +1,6 @@
+# AppleTV
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/AppleTV.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,np-edge.itunes.apple.com
+DOMAIN-SUFFIX,play-edge.itunes.apple.com
+DOMAIN-SUFFIX,tv.apple.com

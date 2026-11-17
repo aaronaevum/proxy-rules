@@ -1,0 +1,9 @@
+# KuaiDi100
+# Source: blackmatrix7/ios_rule_script rule/Loon/KuaiDi100/KuaiDi100.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,baidiapp.com,PROXY
+HOST-SUFFIX,baidinet.com,PROXY
+HOST-SUFFIX,ckd.im,PROXY
+HOST-SUFFIX,kd100.com,PROXY
+HOST-SUFFIX,kuaidi100.com,PROXY
+HOST-SUFFIX,kuaidilab.com,PROXY

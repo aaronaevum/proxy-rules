@@ -1,0 +1,20 @@
+# Zalo
+# VNG / Zalo ASN
+# zadn.vn 在 Viettel / VNPT 机房的网段
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,zalo.me,PROXY
+HOST-SUFFIX,zaloapp.com,PROXY
+HOST-SUFFIX,zalo.cloud,PROXY
+HOST-SUFFIX,zalo.ai,PROXY
+HOST-SUFFIX,zalopay.vn,PROXY
+HOST-SUFFIX,zdn.vn,PROXY
+HOST-SUFFIX,zadn.vn,PROXY
+HOST-SUFFIX,zingmp3.vn,PROXY
+HOST-KEYWORD,zalo,PROXY
+IP-ASN,38244,PROXY
+IP-ASN,132708,PROXY
+IP-ASN,154105,PROXY
+IP-ASN,150856,PROXY
+IP-ASN,154106,PROXY
+IP-CIDR,171.244.25.0/24,PROXY
+IP-CIDR,14.225.199.0/24,PROXY

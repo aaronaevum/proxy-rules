@@ -1,0 +1,6 @@
+# MGTVTV
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/MGTVTV.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,hitv.com,PROXY
+HOST-SUFFIX,hunantv.com,PROXY
+HOST-SUFFIX,mgtv.com,PROXY

@@ -1,0 +1,19 @@
+# NYTimes
+# Source: blackmatrix7/ios_rule_script rule/Loon/NYTimes/NYTimes.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,d1f1eryiqyjs0r.cloudfront.net,PROXY
+HOST-SUFFIX,d3lar09xbwlsge.cloudfront.net,PROXY
+HOST-SUFFIX,d3q1qj9jzsu8nw.cloudfront.net,PROXY
+HOST-SUFFIX,dc8xl0ndzn2cb.cloudfront.net,PROXY
+HOST-SUFFIX,nyt.com,PROXY
+HOST-SUFFIX,nyt.net,PROXY
+HOST-SUFFIX,nytchina.com,PROXY
+HOST-SUFFIX,nytcn.me,PROXY
+HOST-SUFFIX,nytco.com,PROXY
+HOST-SUFFIX,nyti.ms,PROXY
+HOST-SUFFIX,nytimes.com,PROXY
+HOST-SUFFIX,nytimg.com,PROXY
+HOST-SUFFIX,nytlog.com,PROXY
+HOST-SUFFIX,nytstyle.com,PROXY
+HOST-SUFFIX,timestalks.com,PROXY
+HOST-SUFFIX,tynt.com,PROXY

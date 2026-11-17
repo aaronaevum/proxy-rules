@@ -1,0 +1,11 @@
+# Viki
+# Source: blackmatrix7/ios_rule_script rule/Loon/Viki/Viki.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,kalhlspd-a.akamaihd.net,PROXY
+HOST-SUFFIX,m-content-viki.s.llnwi.net,PROXY
+HOST-SUFFIX,twemoji.maxcdn.com,PROXY
+HOST-SUFFIX,viki.com,PROXY
+HOST-SUFFIX,viki.io,PROXY
+HOST-SUFFIX,viki.net,PROXY
+HOST-SUFFIX,vikidash.akamaized.net,PROXY
+HOST-SUFFIX,vikiplatform.com,PROXY

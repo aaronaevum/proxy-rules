@@ -1,0 +1,10 @@
+# PikPak
+# Source: blackmatrix7/ios_rule_script rule/Loon/PikPak/PikPak.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,dlandroid.rcv.sandai.net,PROXY
+HOST-SUFFIX,hub5idx.v6.shub.sandai.net,PROXY
+HOST-SUFFIX,hub5pn.wap.sandai.net,PROXY
+HOST-SUFFIX,hub5pnc.sandai.net,PROXY
+HOST-SUFFIX,hub5pr.v6.phub.sandai.net,PROXY
+HOST-SUFFIX,hubciddata.sandai.net,PROXY
+HOST-KEYWORD,mypikpak,PROXY

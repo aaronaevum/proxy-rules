@@ -1,0 +1,7 @@
+# 4399
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/4399.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,4399.com,PROXY
+HOST-SUFFIX,4399pk.com,PROXY
+HOST-SUFFIX,5054399.com,PROXY
+HOST-SUFFIX,img4399.com,PROXY

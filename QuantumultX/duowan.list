@@ -1,0 +1,30 @@
+# DuoWan
+# Source: blackmatrix7/ios_rule_script rule/Loon/DuoWan/DuoWan.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,5253.com,PROXY
+HOST-SUFFIX,bcshipgo.com,PROXY
+HOST-SUFFIX,bigda.com,PROXY
+HOST-SUFFIX,blogchina.org,PROXY
+HOST-SUFFIX,c19ce66ff87253fdda68740edcb7ce3b.v.smtcdns.net,PROXY
+HOST-SUFFIX,chinaduo.com,PROXY
+HOST-SUFFIX,duowan.cn,PROXY
+HOST-SUFFIX,duowan.com,PROXY
+HOST-SUFFIX,duowan.com.cn,PROXY
+HOST-SUFFIX,dwstatic.com,PROXY
+HOST-SUFFIX,hiido.cn,PROXY
+HOST-SUFFIX,hiido.com,PROXY
+HOST-SUFFIX,hiido.net,PROXY
+HOST-SUFFIX,huanju.cn,PROXY
+HOST-SUFFIX,huanju.net,PROXY
+HOST-SUFFIX,huanjuyun.com,PROXY
+HOST-SUFFIX,joyy.com,PROXY
+HOST-SUFFIX,joyyinc.com,PROXY
+HOST-SUFFIX,joyyued.com,PROXY
+HOST-SUFFIX,pikoplay.com,PROXY
+HOST-SUFFIX,vooedit.com,PROXY
+HOST-SUFFIX,yy.com,PROXY
+HOST-SUFFIX,yy.com.cn,PROXY
+HOST-SUFFIX,yyclouds.com,PROXY
+HOST-SUFFIX,yygamedev.com,PROXY
+HOST-SUFFIX,yystatic.com,PROXY
+HOST-SUFFIX,zhiniu8.com,PROXY

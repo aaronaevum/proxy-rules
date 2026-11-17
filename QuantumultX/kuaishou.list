@@ -1,0 +1,5 @@
+# Kuaishou
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Kuaishou.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,kuaishou.com,PROXY
+HOST-SUFFIX,yximgs.com,PROXY

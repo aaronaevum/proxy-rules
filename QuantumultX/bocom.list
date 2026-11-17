@@ -1,0 +1,9 @@
+# BOCOM
+# Source: blackmatrix7/ios_rule_script rule/Loon/BOCOM/BOCOM.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,95559.com.cn,PROXY
+HOST-SUFFIX,95559.sh.cn,PROXY
+HOST-SUFFIX,bankcomm.com,PROXY
+HOST-SUFFIX,bankcomm.com.au,PROXY
+HOST-SUFFIX,bankcomm.com.mo,PROXY
+HOST-SUFFIX,bankcomm.com.tw,PROXY

@@ -1,0 +1,32 @@
+# MIUIPrivacy
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/MIUIPrivacy.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,a0.app.xiaomi.com,PROXY
+HOST-SUFFIX,api.installer.xiaomi.com,PROXY
+HOST-SUFFIX,api.jr.mi.com,PROXY
+HOST-SUFFIX,auth.be.sec.miui.com,PROXY
+HOST-SUFFIX,ccc.sys.miui.com,PROXY
+HOST-SUFFIX,cn.app.chat.xiaomi.net,PROXY
+HOST-SUFFIX,data.mistat.xiaomi.com,PROXY
+HOST-SUFFIX,diagnosis.ad.xiaomi.com,PROXY
+HOST-SUFFIX,etl-xlmc-ssl.sandai.net,PROXY
+HOST-SUFFIX,flash.sec.miui.com,PROXY
+HOST-SUFFIX,idm.api.io.mi.com,PROXY
+HOST-SUFFIX,ixav-cse.avlyun.com,PROXY
+HOST-SUFFIX,jupiter.sys.miui.com,PROXY
+HOST-SUFFIX,log.ad.xiaomi.com,PROXY
+HOST-SUFFIX,log.avlyun.sec.intl.miui.com,PROXY
+HOST-SUFFIX,logupdate.avlyun.sec.miui.com,PROXY
+HOST-SUFFIX,m.track.ad.xiaomi.com,PROXY
+HOST-SUFFIX,mazu.sec.miui.com,PROXY
+HOST-SUFFIX,metok.sys.miui.com,PROXY
+HOST-SUFFIX,miav-cse.avlyun.com,PROXY
+HOST-SUFFIX,miui-fxcse.avlyun.com,PROXY
+HOST-SUFFIX,qsb.browser.miui.srv,PROXY
+HOST-SUFFIX,rom.pt.miui.srv,PROXY
+HOST-SUFFIX,sdkconf.avlyun.com,PROXY
+HOST-SUFFIX,sdkconfig.ad.xiaomi.com,PROXY
+HOST-SUFFIX,ssl-cdn.static.browser.mi-img.com,PROXY
+HOST-SUFFIX,tmfsdk.m.qq.com,PROXY
+HOST-SUFFIX,tracking.miui.com,PROXY
+HOST-SUFFIX,update.avlyun.sec.miui.com,PROXY

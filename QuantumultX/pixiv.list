@@ -1,0 +1,6 @@
+# Pixiv
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Pixiv.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,fanbox.cc,PROXY
+HOST-SUFFIX,pixiv.net,PROXY
+HOST-SUFFIX,pximg.net,PROXY

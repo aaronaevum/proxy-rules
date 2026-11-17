@@ -1,0 +1,6 @@
+# Kiro
+# Source: VPSDance/ai-proxy-rules — rules/loon/kiro.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
+DOMAIN-SUFFIX,q.us-east-1.amazonaws.com

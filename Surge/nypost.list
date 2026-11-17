@@ -1,0 +1,6 @@
+# NYPost
+# Source: blackmatrix7/ios_rule_script rule/Loon/NYPost/NYPost.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,nypost.com
+DOMAIN-SUFFIX,nypost.help
+DOMAIN-SUFFIX,nypostreprints.com

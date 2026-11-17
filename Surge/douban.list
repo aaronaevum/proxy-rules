@@ -1,0 +1,6 @@
+# DouBan
+# Source: blackmatrix7/ios_rule_script rule/Loon/DouBan/DouBan.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,douban.fm
+DOMAIN-SUFFIX,doubanio.com

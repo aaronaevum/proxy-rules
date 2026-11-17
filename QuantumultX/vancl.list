@@ -1,0 +1,6 @@
+# Vancl
+# Source: blackmatrix7/ios_rule_script rule/Loon/Vancl/Vancl.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,vancl.com,PROXY
+HOST-SUFFIX,vanclimg.com,PROXY
+HOST-SUFFIX,vcimg.com,PROXY

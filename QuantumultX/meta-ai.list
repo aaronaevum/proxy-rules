@@ -1,0 +1,15 @@
+# Meta AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/meta-ai.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,ai.developer.meta.com,PROXY
+HOST,ai.meta.com,PROXY
+HOST,aidemos.meta.com,PROXY
+HOST,developer.meta.com,PROXY
+HOST,llama.developer.meta.com,PROXY
+HOST-SUFFIX,atmeta.com,PROXY
+HOST-SUFFIX,llama.com,PROXY
+HOST-SUFFIX,llamameta.net,PROXY
+HOST-SUFFIX,meta.ai,PROXY
+HOST-SUFFIX,metaaiusercontent.com,PROXY
+HOST-SUFFIX,metaaivm.com,PROXY
+HOST-SUFFIX,muse.ai,PROXY

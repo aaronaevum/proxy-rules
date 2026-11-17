@@ -1,0 +1,11 @@
+# Limelight
+# Source: blackmatrix7/ios_rule_script rule/Loon/Limelight/Limelight.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,delvenetworks.com,PROXY
+HOST-SUFFIX,limelight.com,PROXY
+HOST-SUFFIX,lldns.net,PROXY
+HOST-SUFFIX,llnw-trials.com,PROXY
+HOST-SUFFIX,llnw.com,PROXY
+HOST-SUFFIX,llnw.net,PROXY
+HOST-SUFFIX,llnwd.net,PROXY
+HOST-SUFFIX,llnwi.net,PROXY

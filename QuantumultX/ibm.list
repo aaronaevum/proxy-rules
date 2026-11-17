@@ -1,0 +1,13 @@
+# IBM
+# Source: blackmatrix7/ios_rule_script rule/Loon/IBM/IBM.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,appdomain.cloud,PROXY
+HOST-SUFFIX,bluemix.com,PROXY
+HOST-SUFFIX,bluemix.net,PROXY
+HOST-SUFFIX,ibm.com,PROXY
+HOST-SUFFIX,ibm.eu,PROXY
+HOST-SUFFIX,ibm.net,PROXY
+HOST-SUFFIX,ibm.us,PROXY
+HOST-SUFFIX,s-bluemix.net,PROXY
+HOST-SUFFIX,s81c.com,PROXY
+HOST-SUFFIX,weather.com,PROXY

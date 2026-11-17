@@ -1,0 +1,7 @@
+# 2KGames
+# Source: blackmatrix7/ios_rule_script rule/Loon/2KGames/2KGames.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,2k.com,PROXY
+HOST-SUFFIX,2kcoretech.online,PROXY
+HOST-SUFFIX,2kgames.com,PROXY
+HOST-SUFFIX,take2games.com,PROXY

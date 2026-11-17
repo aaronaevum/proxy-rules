@@ -1,0 +1,41 @@
+# Gemini
+# Source: VPSDance/ai-proxy-rules — rules/loon/google-ai.list — checked 2026-11-17
+# Loon 远程规则：订阅时 policy=你的策略组名，例如 PROXY / 节点选择 / 美国
+# Google AI / Gemini / AI Studio / NotebookLM / Antigravity；Core 域名 + 与 Gemini 直接相关的 googleapis / labs / flow / jules / opal 域名
+# 上游文件无 Network 一节，故无 IP 行；上游精确域名（DOMAIN）条目未收录，仅用 DOMAIN-SUFFIX
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ai.google.dev,PROXY
+HOST-SUFFIX,ai.studio,PROXY
+HOST-SUFFIX,aistudio.google.com,PROXY
+HOST-SUFFIX,antigravity.google,PROXY
+HOST-SUFFIX,antigravity.google.com,PROXY
+HOST-SUFFIX,bard.google.com,PROXY
+HOST-SUFFIX,deepmind.com,PROXY
+HOST-SUFFIX,deepmind.google,PROXY
+HOST-SUFFIX,gemini.google,PROXY
+HOST-SUFFIX,gemini.google.com,PROXY
+HOST-SUFFIX,generativeai.google,PROXY
+HOST-SUFFIX,generativelanguage.googleapis.com,PROXY
+HOST-SUFFIX,notebooklm.google,PROXY
+HOST-SUFFIX,notebooklm.google.com,PROXY
+HOST-SUFFIX,aicode.googleapis.com,PROXY
+HOST-SUFFIX,aida.googleapis.com,PROXY
+HOST-SUFFIX,aisandbox-pa.googleapis.com,PROXY
+HOST-SUFFIX,antigravity-unleash.goog,PROXY
+HOST-SUFFIX,flow.google,PROXY
+HOST-SUFFIX,flow.google.com,PROXY
+HOST-SUFFIX,geller-pa.googleapis.com,PROXY
+HOST-SUFFIX,gemini.gstatic.com,PROXY
+HOST-SUFFIX,jules.google,PROXY
+HOST-SUFFIX,jules.google.com,PROXY
+HOST-SUFFIX,labs.google,PROXY
+HOST-SUFFIX,labs.google.com,PROXY
+HOST-SUFFIX,labstailwind.pa.googleapis.com,PROXY
+HOST-SUFFIX,makersuite.google.com,PROXY
+HOST-SUFFIX,notebook.google,PROXY
+HOST-SUFFIX,notebook.google.com,PROXY
+HOST-SUFFIX,opal.google,PROXY
+HOST-SUFFIX,opal.google.com,PROXY
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,PROXY
+HOST-SUFFIX,robinfrontend-pa.googleapis.com,PROXY
+HOST-SUFFIX,stitch.withgoogle.com,PROXY

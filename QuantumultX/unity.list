@@ -1,0 +1,12 @@
+# Unity
+# Source: blackmatrix7/ios_rule_script rule/Loon/Unity/Unity.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,multiplay.cn,PROXY
+HOST-SUFFIX,unity.cn,PROXY
+HOST-SUFFIX,unity.com,PROXY
+HOST-SUFFIX,unity3d.com,PROXY
+HOST-SUFFIX,unity3dusercontent.com,PROXY
+HOST-SUFFIX,unitychina.cn,PROXY
+HOST-SUFFIX,unityedu.cn,PROXY
+HOST-SUFFIX,unityedu.com,PROXY
+HOST-SUFFIX,unityedu.com.cn,PROXY

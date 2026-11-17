@@ -1,0 +1,22 @@
+# Synology
+# Source: blackmatrix7/ios_rule_script rule/Loon/Synology/Synology.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,d2f0395ykn6hxb.cloudfront.net,PROXY
+HOST-SUFFIX,diskstation.me,PROXY
+HOST-SUFFIX,dscloud.biz,PROXY
+HOST-SUFFIX,dscloud.me,PROXY
+HOST-SUFFIX,dscloud.mobi,PROXY
+HOST-SUFFIX,dsmunas.com,PROXY
+HOST-SUFFIX,dsmunas.net,PROXY
+HOST-SUFFIX,dsmunas.org,PROXY
+HOST-SUFFIX,familyds.com,PROXY
+HOST-SUFFIX,familyds.net,PROXY
+HOST-SUFFIX,familyds.org,PROXY
+HOST-SUFFIX,i234.me,PROXY
+HOST-SUFFIX,myds.com,PROXY
+HOST-SUFFIX,quickconnect.to,PROXY
+HOST-SUFFIX,synodns.com,PROXY
+HOST-SUFFIX,synology.cn,PROXY
+HOST-SUFFIX,synology.com,PROXY
+HOST-SUFFIX,synology.me,PROXY
+HOST-KEYWORD,synology,PROXY

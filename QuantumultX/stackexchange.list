@@ -1,0 +1,23 @@
+# Stackexchange
+# Source: blackmatrix7/ios_rule_script rule/Loon/Stackexchange/Stackexchange.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,askubuntu.com,PROXY
+HOST-SUFFIX,blogoverflow.com,PROXY
+HOST-SUFFIX,codeforaliving.io,PROXY
+HOST-SUFFIX,mathoverflow.net,PROXY
+HOST-SUFFIX,serverfault.com,PROXY
+HOST-SUFFIX,sstatic.net,PROXY
+HOST-SUFFIX,stackapps.com,PROXY
+HOST-SUFFIX,stackauth.com,PROXY
+HOST-SUFFIX,stackexchange.com,PROXY
+HOST-SUFFIX,stackmod.blog,PROXY
+HOST-SUFFIX,stackoverflow.blog,PROXY
+HOST-SUFFIX,stackoverflow.co,PROXY
+HOST-SUFFIX,stackoverflow.com,PROXY
+HOST-SUFFIX,stackoverflow.email,PROXY
+HOST-SUFFIX,stackoverflowbusiness.com,PROXY
+HOST-SUFFIX,stackoverflowcareers.com,PROXY
+HOST-SUFFIX,stacksnippets.net,PROXY
+HOST-SUFFIX,superuser.com,PROXY
+HOST-SUFFIX,tex-talk.net,PROXY
+HOST-SUFFIX,thesffblog.com,PROXY

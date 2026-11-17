@@ -1,0 +1,25 @@
+# CSDN
+# Source: blackmatrix7/ios_rule_script rule/Loon/CSDN/CSDN.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,codechina.net,PROXY
+HOST-SUFFIX,csdn.com,PROXY
+HOST-SUFFIX,csdn.net,PROXY
+HOST-SUFFIX,csdn.net.cn,PROXY
+HOST-SUFFIX,csdnimg.cn,PROXY
+HOST-SUFFIX,csto.com,PROXY
+HOST-SUFFIX,datasea.cn,PROXY
+HOST-SUFFIX,gitbook.cn,PROXY
+HOST-SUFFIX,gitchat.cn,PROXY
+HOST-SUFFIX,gitcode.com,PROXY
+HOST-SUFFIX,gitcode.net,PROXY
+HOST-SUFFIX,iteye.com,PROXY
+HOST-SUFFIX,kaifayun.com,PROXY
+HOST-SUFFIX,linuxpower.com.cn,PROXY
+HOST-SUFFIX,powerlinux.com.cn,PROXY
+HOST-SUFFIX,programmer.com.cn,PROXY
+HOST-SUFFIX,programmer.net.cn,PROXY
+HOST-SUFFIX,qualcomm-challenge.com,PROXY
+HOST-SUFFIX,tinymind.cn,PROXY
+HOST-SUFFIX,tinymind.com,PROXY
+HOST-SUFFIX,tinymind.com.cn,PROXY
+HOST-SUFFIX,topcto50.com,PROXY

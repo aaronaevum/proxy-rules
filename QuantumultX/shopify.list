@@ -1,0 +1,11 @@
+# Shopify
+# Source: blackmatrix7/ios_rule_script rule/Loon/Shopify/Shopify.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,myshopify.com,PROXY
+HOST-SUFFIX,shop.app,PROXY
+HOST-SUFFIX,shopify.com,PROXY
+HOST-SUFFIX,shopify.dev,PROXY
+HOST-SUFFIX,shopifycdn.com,PROXY
+HOST-SUFFIX,shopifycloud.com,PROXY
+HOST-SUFFIX,shopifystatus.com,PROXY
+HOST-SUFFIX,shopifysvc.com,PROXY

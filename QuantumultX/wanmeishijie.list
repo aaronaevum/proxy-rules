@@ -1,0 +1,14 @@
+# WanMeiShiJie
+# Source: blackmatrix7/ios_rule_script rule/Loon/WanMeiShiJie/WanMeiShiJie.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,counter-strike.cn,PROXY
+HOST-SUFFIX,counter-strike.com.cn,PROXY
+HOST-SUFFIX,csgo.com.cn,PROXY
+HOST-SUFFIX,laohu.com,PROXY
+HOST-SUFFIX,pwrdoverseagame.com,PROXY
+HOST-SUFFIX,pwrdoverseas.com,PROXY
+HOST-SUFFIX,wanmei.com,PROXY
+HOST-SUFFIX,wanmei.net,PROXY
+HOST-SUFFIX,wmupd.com,PROXY
+HOST-SUFFIX,wmupd.com.cn,PROXY
+HOST-SUFFIX,wmwm.com,PROXY

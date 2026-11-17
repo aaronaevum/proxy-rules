@@ -1,0 +1,36 @@
+# EastMoney
+# Source: blackmatrix7/ios_rule_script rule/Loon/EastMoney/EastMoney.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,1234567.com.cn,PROXY
+HOST-SUFFIX,18.cn,PROXY
+HOST-SUFFIX,18.com.cn,PROXY
+HOST-SUFFIX,95021.com,PROXY
+HOST-SUFFIX,caifutong.com.cn,PROXY
+HOST-SUFFIX,caimi.cn,PROXY
+HOST-SUFFIX,caimi.com.cn,PROXY
+HOST-SUFFIX,dfcfs.cn,PROXY
+HOST-SUFFIX,dfcfs.com,PROXY
+HOST-SUFFIX,dfcfw.com,PROXY
+HOST-SUFFIX,dingqibao.cn,PROXY
+HOST-SUFFIX,dingqibao.com,PROXY
+HOST-SUFFIX,dingqibao.com.cn,PROXY
+HOST-SUFFIX,dongfanglicaishi.com,PROXY
+HOST-SUFFIX,eastmoney.com,PROXY
+HOST-SUFFIX,eastmoneyfutures.com,PROXY
+HOST-SUFFIX,emsec.hk,PROXY
+HOST-SUFFIX,guba.com.cn,PROXY
+HOST-SUFFIX,haitunzhibo.com,PROXY
+HOST-SUFFIX,huoqibao.cn,PROXY
+HOST-SUFFIX,huoqibao.com,PROXY
+HOST-SUFFIX,huoqibao.com.cn,PROXY
+HOST-SUFFIX,langke.tv,PROXY
+HOST-SUFFIX,samacn.org.cn,PROXY
+HOST-SUFFIX,tiantianfunds.cn,PROXY
+HOST-SUFFIX,txjhqh.com,PROXY
+HOST-SUFFIX,uufund.cn,PROXY
+HOST-SUFFIX,uufund.com,PROXY
+HOST-SUFFIX,xzsec.com,PROXY
+HOST-SUFFIX,zhaiba.com,PROXY
+HOST-SUFFIX,zhongcaisuo.cn,PROXY
+HOST-SUFFIX,zhongcaisuo.com,PROXY
+HOST-SUFFIX,zhongcaisuo.com.cn,PROXY

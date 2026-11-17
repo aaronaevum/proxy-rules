@@ -1,0 +1,39 @@
+# Copilot
+# Source: VPSDance/ai-proxy-rules — rules/loon/copilot.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,location.microsoft.com,PROXY
+HOST,odc.officeapps.live.com,PROXY
+HOST-SUFFIX,copilot.microsoft.com,PROXY
+HOST-SUFFIX,githubcopilot.com,PROXY
+HOST,api.msn.com,PROXY
+HOST,api.statsig.com,PROXY
+HOST,assets.msn.com,PROXY
+HOST,browser-intake-datadoghq.com,PROXY
+HOST,copilot-proxy.githubusercontent.com,PROXY
+HOST,copilot-workspace.githubnext.com,PROXY
+HOST,copilotprodattachments.blob.core.windows.net,PROXY
+HOST,gateway.bingviz.microsoft.net,PROXY
+HOST,gateway.bingviz.microsoftapp.net,PROXY
+HOST,in.appcenter.ms,PROXY
+HOST,production-copilot-host-westus.webpubsub.azure.com,PROXY
+HOST,self.events.data.microsoft.com,PROXY
+HOST,static.cloudflareinsights.com,PROXY
+HOST,sydney.bing.com,PROXY
+HOST-SUFFIX,algolia.net,PROXY
+HOST-SUFFIX,api.microsoftapp.net,PROXY
+HOST-SUFFIX,auth0.com,PROXY
+HOST-SUFFIX,bing-shopping.microsoft-falcon.io,PROXY
+HOST-SUFFIX,challenges.cloudflare.com,PROXY
+HOST-SUFFIX,client-api.arkoselabs.com,PROXY
+HOST-SUFFIX,edgeservices.bing.com,PROXY
+HOST-SUFFIX,events.statsigapi.net,PROXY
+HOST-SUFFIX,featuregates.org,PROXY
+HOST-SUFFIX,identrust.com,PROXY
+HOST-SUFFIX,intercom.io,PROXY
+HOST-SUFFIX,intercomcdn.com,PROXY
+HOST-SUFFIX,launchdarkly.com,PROXY
+HOST-SUFFIX,observeit.net,PROXY
+HOST-SUFFIX,segment.io,PROXY
+HOST-SUFFIX,sentry.io,PROXY
+HOST-SUFFIX,stripe.com,PROXY
+IP-ASN,14061,PROXY

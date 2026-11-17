@@ -1,0 +1,10 @@
+# VK
+# Source: blackmatrix7/ios_rule_script rule/Loon/VK/VK.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,mvk.com,PROXY
+HOST-SUFFIX,userapi.com,PROXY
+HOST-SUFFIX,vk-cdn.me,PROXY
+HOST-SUFFIX,vk-cdn.net,PROXY
+HOST-SUFFIX,vk-portal.net,PROXY
+HOST-SUFFIX,vk.cc,PROXY
+HOST-SUFFIX,vk.com,PROXY

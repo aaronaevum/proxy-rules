@@ -1,0 +1,26 @@
+# Westerndigital
+# Source: blackmatrix7/ios_rule_script rule/Loon/Westerndigital/Westerndigital.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,g-technology.com,PROXY
+HOST-SUFFIX,sandisk.ae,PROXY
+HOST-SUFFIX,sandisk.cn,PROXY
+HOST-SUFFIX,sandisk.co.jp,PROXY
+HOST-SUFFIX,sandisk.co.kr,PROXY
+HOST-SUFFIX,sandisk.co.uk,PROXY
+HOST-SUFFIX,sandisk.com,PROXY
+HOST-SUFFIX,sandisk.com.au,PROXY
+HOST-SUFFIX,sandisk.com.br,PROXY
+HOST-SUFFIX,sandisk.com.tr,PROXY
+HOST-SUFFIX,sandisk.com.tw,PROXY
+HOST-SUFFIX,sandisk.de,PROXY
+HOST-SUFFIX,sandisk.es,PROXY
+HOST-SUFFIX,sandisk.fr,PROXY
+HOST-SUFFIX,sandisk.hk,PROXY
+HOST-SUFFIX,sandisk.id,PROXY
+HOST-SUFFIX,sandisk.in,PROXY
+HOST-SUFFIX,sandisk.it,PROXY
+HOST-SUFFIX,sandisk.nl,PROXY
+HOST-SUFFIX,sandisk.sg,PROXY
+HOST-SUFFIX,wd.com,PROXY
+HOST-SUFFIX,wdc.com,PROXY
+HOST-SUFFIX,westerndigital.com,PROXY

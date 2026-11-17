@@ -1,0 +1,32 @@
+# Apple
+# Source: ACL4SSR/ACL4SSR — Clash/Apple.list — checked 2026-11-17
+# 注：上游注明国内 Apple 服务一般直连即可，不一定需要代理
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,aaplimg.com,PROXY
+HOST-SUFFIX,akadns.net,PROXY
+HOST-SUFFIX,apple-cloudkit.com,PROXY
+HOST-SUFFIX,apple-dns.net,PROXY
+HOST-SUFFIX,apple-mapkit.com,PROXY
+HOST-SUFFIX,apple.co,PROXY
+HOST-SUFFIX,apple.com,PROXY
+HOST-SUFFIX,apple.com.cn,PROXY
+HOST-SUFFIX,apple.news,PROXY
+HOST-SUFFIX,appstore.com,PROXY
+HOST-SUFFIX,cdn-apple.com,PROXY
+HOST-SUFFIX,crashlytics.com,PROXY
+HOST-SUFFIX,icloud-content.com,PROXY
+HOST-SUFFIX,icloud.com,PROXY
+HOST-SUFFIX,icloud.com.cn,PROXY
+HOST-SUFFIX,itunes.com,PROXY
+HOST-SUFFIX,me.com,PROXY
+HOST-SUFFIX,mzstatic.com,PROXY
+IP-CIDR,17.0.0.0/8,PROXY
+IP-CIDR,63.92.224.0/19,PROXY
+IP-CIDR,65.199.22.0/23,PROXY
+IP-CIDR,139.178.128.0/18,PROXY
+IP-CIDR,144.178.0.0/19,PROXY
+IP-CIDR,144.178.36.0/22,PROXY
+IP-CIDR,144.178.48.0/20,PROXY
+IP-CIDR,192.35.50.0/24,PROXY
+IP-CIDR,198.183.17.0/24,PROXY
+IP-CIDR,205.180.175.0/24,PROXY

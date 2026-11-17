@@ -1,0 +1,10 @@
+# MI
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/MI.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,duokan.com,PROXY
+HOST-SUFFIX,mi-img.com,PROXY
+HOST-SUFFIX,mi.com,PROXY
+HOST-SUFFIX,miui.com,PROXY
+HOST-SUFFIX,xiaomi.com,PROXY
+HOST-SUFFIX,xiaomi.net,PROXY
+HOST-SUFFIX,xiaomicp.com,PROXY

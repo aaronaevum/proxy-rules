@@ -1,0 +1,18 @@
+# Amazon Q Developer
+# Source: VPSDance/ai-proxy-rules — rules/loon/amazon-q.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,aws-language-servers.us-east-1.amazonaws.com,PROXY
+HOST,aws-toolkit-language-servers.amazonaws.com,PROXY
+HOST,client-telemetry.us-east-1.amazonaws.com,PROXY
+HOST,codewhisperer.us-east-1.amazonaws.com,PROXY
+HOST,cognito-identity.us-east-1.amazonaws.com,PROXY
+HOST,idetoolkits-hostedfiles.amazonaws.com,PROXY
+HOST,idetoolkits.amazonwebservices.com,PROXY
+HOST,q-developer-integration.us-east-1.api.aws,PROXY
+HOST-SUFFIX,aws.dev,PROXY
+HOST-SUFFIX,awsapps.com,PROXY
+HOST-SUFFIX,awsstatic.com,PROXY
+HOST-SUFFIX,console.aws.a2z.com,PROXY
+HOST-SUFFIX,q.eu-central-1.amazonaws.com,PROXY
+HOST-SUFFIX,q.us-east-1.amazonaws.com,PROXY
+HOST-SUFFIX,sso.amazonaws.com,PROXY

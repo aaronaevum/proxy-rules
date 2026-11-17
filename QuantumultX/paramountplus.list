@@ -1,0 +1,12 @@
+# ParamountPlus
+# Source: blackmatrix7/ios_rule_script rule/Loon/ParamountPlus/ParamountPlus.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cbsi.live.ott.irdeto.com,PROXY
+HOST-SUFFIX,cbsplaylistserver.aws.syncbak.com,PROXY
+HOST-SUFFIX,cbsservice.aws.syncbak.com,PROXY
+HOST-SUFFIX,link.theplatform.com,PROXY
+HOST-SUFFIX,cbsaavideo.com,PROXY
+HOST-SUFFIX,cbsi.com,PROXY
+HOST-SUFFIX,cbsivideo.com,PROXY
+HOST-SUFFIX,paramountplus.com,PROXY
+HOST-SUFFIX,pplusstatic.com,PROXY

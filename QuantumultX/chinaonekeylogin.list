@@ -1,0 +1,17 @@
+# ChinaOneKeyLogin
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/ChinaOneKeyLogin.list — checked 2026-11-17
+# Note: Not in the 2026-11-17 enumeration checklist — built as an extra: carrier one-key-login SDK domains
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,auth.wo.cn,PROXY
+HOST-SUFFIX,auth.wosms.cn,PROXY
+HOST-SUFFIX,cmpassport.com,PROXY
+HOST-SUFFIX,enrichgw.10010.com,PROXY
+HOST-SUFFIX,hmrz.wo.cn,PROXY
+HOST-SUFFIX,id.mail.wo.cn,PROXY
+HOST-SUFFIX,id6.me,PROXY
+HOST-SUFFIX,mdn.open.wo.cn,PROXY
+HOST-SUFFIX,mob.com,PROXY
+HOST-SUFFIX,nishub1.10010.com,PROXY
+HOST-SUFFIX,open.e.189.cn,PROXY
+HOST-SUFFIX,opencloud.wostore.cn,PROXY
+HOST-SUFFIX,ye.dun.163yun.com,PROXY

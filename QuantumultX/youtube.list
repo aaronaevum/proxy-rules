@@ -1,0 +1,22 @@
+# YouTube
+# Source: ACL4SSR/ACL4SSR master Clash/Ruleset/YouTube.list — checked 2026-11-17
+# Upstream DOMAIN lines (youtubei.googleapis.com, yt3.ggpht.com) converted to DOMAIN-SUFFIX.
+# No IP lines in the upstream file, none added.
+# Note: blackmatrix7/ios_rule_script YouTube.list (190 rules) also lists ggpht.com,
+# gvt1.com, video.google.com and wide-youtube variants not present in this upstream file;
+# not included here — only domains from the source above.
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-KEYWORD,youtube,PROXY
+HOST-SUFFIX,googlevideo.com,PROXY
+HOST-SUFFIX,gvt2.com,PROXY
+HOST-SUFFIX,withyoutube.com,PROXY
+HOST-SUFFIX,youtu.be,PROXY
+HOST-SUFFIX,youtube-nocookie.com,PROXY
+HOST-SUFFIX,youtube.com,PROXY
+HOST-SUFFIX,youtubeeducation.com,PROXY
+HOST-SUFFIX,youtubegaming.com,PROXY
+HOST-SUFFIX,youtubekids.com,PROXY
+HOST-SUFFIX,yt.be,PROXY
+HOST-SUFFIX,ytimg.com,PROXY
+HOST-SUFFIX,youtubei.googleapis.com,PROXY
+HOST-SUFFIX,yt3.ggpht.com,PROXY

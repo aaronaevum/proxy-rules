@@ -1,0 +1,14 @@
+# Espn
+# Source: blackmatrix7/ios_rule_script rule/Loon/Espn/Espn.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,espn.api.edge.bamgrid.com,PROXY
+HOST-SUFFIX,espn.hb.omtrdc.net,PROXY
+HOST-SUFFIX,espndotcom.tt.omtrdc.net,PROXY
+HOST-SUFFIX,dtci.co,PROXY
+HOST-SUFFIX,dtci.technology,PROXY
+HOST-SUFFIX,espn.co.uk,PROXY
+HOST-SUFFIX,espn.com,PROXY
+HOST-SUFFIX,espn.net,PROXY
+HOST-SUFFIX,espncdn.com,PROXY
+HOST-SUFFIX,espnqa.com,PROXY
+HOST-SUFFIX,watchespn.com,PROXY

@@ -1,0 +1,7 @@
+# Apkpure
+# Source: blackmatrix7/ios_rule_script rule/Loon/Apkpure/Apkpure.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,apkpure.com,PROXY
+HOST-SUFFIX,cdnpure.com,PROXY
+HOST-SUFFIX,pureapk.com,PROXY
+HOST-SUFFIX,winudf.com,PROXY

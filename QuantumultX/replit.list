@@ -1,0 +1,8 @@
+# Replit
+# Source: VPSDance/ai-proxy-rules — rules/loon/replit.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,repl.co,PROXY
+HOST-SUFFIX,repl.it,PROXY
+HOST-SUFFIX,replit.app,PROXY
+HOST-SUFFIX,replit.com,PROXY
+HOST-SUFFIX,replit.dev,PROXY

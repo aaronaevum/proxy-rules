@@ -1,0 +1,21 @@
+# Steam
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Steam.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,fanatical.com,PROXY
+HOST-SUFFIX,humblebundle.com,PROXY
+HOST-SUFFIX,playartifact.com,PROXY
+HOST-SUFFIX,steam-chat.com,PROXY
+HOST-SUFFIX,steambroadcast.akamaized.net,PROXY
+HOST-SUFFIX,steamcommunity-a.akamaihd.net,PROXY
+HOST-SUFFIX,steamcommunity.com,PROXY
+HOST-SUFFIX,steamgames.com,PROXY
+HOST-SUFFIX,steampipe.akamaized.net,PROXY
+HOST-SUFFIX,steampowered.com,PROXY
+HOST-SUFFIX,steamserver.net,PROXY
+HOST-SUFFIX,steamstat.us,PROXY
+HOST-SUFFIX,steamstatic.com,PROXY
+HOST-SUFFIX,steamstore-a.akamaihd.net,PROXY
+HOST-SUFFIX,steamusercontent-a.akamaihd.net,PROXY
+HOST-SUFFIX,steamuserimages-a.akamaihd.net,PROXY
+HOST-SUFFIX,underlords.com,PROXY
+HOST-SUFFIX,valvesoftware.com,PROXY

@@ -1,0 +1,24 @@
+# Mozilla
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mozilla/Mozilla.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bugzilla.org,PROXY
+HOST-SUFFIX,crates.io,PROXY
+HOST-SUFFIX,docs.rs,PROXY
+HOST-SUFFIX,extensionworkshop.com,PROXY
+HOST-SUFFIX,firefox.com,PROXY
+HOST-SUFFIX,firefox.com.cn,PROXY
+HOST-SUFFIX,firefoxusercontent.com,PROXY
+HOST-SUFFIX,getpocket.com,PROXY
+HOST-SUFFIX,mdn.mozillademos.org,PROXY
+HOST-SUFFIX,media.prod.mdn.mozit.cloud,PROXY
+HOST-SUFFIX,mofoprod.net,PROXY
+HOST-SUFFIX,mozilla.com,PROXY
+HOST-SUFFIX,mozilla.community,PROXY
+HOST-SUFFIX,mozilla.net,PROXY
+HOST-SUFFIX,mozilla.org,PROXY
+HOST-SUFFIX,pocket-image-cache.com,PROXY
+HOST-SUFFIX,rust-lang.org,PROXY
+HOST-SUFFIX,rustup.rs,PROXY
+HOST-SUFFIX,seamonkey-project.org,PROXY
+HOST-SUFFIX,sentry.prod.mozaws.net,PROXY
+HOST-SUFFIX,thunderbird.net,PROXY

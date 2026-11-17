@@ -1,0 +1,6 @@
+# Hugging Face
+# Source: VPSDance/ai-proxy-rules — rules/loon/huggingface.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,hf.co,PROXY
+HOST-SUFFIX,hf.space,PROXY
+HOST-SUFFIX,huggingface.co,PROXY

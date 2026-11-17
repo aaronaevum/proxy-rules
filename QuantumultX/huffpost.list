@@ -1,0 +1,21 @@
+# Huffpost
+# Source: blackmatrix7/ios_rule_script rule/Loon/Huffpost/Huffpost.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,huffingtonpost.ca,PROXY
+HOST-SUFFIX,huffingtonpost.co.uk,PROXY
+HOST-SUFFIX,huffingtonpost.co.za,PROXY
+HOST-SUFFIX,huffingtonpost.com,PROXY
+HOST-SUFFIX,huffingtonpost.com.au,PROXY
+HOST-SUFFIX,huffingtonpost.com.mx,PROXY
+HOST-SUFFIX,huffingtonpost.de,PROXY
+HOST-SUFFIX,huffingtonpost.es,PROXY
+HOST-SUFFIX,huffingtonpost.fr,PROXY
+HOST-SUFFIX,huffingtonpost.gr,PROXY
+HOST-SUFFIX,huffingtonpost.in,PROXY
+HOST-SUFFIX,huffingtonpost.it,PROXY
+HOST-SUFFIX,huffingtonpost.jp,PROXY
+HOST-SUFFIX,huffingtonpost.kr,PROXY
+HOST-SUFFIX,huffpost.com,PROXY
+HOST-SUFFIX,huffpostarabi.com,PROXY
+HOST-SUFFIX,huffpostbrasil.com,PROXY
+HOST-SUFFIX,huffpostmaghreb.com,PROXY

@@ -1,0 +1,4 @@
+# YouTubeMusic
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/YouTubeMusic.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,music.youtube.com

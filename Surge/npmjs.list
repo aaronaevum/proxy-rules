@@ -1,0 +1,6 @@
+# Npmjs
+# Source: blackmatrix7/ios_rule_script rule/Loon/Npmjs/Npmjs.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,npm.community
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org

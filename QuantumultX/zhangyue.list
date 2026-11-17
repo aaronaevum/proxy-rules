@@ -1,0 +1,29 @@
+# ZhangYue
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhangYue/ZhangYue.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,corp3g.cn,PROXY
+HOST-SUFFIX,ireader.com,PROXY
+HOST-SUFFIX,ireader.com.cn,PROXY
+HOST-SUFFIX,ireader.live,PROXY
+HOST-SUFFIX,ireader.mobi,PROXY
+HOST-SUFFIX,ireaderm.com,PROXY
+HOST-SUFFIX,ireaderm.net,PROXY
+HOST-SUFFIX,iremaker.com,PROXY
+HOST-SUFFIX,mgcube.cn,PROXY
+HOST-SUFFIX,palmebook.com,PROXY
+HOST-SUFFIX,palmeread.cn,PROXY
+HOST-SUFFIX,palmeread.com,PROXY
+HOST-SUFFIX,palmestore.cn,PROXY
+HOST-SUFFIX,palmestore.com,PROXY
+HOST-SUFFIX,transmonkey.cn,PROXY
+HOST-SUFFIX,transmonkey.com,PROXY
+HOST-SUFFIX,transmonkey.net,PROXY
+HOST-SUFFIX,z3.cn,PROXY
+HOST-SUFFIX,zhangyue.com,PROXY
+HOST-SUFFIX,zhangyue.net,PROXY
+HOST-SUFFIX,zhangyue01.com,PROXY
+HOST-SUFFIX,zhangyue02.com,PROXY
+HOST-SUFFIX,zhangyue03.com,PROXY
+HOST-SUFFIX,zhi3.com.cn,PROXY
+HOST-SUFFIX,zhi3.net,PROXY
+HOST-SUFFIX,zuoshujiang.com,PROXY

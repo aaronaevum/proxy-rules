@@ -1,0 +1,8 @@
+# Rockstar
+# Source: blackmatrix7/ios_rule_script rule/Loon/Rockstar/Rockstar.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,gamedownloads-rockstargames-com.akamaized.net,PROXY
+HOST-SUFFIX,media-rockstargames-com.akamaized.net,PROXY
+HOST-SUFFIX,rockstargames.com,PROXY
+HOST-SUFFIX,rsg.sc,PROXY
+HOST-SUFFIX,videos-rockstargames-com.akamaized.net,PROXY

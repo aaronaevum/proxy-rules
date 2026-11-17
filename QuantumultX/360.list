@@ -1,0 +1,11 @@
+# 360
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/360.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,360.com,PROXY
+HOST-SUFFIX,360kuai.com,PROXY
+HOST-SUFFIX,360safe.com,PROXY
+HOST-SUFFIX,dhrest.com,PROXY
+HOST-SUFFIX,qhres.com,PROXY
+HOST-SUFFIX,qhstatic.com,PROXY
+HOST-SUFFIX,qhupdate.com,PROXY
+HOST-SUFFIX,so.com,PROXY

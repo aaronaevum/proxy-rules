@@ -1,0 +1,6 @@
+# KKBOX
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/KKBOX.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,kfs.io,PROXY
+HOST-SUFFIX,kkbox.com,PROXY
+HOST-SUFFIX,kkbox.com.tw,PROXY

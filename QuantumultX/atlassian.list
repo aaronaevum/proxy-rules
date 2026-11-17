@@ -1,0 +1,8 @@
+# Atlassian
+# Source: blackmatrix7/ios_rule_script rule/Loon/Atlassian/Atlassian.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,atlassian.com,PROXY
+HOST-SUFFIX,bitbucket.org,PROXY
+HOST-SUFFIX,statuspage.io,PROXY
+HOST-SUFFIX,trello.com,PROXY
+HOST-SUFFIX,trellocdn.com,PROXY

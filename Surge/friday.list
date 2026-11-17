@@ -1,0 +1,5 @@
+# friDay
+# Source: blackmatrix7/ios_rule_script rule/Loon/friDay/friDay.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,fetnet.net
+DOMAIN-SUFFIX,friday.tw

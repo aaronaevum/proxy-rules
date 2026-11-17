@@ -1,0 +1,6 @@
+# Baidu AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/baidu-ai.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,ernie.baidu.com,PROXY
+HOST,qianfan.baidubce.com,PROXY
+HOST,yiyan.baidu.com,PROXY

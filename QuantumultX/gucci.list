@@ -1,0 +1,9 @@
+# Gucci
+# Source: blackmatrix7/ios_rule_script rule/Loon/Gucci/Gucci.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,chimeforchange.org,PROXY
+HOST-SUFFIX,gucci.cn,PROXY
+HOST-SUFFIX,gucci.com,PROXY
+HOST-SUFFIX,guccimuseo.com,PROXY
+HOST-SUFFIX,guccitimeless.com,PROXY
+HOST-SUFFIX,regiongold.com,PROXY

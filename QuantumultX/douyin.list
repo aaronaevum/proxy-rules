@@ -1,0 +1,16 @@
+# DouYin
+# Source: blackmatrix7/ios_rule_script rule/Loon/DouYin/DouYin.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,lf3-static.bytednsdoc.com,PROXY
+HOST-SUFFIX,v5-dy-o-abtest.zjcdn.com,PROXY
+HOST-SUFFIX,amemv.com,PROXY
+HOST-SUFFIX,douyincdn.com,PROXY
+HOST-SUFFIX,douyinpic.com,PROXY
+HOST-SUFFIX,douyinstatic.com,PROXY
+HOST-SUFFIX,douyinvod.com,PROXY
+HOST-SUFFIX,idouyinvod.com,PROXY
+HOST-SUFFIX,ixigua.com,PROXY
+HOST-SUFFIX,ixiguavideo.com,PROXY
+HOST-SUFFIX,pstatp.com,PROXY
+HOST-SUFFIX,snssdk.com,PROXY
+HOST-SUFFIX,toutiao.com,PROXY

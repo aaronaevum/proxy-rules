@@ -1,0 +1,9 @@
+# Discord
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Discord.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,discord.co,PROXY
+HOST-SUFFIX,discord.com,PROXY
+HOST-SUFFIX,discord.gg,PROXY
+HOST-SUFFIX,discord.media,PROXY
+HOST-SUFFIX,discordapp.com,PROXY
+HOST-SUFFIX,discordapp.net,PROXY

@@ -1,0 +1,34 @@
+# SuNing
+# Source: blackmatrix7/ios_rule_script rule/Loon/SuNing/SuNing.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,10035.com.cn,PROXY
+HOST-SUFFIX,chinadzfp.com,PROXY
+HOST-SUFFIX,cloudytrace.cn,PROXY
+HOST-SUFFIX,cloudytrace.com,PROXY
+HOST-SUFFIX,cloudytrace.org,PROXY
+HOST-SUFFIX,cnsuning.com,PROXY
+HOST-SUFFIX,laox.cn,PROXY
+HOST-SUFFIX,pinjiago.cn,PROXY
+HOST-SUFFIX,pinjiago.com,PROXY
+HOST-SUFFIX,redbaby.com.cn,PROXY
+HOST-SUFFIX,sndlj.cn,PROXY
+HOST-SUFFIX,snqrc.cn,PROXY
+HOST-SUFFIX,suning.cn,PROXY
+HOST-SUFFIX,suning.com,PROXY
+HOST-SUFFIX,suningcdn.cn,PROXY
+HOST-SUFFIX,suningcdn.com,PROXY
+HOST-SUFFIX,suningcdn.net,PROXY
+HOST-SUFFIX,suningcloud.com,PROXY
+HOST-SUFFIX,suningdns.cn,PROXY
+HOST-SUFFIX,suningdns.com,PROXY
+HOST-SUFFIX,suningdns.net,PROXY
+HOST-SUFFIX,suningestate.com,PROXY
+HOST-SUFFIX,suninggslb.cn,PROXY
+HOST-SUFFIX,suninggslb.net,PROXY
+HOST-SUFFIX,suningholdings.com,PROXY
+HOST-SUFFIX,suninghotel.com,PROXY
+HOST-SUFFIX,suningmail.com,PROXY
+HOST-SUFFIX,suningyunyou.cn,PROXY
+HOST-SUFFIX,suningyunyou.com,PROXY
+HOST-SUFFIX,wuliuyun.com,PROXY
+HOST-SUFFIX,yifubao.com,PROXY

@@ -1,0 +1,25 @@
+# 178
+# Source: blackmatrix7/ios_rule_script rule/Loon/178/178.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,178.com,PROXY
+HOST-SUFFIX,178.net,PROXY
+HOST-SUFFIX,766.com,PROXY
+HOST-SUFFIX,766app.com,PROXY
+HOST-SUFFIX,766er.com,PROXY
+HOST-SUFFIX,766test.com,PROXY
+HOST-SUFFIX,a9vg.com,PROXY
+HOST-SUFFIX,bigccq.cn,PROXY
+HOST-SUFFIX,bjyueshenzj.com,PROXY
+HOST-SUFFIX,carry6.cn,PROXY
+HOST-SUFFIX,carry6.com,PROXY
+HOST-SUFFIX,carry6.net,PROXY
+HOST-SUFFIX,dospy.com,PROXY
+HOST-SUFFIX,nga.cn,PROXY
+HOST-SUFFIX,nga.wiki,PROXY
+HOST-SUFFIX,ngabbs.com,PROXY
+HOST-SUFFIX,ngacn.cc,PROXY
+HOST-SUFFIX,psnine.com,PROXY
+HOST-SUFFIX,stargame.com,PROXY
+HOST-SUFFIX,tgbus.com,PROXY
+HOST-SUFFIX,tgbusdata.cn,PROXY
+HOST-SUFFIX,xyous.com,PROXY

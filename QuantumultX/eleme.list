@@ -1,0 +1,16 @@
+# Eleme
+# Source: blackmatrix7/ios_rule_script rule/Loon/Eleme/Eleme.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ele.me,PROXY
+HOST-SUFFIX,ele.to,PROXY
+HOST-SUFFIX,eleme.cn,PROXY
+HOST-SUFFIX,eleme.com.cn,PROXY
+HOST-SUFFIX,eleme.io,PROXY
+HOST-SUFFIX,elemecdn.cn,PROXY
+HOST-SUFFIX,elemecdn.com,PROXY
+HOST-SUFFIX,elenet.me,PROXY
+HOST-SUFFIX,fengniaopaotui.cn,PROXY
+HOST-SUFFIX,fengniaozhongbao.cn,PROXY
+HOST-SUFFIX,xingxuanwaimai.com,PROXY
+HOST-SUFFIX,xyzele.com,PROXY
+HOST-SUFFIX,youcaishop.cn,PROXY

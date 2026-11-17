@@ -1,0 +1,5 @@
+# StepFun
+# Source: VPSDance/ai-proxy-rules — rules/loon/stepfun.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,stepfun.ai
+DOMAIN-SUFFIX,stepfun.com

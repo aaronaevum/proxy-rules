@@ -1,0 +1,22 @@
+# 51Job
+# Source: blackmatrix7/ios_rule_script rule/Loon/51Job/51Job.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,51hr.com,PROXY
+HOST-SUFFIX,51ideal.com,PROXY
+HOST-SUFFIX,51jingying.com,PROXY
+HOST-SUFFIX,51job.com,PROXY
+HOST-SUFFIX,51jobcdn.com,PROXY
+HOST-SUFFIX,51laiqiang.com,PROXY
+HOST-SUFFIX,51mdd.com,PROXY
+HOST-SUFFIX,51miduoduo.com,PROXY
+HOST-SUFFIX,coolping.com,PROXY
+HOST-SUFFIX,correlation-one.cn,PROXY
+HOST-SUFFIX,ibmcampus.com,PROXY
+HOST-SUFFIX,maketion.com,PROXY
+HOST-SUFFIX,myyjs.com,PROXY
+HOST-SUFFIX,wuyoudagong.com,PROXY
+HOST-SUFFIX,xinghua.org.cn,PROXY
+HOST-SUFFIX,yingjiesheng.com,PROXY
+HOST-SUFFIX,yingjiesheng.net,PROXY
+HOST-SUFFIX,yingjiesheng.org,PROXY
+HOST-SUFFIX,zhiding.com.cn,PROXY

@@ -1,0 +1,10 @@
+# ALJazeera
+# Source: blackmatrix7/ios_rule_script rule/Loon/ALJazeera/ALJazeera.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,ajplus.net
+DOMAIN-SUFFIX,aljazeera.com
+DOMAIN-SUFFIX,aljazeera.net
+DOMAIN-SUFFIX,palestineremix.com
+DOMAIN-SUFFIX,sarajevopodopsadom.com
+DOMAIN-SUFFIX,srebrenica360.com
+DOMAIN-SUFFIX,syhacked.com

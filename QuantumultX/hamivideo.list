@@ -1,0 +1,7 @@
+# HamiVideo
+# Source: blackmatrix7/ios_rule_script rule/Loon/HamiVideo/HamiVideo.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,hls-hichannel.cdn.hinet.net,PROXY
+HOST-SUFFIX,hamivideo.hinet.net,PROXY
+HOST-SUFFIX,ott.hinet.net,PROXY
+HOST-KEYWORD,hamivideo.cdn.hinet.net,PROXY

@@ -1,0 +1,10 @@
+# MeiTuan
+# Source: blackmatrix7/ios_rule_script rule/Loon/MeiTuan/MeiTuan.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,dianping.com,PROXY
+HOST-SUFFIX,maoyan.com,PROXY
+HOST-SUFFIX,meituan.com,PROXY
+HOST-SUFFIX,meituan.net,PROXY
+HOST-SUFFIX,mtyun.com,PROXY
+HOST-SUFFIX,neixin.cn,PROXY
+HOST-SUFFIX,sankuai.com,PROXY

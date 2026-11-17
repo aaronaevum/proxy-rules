@@ -1,0 +1,41 @@
+# UC
+# Source: blackmatrix7/ios_rule_script rule/Loon/UC/UC.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,appchaoshi.cn,PROXY
+HOST-SUFFIX,appsmall.mobi,PROXY
+HOST-SUFFIX,babybubble.cn,PROXY
+HOST-SUFFIX,babymoment.net,PROXY
+HOST-SUFFIX,blovestorm.com,PROXY
+HOST-SUFFIX,coolppa.cn,PROXY
+HOST-SUFFIX,effirst.cn,PROXY
+HOST-SUFFIX,effirst.com,PROXY
+HOST-SUFFIX,hdyzx.cn,PROXY
+HOST-SUFFIX,minippa.cn,PROXY
+HOST-SUFFIX,myquark.cn,PROXY
+HOST-SUFFIX,open-uc.cn,PROXY
+HOST-SUFFIX,qingzhou.biz,PROXY
+HOST-SUFFIX,qingzhou.ltd,PROXY
+HOST-SUFFIX,qingzhou.pro,PROXY
+HOST-SUFFIX,quark.cn,PROXY
+HOST-SUFFIX,tinya1.cn,PROXY
+HOST-SUFFIX,tinyap2.cn,PROXY
+HOST-SUFFIX,tinypap.cn,PROXY
+HOST-SUFFIX,tinyppa.cn,PROXY
+HOST-SUFFIX,u-mob.cn,PROXY
+HOST-SUFFIX,ubibibi.com,PROXY
+HOST-SUFFIX,uc-test.cn,PROXY
+HOST-SUFFIX,uc-test.com,PROXY
+HOST-SUFFIX,uc.cn,PROXY
+HOST-SUFFIX,uc123.com,PROXY
+HOST-SUFFIX,ucdesk.cn,PROXY
+HOST-SUFFIX,ucfly.com,PROXY
+HOST-SUFFIX,ucweb.cn,PROXY
+HOST-SUFFIX,ucweb.com,PROXY
+HOST-SUFFIX,ucweb.com.cn,PROXY
+HOST-SUFFIX,uflowx.com,PROXY
+HOST-SUFFIX,xiaomengquan.cn,PROXY
+HOST-SUFFIX,xmq123.cn,PROXY
+HOST-SUFFIX,yun.cn,PROXY
+HOST-SUFFIX,zjbuc.cn,PROXY
+HOST-SUFFIX,zjbuc.com,PROXY
+HOST-SUFFIX,zjbuc.com.cn,PROXY

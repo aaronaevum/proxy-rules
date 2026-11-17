@@ -1,0 +1,6 @@
+# Disqus
+# Source: blackmatrix7/ios_rule_script rule/Loon/Disqus/Disqus.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,disqus.com,PROXY
+HOST-SUFFIX,disquscdn.com,PROXY
+HOST-SUFFIX,disqusservice.com,PROXY

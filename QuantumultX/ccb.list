@@ -1,0 +1,21 @@
+# CCB
+# Source: blackmatrix7/ios_rule_script rule/Loon/CCB/CCB.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ccb-life.com.cn,PROXY
+HOST-SUFFIX,ccb.cn,PROXY
+HOST-SUFFIX,ccb.com,PROXY
+HOST-SUFFIX,ccb.com.cn,PROXY
+HOST-SUFFIX,ccbcos.com,PROXY
+HOST-SUFFIX,ccbfund.cn,PROXY
+HOST-SUFFIX,ccbfund.com,PROXY
+HOST-SUFFIX,ccbfund.com.cn,PROXY
+HOST-SUFFIX,ccbfutures.cn,PROXY
+HOST-SUFFIX,ccbfutures.com,PROXY
+HOST-SUFFIX,ccbhome.cn,PROXY
+HOST-SUFFIX,ccbhome.net,PROXY
+HOST-SUFFIX,ccbintl.com.hk,PROXY
+HOST-SUFFIX,ccbleasing.com,PROXY
+HOST-SUFFIX,ccblife-test.com.cn,PROXY
+HOST-SUFFIX,ccbseoul.com,PROXY
+HOST-SUFFIX,ccbtrust.com.cn,PROXY
+HOST-SUFFIX,ccbxt.com,PROXY

@@ -1,0 +1,32 @@
+# XieCheng
+# Source: blackmatrix7/ios_rule_script rule/Loon/XieCheng/XieCheng.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,c-ctrip.com,PROXY
+HOST-SUFFIX,colinker.com,PROXY
+HOST-SUFFIX,ctrip.cn,PROXY
+HOST-SUFFIX,ctrip.co.id,PROXY
+HOST-SUFFIX,ctrip.co.kr,PROXY
+HOST-SUFFIX,ctrip.co.th,PROXY
+HOST-SUFFIX,ctrip.com,PROXY
+HOST-SUFFIX,ctrip.com.hk,PROXY
+HOST-SUFFIX,ctrip.my,PROXY
+HOST-SUFFIX,ctrip.sg,PROXY
+HOST-SUFFIX,ctripbiz.com,PROXY
+HOST-SUFFIX,ctripbuy.hk,PROXY
+HOST-SUFFIX,ctripteam.com,PROXY
+HOST-SUFFIX,doticloud.com,PROXY
+HOST-SUFFIX,easytrip.com,PROXY
+HOST-SUFFIX,hhtravel.com,PROXY
+HOST-SUFFIX,hhtravel.com.tw,PROXY
+HOST-SUFFIX,izuchebao.com,PROXY
+HOST-SUFFIX,lvtds.com,PROXY
+HOST-SUFFIX,shuntu.cn,PROXY
+HOST-SUFFIX,skysea.com,PROXY
+HOST-SUFFIX,suanya.cn,PROXY
+HOST-SUFFIX,suanya.com,PROXY
+HOST-SUFFIX,tieyou.com,PROXY
+HOST-SUFFIX,toptown.cn,PROXY
+HOST-SUFFIX,toursbms.com,PROXY
+HOST-SUFFIX,trip.com,PROXY
+HOST-SUFFIX,tripcdn.com,PROXY
+HOST-SUFFIX,vipdlt.com,PROXY

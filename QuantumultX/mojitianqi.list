@@ -1,0 +1,10 @@
+# Mojitianqi
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mojitianqi/Mojitianqi.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,airnut.com,PROXY
+HOST-SUFFIX,moji.com,PROXY
+HOST-SUFFIX,mojicb.com,PROXY
+HOST-SUFFIX,mojichina.com,PROXY
+HOST-SUFFIX,mojitest.com,PROXY
+HOST-SUFFIX,moweather.com,PROXY
+HOST-SUFFIX,xiaomo.cn,PROXY

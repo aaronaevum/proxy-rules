@@ -1,0 +1,6 @@
+# JOOX
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/JOOX.list — checked 2026-11-17
+# Note: kept DOMAIN-KEYWORD verbatim (only way upstream covers those hosts): jooxweb-api
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,joox.com,PROXY
+HOST-KEYWORD,jooxweb-api,PROXY

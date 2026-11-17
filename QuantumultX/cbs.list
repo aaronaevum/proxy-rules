@@ -1,0 +1,37 @@
+# CBS
+# Source: blackmatrix7/ios_rule_script rule/Loon/CBS/CBS.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,amlg.io,PROXY
+HOST-SUFFIX,cbs.com,PROXY
+HOST-SUFFIX,cbsaavideo.com,PROXY
+HOST-SUFFIX,cbscorporation.com,PROXY
+HOST-SUFFIX,cbsi.com,PROXY
+HOST-SUFFIX,cbsi.live.ott.irdeto.com,PROXY
+HOST-SUFFIX,cbsi.video,PROXY
+HOST-SUFFIX,cbsiam.com,PROXY
+HOST-SUFFIX,cbsig.net,PROXY
+HOST-SUFFIX,cbsimg.net,PROXY
+HOST-SUFFIX,cbsinteractive.com,PROXY
+HOST-SUFFIX,cbsistatic.com,PROXY
+HOST-SUFFIX,cbsivideo.com,PROXY
+HOST-SUFFIX,cbsnews.com,PROXY
+HOST-SUFFIX,cbsplaylistserver.aws.syncbak.com,PROXY
+HOST-SUFFIX,cbspressexpress.com,PROXY
+HOST-SUFFIX,cbsradio.com,PROXY
+HOST-SUFFIX,cbsservice.aws.syncbak.com,PROXY
+HOST-SUFFIX,cbssports.com,PROXY
+HOST-SUFFIX,cbsstatic.com,PROXY
+HOST-SUFFIX,cbsstore.com,PROXY
+HOST-SUFFIX,cbssvideo.com,PROXY
+HOST-SUFFIX,cbstelevisioncity.com,PROXY
+HOST-SUFFIX,mtvnservices.com,PROXY
+HOST-SUFFIX,paramount.com,PROXY
+HOST-SUFFIX,paramountplus.com,PROXY
+HOST-SUFFIX,pluto.tv,PROXY
+HOST-SUFFIX,plutotv.net,PROXY
+HOST-SUFFIX,pplusstatic.com,PROXY
+HOST-SUFFIX,showtime.com,PROXY
+HOST-SUFFIX,viacbs.com,PROXY
+HOST-SUFFIX,viacom.com,PROXY
+HOST-SUFFIX,viacomcbs.com,PROXY
+HOST-SUFFIX,viacomcbspressexpress.com,PROXY

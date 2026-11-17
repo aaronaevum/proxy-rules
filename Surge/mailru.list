@@ -1,0 +1,6 @@
+# Mailru
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mailru/Mailru.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,imgsmail.ru
+DOMAIN-SUFFIX,mail.ru
+DOMAIN-SUFFIX,mycdn.me

@@ -1,0 +1,27 @@
+# Claude
+# Source: VPSDance/ai-proxy-rules — rules/loon/anthropic.list — checked 2026-11-17
+# Loon 远程规则：订阅时 policy=你的策略组名，例如 PROXY / 节点选择 / 美国
+# Anthropic / Claude 服务；仅收录上游 Core 域名 + Network IP 段，Third-Party 统计/客服域名已略去
+# IP 段来自上游 Network 一节：AS399358 为 Anthropic ASN
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,anthropic.com,PROXY
+HOST-SUFFIX,anthropic.com.cn,PROXY
+HOST-SUFFIX,antspace.dev,PROXY
+HOST-SUFFIX,clau.de,PROXY
+HOST-SUFFIX,claude.ai,PROXY
+HOST-SUFFIX,claude.app,PROXY
+HOST-SUFFIX,claude.com,PROXY
+HOST-SUFFIX,claude.new,PROXY
+HOST-SUFFIX,claude.site,PROXY
+HOST-SUFFIX,claudemcpclient.com,PROXY
+HOST-SUFFIX,claudemcpcontent.com,PROXY
+HOST-SUFFIX,claudepages.dev,PROXY
+HOST-SUFFIX,claudestudio.com,PROXY
+HOST-SUFFIX,claudeusercontent.com,PROXY
+HOST-SUFFIX,modelcontextprotocol.com,PROXY
+HOST-SUFFIX,modelcontextprotocol.io,PROXY
+HOST-SUFFIX,modelcontextprotocol.net,PROXY
+HOST-SUFFIX,modelcontextprotocol.org,PROXY
+IP-CIDR,160.79.104.0/21,PROXY
+IP-CIDR6,2607:6bc0::/32,PROXY
+IP-ASN,399358,PROXY

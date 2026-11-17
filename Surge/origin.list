@@ -1,0 +1,10 @@
+# Origin
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Origin.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,cloudsync-prod.s3.amazonaws.com
+DOMAIN-SUFFIX,ea.com
+DOMAIN-SUFFIX,eaasserts-a.akamaihd.net
+DOMAIN-SUFFIX,origin-a.akamaihd.net
+DOMAIN-SUFFIX,origin.com
+DOMAIN-SUFFIX,originasserts.akamaized.net
+DOMAIN-SUFFIX,rtm.tnt-ea.com

@@ -1,0 +1,47 @@
+# eBay
+# Source: blackmatrix7/ios_rule_script rule/Loon/eBay/eBay.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,about.co.kr,PROXY
+HOST-SUFFIX,auction.co.kr,PROXY
+HOST-SUFFIX,e-bay.it,PROXY
+HOST-SUFFIX,ebay-us.com,PROXY
+HOST-SUFFIX,ebay.at,PROXY
+HOST-SUFFIX,ebay.be,PROXY
+HOST-SUFFIX,ebay.ca,PROXY
+HOST-SUFFIX,ebay.ch,PROXY
+HOST-SUFFIX,ebay.cn,PROXY
+HOST-SUFFIX,ebay.co.krhe,PROXY
+HOST-SUFFIX,ebay.co.nz,PROXY
+HOST-SUFFIX,ebay.co.uk,PROXY
+HOST-SUFFIX,ebay.co.ve,PROXY
+HOST-SUFFIX,ebay.co.za,PROXY
+HOST-SUFFIX,ebay.com,PROXY
+HOST-SUFFIX,ebay.com.ar,PROXY
+HOST-SUFFIX,ebay.com.au,PROXY
+HOST-SUFFIX,ebay.com.ec,PROXY
+HOST-SUFFIX,ebay.com.hk,PROXY
+HOST-SUFFIX,ebay.com.mt,PROXY
+HOST-SUFFIX,ebay.com.ph,PROXY
+HOST-SUFFIX,ebay.com.sg,PROXY
+HOST-SUFFIX,ebay.de,PROXY
+HOST-SUFFIX,ebay.es,PROXY
+HOST-SUFFIX,ebay.fr,PROXY
+HOST-SUFFIX,ebay.ie,PROXY
+HOST-SUFFIX,ebay.in,PROXY
+HOST-SUFFIX,ebay.it,PROXY
+HOST-SUFFIX,ebay.lt,PROXY
+HOST-SUFFIX,ebay.nl,PROXY
+HOST-SUFFIX,ebay.ph,PROXY
+HOST-SUFFIX,ebay.pk,PROXY
+HOST-SUFFIX,ebay.pl,PROXY
+HOST-SUFFIX,ebaycdn.net,PROXY
+HOST-SUFFIX,ebayimg.com,PROXY
+HOST-SUFFIX,ebayinc.com,PROXY
+HOST-SUFFIX,ebaykorea.com,PROXY
+HOST-SUFFIX,ebaymainstreet.com,PROXY
+HOST-SUFFIX,ebayprivacycenter.com,PROXY
+HOST-SUFFIX,ebayrtm.com,PROXY
+HOST-SUFFIX,ebaystatic.com,PROXY
+HOST-SUFFIX,esmplus.com,PROXY
+HOST-SUFFIX,g9.co.kr,PROXY
+HOST-SUFFIX,gmarket.co.kr,PROXY

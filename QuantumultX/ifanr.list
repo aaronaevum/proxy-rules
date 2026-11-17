@@ -1,0 +1,37 @@
+# ifanr
+# Source: blackmatrix7/ios_rule_script rule/Loon/ifanr/ifanr.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,01hub.com,PROXY
+HOST-SUFFIX,app.so,PROXY
+HOST-SUFFIX,appsolution.cc,PROXY
+HOST-SUFFIX,bitbe.at,PROXY
+HOST-SUFFIX,coolbuy.com,PROXY
+HOST-SUFFIX,dongchehui.net,PROXY
+HOST-SUFFIX,fabu.io,PROXY
+HOST-SUFFIX,haomaishe.com,PROXY
+HOST-SUFFIX,ifanr.cn,PROXY
+HOST-SUFFIX,ifanr.com,PROXY
+HOST-SUFFIX,ifanr.in,PROXY
+HOST-SUFFIX,ifanrcloud.com,PROXY
+HOST-SUFFIX,ifanrprod.cn,PROXY
+HOST-SUFFIX,ifanrprod.com,PROXY
+HOST-SUFFIX,ifanrprod.net,PROXY
+HOST-SUFFIX,ifanrusercontent.com,PROXY
+HOST-SUFFIX,ifdesigninc.cn,PROXY
+HOST-SUFFIX,ifdesignstudio.cn,PROXY
+HOST-SUFFIX,jmp.gd,PROXY
+HOST-SUFFIX,menhu.io,PROXY
+HOST-SUFFIX,minapp.com,PROXY
+HOST-SUFFIX,mindstore.io,PROXY
+HOST-SUFFIX,minshop.com,PROXY
+HOST-SUFFIX,socialbase.cn,PROXY
+HOST-SUFFIX,socialbasecustomercontent.com,PROXY
+HOST-SUFFIX,socialbaseusercontent.com,PROXY
+HOST-SUFFIX,triorder.com,PROXY
+HOST-SUFFIX,tyqian.com,PROXY
+HOST-SUFFIX,wantwu.com,PROXY
+HOST-SUFFIX,weimen.hu,PROXY
+HOST-SUFFIX,wuzhii.com,PROXY
+HOST-SUFFIX,xiaoapp.io,PROXY
+HOST-SUFFIX,xiaoma.io,PROXY
+HOST-SUFFIX,zhixiaochengxu.com,PROXY

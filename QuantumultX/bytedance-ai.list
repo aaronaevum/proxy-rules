@@ -1,0 +1,39 @@
+# ByteDance AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/bytedance-ai.list — checked 2026-11-17
+# Source: VPSDance/ai-proxy-rules — rules/loon/bytedance-ai-cn.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,abtestvm-sg.bytedance.com,PROXY
+HOST-SUFFIX,bytegate-sg.byteintlapi.com,PROXY
+HOST-SUFFIX,byteoversea.com,PROXY
+HOST-SUFFIX,cici.com,PROXY
+HOST-SUFFIX,ciciai.com,PROXY
+HOST-SUFFIX,ciciaicdn.com,PROXY
+HOST-SUFFIX,coze.com,PROXY
+HOST-SUFFIX,lf3-static.bytednsdoc.com,PROXY
+HOST-SUFFIX,marscode.com,PROXY
+HOST-SUFFIX,sf16-short-sg.bytedapm.com,PROXY
+HOST-SUFFIX,starling.zijieapi.com,PROXY
+HOST-SUFFIX,trae-api-sg.mchost.guru,PROXY
+HOST-SUFFIX,trae.ai,PROXY
+HOST-SUFFIX,tron-sg.bytelemon.com,PROXY
+HOST-SUFFIX,coze.cn,PROXY
+HOST-SUFFIX,cozeapp.net,PROXY
+HOST-SUFFIX,cozebaas.cn,PROXY
+HOST-SUFFIX,cozebuild.com,PROXY
+HOST-SUFFIX,cozecdn.com,PROXY
+HOST-SUFFIX,cozedeploy.com,PROXY
+HOST-SUFFIX,cozefn.cn,PROXY
+HOST-SUFFIX,cozeide.cn,PROXY
+HOST-SUFFIX,cozesdk.com,PROXY
+HOST-SUFFIX,doudou.com,PROXY
+HOST-SUFFIX,marscode.cn,PROXY
+HOST-SUFFIX,marscode.com.cn,PROXY
+HOST-SUFFIX,mcbaas.work,PROXY
+HOST-SUFFIX,mcdemo.show,PROXY
+HOST-SUFFIX,mchost.guru,PROXY
+HOST-SUFFIX,mcprev.cn,PROXY
+HOST-SUFFIX,tcwqqdy.guru,PROXY
+HOST-SUFFIX,trae.cn,PROXY
+HOST-SUFFIX,trae.com.cn,PROXY
+HOST-SUFFIX,trae.guru,PROXY
+HOST-SUFFIX,yoma.cn,PROXY

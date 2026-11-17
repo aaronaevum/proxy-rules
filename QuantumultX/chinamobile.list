@@ -1,0 +1,41 @@
+# ChinaMobile
+# Source: blackmatrix7/ios_rule_script rule/Loon/ChinaMobile/ChinaMobile.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,10086.cn,PROXY
+HOST-SUFFIX,10086kuaixiu.com,PROXY
+HOST-SUFFIX,12530.com,PROXY
+HOST-SUFFIX,139.com,PROXY
+HOST-SUFFIX,andfx.cn,PROXY
+HOST-SUFFIX,andfx.net,PROXY
+HOST-SUFFIX,chinamobile.com,PROXY
+HOST-SUFFIX,chinamobiledevice.com,PROXY
+HOST-SUFFIX,chinamobileltd.com,PROXY
+HOST-SUFFIX,cmccb2b.com,PROXY
+HOST-SUFFIX,cmdcl.cn,PROXY
+HOST-SUFFIX,cmdcxls.com,PROXY
+HOST-SUFFIX,cmecloud.cn,PROXY
+HOST-SUFFIX,cmicrwx.cn,PROXY
+HOST-SUFFIX,cmpassport.com,PROXY
+HOST-SUFFIX,cmvideo.cn,PROXY
+HOST-SUFFIX,cxzx10086.cn,PROXY
+HOST-SUFFIX,ecpan.cn,PROXY
+HOST-SUFFIX,fetion-portal.com,PROXY
+HOST-SUFFIX,fetionpic.com,PROXY
+HOST-SUFFIX,fxltsbl.com,PROXY
+HOST-SUFFIX,lovev.cn,PROXY
+HOST-SUFFIX,lovev.com,PROXY
+HOST-SUFFIX,migu.cn,PROXY
+HOST-SUFFIX,migucc.cn,PROXY
+HOST-SUFFIX,migucdn.cn,PROXY
+HOST-SUFFIX,migucloud.com,PROXY
+HOST-SUFFIX,migufm.com,PROXY
+HOST-SUFFIX,migugk.com,PROXY
+HOST-SUFFIX,migutv.com,PROXY
+HOST-SUFFIX,miguvideo.com,PROXY
+HOST-SUFFIX,miguvideo.com.cn,PROXY
+HOST-SUFFIX,mmarket.com,PROXY
+HOST-SUFFIX,mmarket6.com,PROXY
+HOST-SUFFIX,monternet.com,PROXY
+HOST-SUFFIX,warmchina121.com,PROXY
+HOST-SUFFIX,zdsdp.com,PROXY
+IP-CIDR,117.161.2.5/32,PROXY

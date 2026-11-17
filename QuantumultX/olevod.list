@@ -1,0 +1,11 @@
+# Olevod
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Olevod.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,haiwaikan.com,PROXY
+HOST-SUFFIX,iole.tv,PROXY
+HOST-SUFFIX,olehd.com,PROXY
+HOST-SUFFIX,olelive.com,PROXY
+HOST-SUFFIX,olevod.com,PROXY
+HOST-SUFFIX,olevod.io,PROXY
+HOST-SUFFIX,olevod.tv,PROXY
+HOST-SUFFIX,olevodtv.com,PROXY

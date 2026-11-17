@@ -1,0 +1,6 @@
+# PSBC
+# Source: blackmatrix7/ios_rule_script rule/Loon/PSBC/PSBC.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,95580.net,PROXY
+HOST-SUFFIX,psbc.com,PROXY
+HOST-SUFFIX,psbcoa.com.cn,PROXY

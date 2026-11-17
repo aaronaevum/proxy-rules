@@ -1,0 +1,12 @@
+# WIX
+# Source: blackmatrix7/ios_rule_script rule/Loon/WIX/WIX.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,editorx.com,PROXY
+HOST-SUFFIX,parastorage.com,PROXY
+HOST-SUFFIX,wix-code.com,PROXY
+HOST-SUFFIX,wix.com,PROXY
+HOST-SUFFIX,wixanswers.com,PROXY
+HOST-SUFFIX,wixapps.net,PROXY
+HOST-SUFFIX,wixmp.com,PROXY
+HOST-SUFFIX,wixsite.com,PROXY
+HOST-SUFFIX,wixstatic.com,PROXY

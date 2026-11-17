@@ -1,0 +1,11 @@
+# Spotify
+# Source: ACL4SSR/ACL4SSR — Clash/Ruleset/Spotify.list — checked 2026-11-17
+# 上游文件无 IP 规则，故本文件不含 IP 行
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,pscdn.co,PROXY
+HOST-SUFFIX,scdn.co,PROXY
+HOST-SUFFIX,spoti.fi,PROXY
+HOST-SUFFIX,spotify.com,PROXY
+HOST-SUFFIX,spotifycdn.com,PROXY
+HOST-SUFFIX,spotifycdn.net,PROXY
+HOST-KEYWORD,-spotify-,PROXY

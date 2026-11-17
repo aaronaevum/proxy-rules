@@ -1,0 +1,44 @@
+# Alibaba
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Alibaba.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,1688.com,PROXY
+HOST-SUFFIX,aliapp.org,PROXY
+HOST-SUFFIX,alibaba.com,PROXY
+HOST-SUFFIX,alibabachengdun.com,PROXY
+HOST-SUFFIX,alibabacloud.com,PROXY
+HOST-SUFFIX,alibabausercontent.com,PROXY
+HOST-SUFFIX,alicdn.com,PROXY
+HOST-SUFFIX,alicloudccp.com,PROXY
+HOST-SUFFIX,aliexpress.com,PROXY
+HOST-SUFFIX,aliimg.com,PROXY
+HOST-SUFFIX,alikunlun.com,PROXY
+HOST-SUFFIX,alipay.com,PROXY
+HOST-SUFFIX,alipayobjects.com,PROXY
+HOST-SUFFIX,alisoft.com,PROXY
+HOST-SUFFIX,aliyun.com,PROXY
+HOST-SUFFIX,aliyuncdn.com,PROXY
+HOST-SUFFIX,aliyuncs.com,PROXY
+HOST-SUFFIX,aliyundrive.com,PROXY
+HOST-SUFFIX,aliyundrive.net,PROXY
+HOST-SUFFIX,amap.com,PROXY
+HOST-SUFFIX,autonavi.com,PROXY
+HOST-SUFFIX,dingtalk.com,PROXY
+HOST-SUFFIX,ele.me,PROXY
+HOST-SUFFIX,elemecdn.com,PROXY
+HOST-SUFFIX,hichina.com,PROXY
+HOST-SUFFIX,mmstat.com,PROXY
+HOST-SUFFIX,mxhichina.com,PROXY
+HOST-SUFFIX,qwen.ai,PROXY
+HOST-SUFFIX,soku.com,PROXY
+HOST-SUFFIX,taobao.com,PROXY
+HOST-SUFFIX,taobaocdn.com,PROXY
+HOST-SUFFIX,tbcache.com,PROXY
+HOST-SUFFIX,tbcdn.cn,PROXY
+HOST-SUFFIX,tbcdn.com,PROXY
+HOST-SUFFIX,tmall.com,PROXY
+HOST-SUFFIX,tmall.hk,PROXY
+HOST-SUFFIX,ucweb.com,PROXY
+HOST-SUFFIX,xiami.com,PROXY
+HOST-SUFFIX,xiami.net,PROXY
+HOST-SUFFIX,ykimg.com,PROXY
+HOST-SUFFIX,youku.com,PROXY

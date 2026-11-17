@@ -1,0 +1,10 @@
+# CHT
+# Source: blackmatrix7/ios_rule_script rule/Loon/CHT/CHT.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cht.com.tw,PROXY
+HOST-SUFFIX,chtf.org.tw,PROXY
+HOST-SUFFIX,emome.net,PROXY
+HOST-SUFFIX,gtlsca.nat.gov.tw,PROXY
+HOST-SUFFIX,hinet.net,PROXY
+HOST-SUFFIX,litv.tv,PROXY
+HOST-SUFFIX,xuite.net,PROXY

@@ -1,0 +1,23 @@
+# GameDownload
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/GameDownload.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,assets1.xboxlive.com,PROXY
+HOST-SUFFIX,assets2.xboxlive.com,PROXY
+HOST-SUFFIX,cdn.ubi.com,PROXY
+HOST-SUFFIX,client.hikarifield.co.jp,PROXY
+HOST-SUFFIX,download.cdp.bethesda.net,PROXY
+HOST-SUFFIX,download.epicgames.com,PROXY
+HOST-SUFFIX,download.hikarifield.co.jp,PROXY
+HOST-SUFFIX,download2.epicgames.com,PROXY
+HOST-SUFFIX,download3.epicgames.com,PROXY
+HOST-SUFFIX,download4.epicgames.com,PROXY
+HOST-SUFFIX,dyn.riotcdn.net,PROXY
+HOST-SUFFIX,epicgames-download1.akamaized.net,PROXY
+HOST-SUFFIX,gamedownloads-rockstargames-com.akamaized.net,PROXY
+HOST-SUFFIX,gog-cdn-lumen.secure2.footprint.net,PROXY
+HOST-SUFFIX,origin-a.akamaihd.net,PROXY
+HOST-SUFFIX,packagespc.xboxlive.com,PROXY
+HOST-SUFFIX,ssl-lvlt.cdn.ea.com,PROXY
+HOST-SUFFIX,uplaypc-s-ubisoft.cdn.ubionline.com.cn,PROXY
+HOST-SUFFIX,xvcf1.xboxlive.com,PROXY
+HOST-SUFFIX,xvcf2.xboxlive.com,PROXY

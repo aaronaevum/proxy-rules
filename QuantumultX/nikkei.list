@@ -1,0 +1,6 @@
+# Nikkei
+# Source: blackmatrix7/ios_rule_script rule/Loon/Nikkei/Nikkei.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,nikkei.co.jp,PROXY
+HOST-SUFFIX,nikkei.com,PROXY
+HOST-SUFFIX,nikkei.jp,PROXY

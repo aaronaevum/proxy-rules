@@ -1,0 +1,7 @@
+# HamiVideo
+# Source: blackmatrix7/ios_rule_script rule/Loon/HamiVideo/HamiVideo.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,hls-hichannel.cdn.hinet.net
+DOMAIN-SUFFIX,hamivideo.hinet.net
+DOMAIN-SUFFIX,ott.hinet.net
+DOMAIN-KEYWORD,hamivideo.cdn.hinet.net

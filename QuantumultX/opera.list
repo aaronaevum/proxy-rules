@@ -1,0 +1,25 @@
+# Opera
+# Source: blackmatrix7/ios_rule_script rule/Loon/Opera/Opera.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,1npq4.tk,PROXY
+HOST-SUFFIX,coastbyopera.com,PROXY
+HOST-SUFFIX,gamingbrowsers.com,PROXY
+HOST-SUFFIX,opera-api.com,PROXY
+HOST-SUFFIX,opera-api2.com,PROXY
+HOST-SUFFIX,opera-browser.com,PROXY
+HOST-SUFFIX,opera-mini.net,PROXY
+HOST-SUFFIX,opera.com,PROXY
+HOST-SUFFIX,opera.software,PROXY
+HOST-SUFFIX,operacdn.com,PROXY
+HOST-SUFFIX,operagx.com,PROXY
+HOST-SUFFIX,operasoftware.com,PROXY
+HOST-SUFFIX,otvs.tv,PROXY
+HOST-SUFFIX,xn--cer18jcpe41t.com,PROXY
+IP-CIDR,141.0.8.0/21,PROXY
+IP-CIDR,185.26.180.0/22,PROXY
+IP-CIDR,195.189.142.0/23,PROXY
+IP-CIDR,37.228.104.0/21,PROXY
+IP-CIDR,77.111.244.0/22,PROXY
+IP-CIDR,82.145.208.0/20,PROXY
+IP-CIDR,91.203.97.0/24,PROXY
+IP-CIDR6,2001:4c28::/32,PROXY

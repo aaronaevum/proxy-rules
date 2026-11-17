@@ -1,0 +1,7 @@
+# FanFou
+# Source: blackmatrix7/ios_rule_script rule/Loon/FanFou/FanFou.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,comox.cn,PROXY
+HOST-SUFFIX,comum.cn,PROXY
+HOST-SUFFIX,ifanfou.cn,PROXY
+HOST-SUFFIX,mlj130.cn,PROXY

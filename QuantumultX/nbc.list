@@ -1,0 +1,25 @@
+# NBC
+# Source: blackmatrix7/ios_rule_script rule/Loon/NBC/NBC.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,nbcstreaming.sc.omtrdc.net,PROXY
+HOST-SUFFIX,bravotv.com,PROXY
+HOST-SUFFIX,cnbc.com,PROXY
+HOST-SUFFIX,cnbcfm.com,PROXY
+HOST-SUFFIX,eluniverso.com,PROXY
+HOST-SUFFIX,eonline.com,PROXY
+HOST-SUFFIX,msnbc.com,PROXY
+HOST-SUFFIX,nbc-sports.go-vip.net,PROXY
+HOST-SUFFIX,nbc.co,PROXY
+HOST-SUFFIX,nbc.com,PROXY
+HOST-SUFFIX,nbcnews.com,PROXY
+HOST-SUFFIX,nbcsports.com,PROXY
+HOST-SUFFIX,nbcsports.h-cdn.com,PROXY
+HOST-SUFFIX,nbcudigitaladops.com,PROXY
+HOST-SUFFIX,nbcuni.com,PROXY
+HOST-SUFFIX,oxygen.com,PROXY
+HOST-SUFFIX,peacocktv.com,PROXY
+HOST-SUFFIX,s-nbcnews.com,PROXY
+HOST-SUFFIX,syfy.com,PROXY
+HOST-SUFFIX,telemundo.com,PROXY
+HOST-SUFFIX,universalkids.com,PROXY
+HOST-SUFFIX,usanetwork.com,PROXY

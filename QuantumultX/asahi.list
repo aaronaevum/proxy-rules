@@ -1,0 +1,10 @@
+# Asahi
+# Source: blackmatrix7/ios_rule_script rule/Loon/Asahi/Asahi.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,asahishimbun.sc.omtrdc.net,PROXY
+HOST-SUFFIX,aiasahi.jp,PROXY
+HOST-SUFFIX,asagaku.com,PROXY
+HOST-SUFFIX,asahi.com,PROXY
+HOST-SUFFIX,asahicom.jp,PROXY
+HOST-SUFFIX,asakonet.co.jp,PROXY
+HOST-SUFFIX,nikkansports.com,PROXY

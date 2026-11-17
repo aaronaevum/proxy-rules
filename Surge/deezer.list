@@ -1,0 +1,5 @@
+# Deezer
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Deezer.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,dzcdn.net

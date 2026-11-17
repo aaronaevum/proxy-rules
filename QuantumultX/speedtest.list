@@ -1,0 +1,11 @@
+# Speedtest
+# Source: blackmatrix7/ios_rule_script rule/Loon/Speedtest/Speedtest.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,fast.com,PROXY
+HOST-SUFFIX,ooklaserver.net,PROXY
+HOST-SUFFIX,speed.cloudflare.com,PROXY
+HOST-SUFFIX,speed.dler.io,PROXY
+HOST-SUFFIX,speedtest.co,PROXY
+HOST-SUFFIX,speedtest.net,PROXY
+HOST-SUFFIX,speedtestcustom.com,PROXY
+HOST-KEYWORD,speedtest,PROXY

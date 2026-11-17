@@ -1,0 +1,9 @@
+# HaiNanHangKong
+# Source: blackmatrix7/ios_rule_script rule/Loon/HaiNanHangKong/HaiNanHangKong.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,10044.cn,PROXY
+HOST-SUFFIX,hainanairlines.com,PROXY
+HOST-SUFFIX,hnacargo.com,PROXY
+HOST-SUFFIX,hnair.com,PROXY
+HOST-SUFFIX,hnair.net,PROXY
+HOST-KEYWORD,hnagroup,PROXY

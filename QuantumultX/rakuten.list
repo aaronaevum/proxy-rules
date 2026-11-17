@@ -1,0 +1,21 @@
+# Rakuten
+# Source: blackmatrix7/ios_rule_script rule/Loon/Rakuten/Rakuten.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ebates.com,PROXY
+HOST-SUFFIX,infoseek.co.jp,PROXY
+HOST-SUFFIX,o50.jp,PROXY
+HOST-SUFFIX,r10.to,PROXY
+HOST-SUFFIX,r10s.com,PROXY
+HOST-SUFFIX,r10s.jp,PROXY
+HOST-SUFFIX,rakuten-static.com,PROXY
+HOST-SUFFIX,rakuten.ca,PROXY
+HOST-SUFFIX,rakuten.co.jp,PROXY
+HOST-SUFFIX,rakuten.com,PROXY
+HOST-SUFFIX,rakuten.com.tw,PROXY
+HOST-SUFFIX,rakuten.ne.jp,PROXY
+HOST-SUFFIX,rakuten.tw,PROXY
+HOST-SUFFIX,rclon.com,PROXY
+HOST-SUFFIX,rebates.jp,PROXY
+HOST-SUFFIX,showtime.co.jp,PROXY
+HOST-SUFFIX,viber.co.jp,PROXY
+HOST-SUFFIX,viber.com,PROXY

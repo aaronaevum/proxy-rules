@@ -1,0 +1,23 @@
+# AliPay
+# Source: blackmatrix7/ios_rule_script rule/Loon/AliPay/AliPay.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,alipay-corp.com,PROXY
+HOST-SUFFIX,alipay-eco.com,PROXY
+HOST-SUFFIX,alipay-inc.com,PROXY
+HOST-SUFFIX,alipay-traffic.com,PROXY
+HOST-SUFFIX,alipay.cn,PROXY
+HOST-SUFFIX,alipay.com,PROXY
+HOST-SUFFIX,alipay.com.cn,PROXY
+HOST-SUFFIX,alipay.hk,PROXY
+HOST-SUFFIX,alipay.net,PROXY
+HOST-SUFFIX,alipaydesign.com,PROXY
+HOST-SUFFIX,alipaydev.com,PROXY
+HOST-SUFFIX,alipaydns.com,PROXY
+HOST-SUFFIX,alipayeshop.com,PROXY
+HOST-SUFFIX,alipaylog.com,PROXY
+HOST-SUFFIX,alipaymo.com,PROXY
+HOST-SUFFIX,alipayobjects.com,PROXY
+HOST-SUFFIX,alipayplus.com,PROXY
+HOST-SUFFIX,ifaa.org.cn,PROXY
+HOST-SUFFIX,luohanacademy.com,PROXY
+HOST-SUFFIX,sinopayment.com.cn,PROXY

@@ -1,0 +1,18 @@
+# Garena
+# Source: blackmatrix7/ios_rule_script rule/Loon/Garena/Garena.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,avatargarenanow-a.akamaihd.net,PROXY
+HOST-SUFFIX,cdngarenanow-a.akamaihd.net,PROXY
+HOST-SUFFIX,dlmobilegarena-a.akamaihd.net,PROXY
+HOST-SUFFIX,garena.co.id,PROXY
+HOST-SUFFIX,garena.co.th,PROXY
+HOST-SUFFIX,garena.com,PROXY
+HOST-SUFFIX,garena.live,PROXY
+HOST-SUFFIX,garena.my,PROXY
+HOST-SUFFIX,garena.ph,PROXY
+HOST-SUFFIX,garena.sg,PROXY
+HOST-SUFFIX,garena.tv,PROXY
+HOST-SUFFIX,garena.tw,PROXY
+HOST-SUFFIX,garena.vn,PROXY
+HOST-SUFFIX,garenanow.com,PROXY
+HOST-SUFFIX,seagroup.com,PROXY

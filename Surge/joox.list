@@ -1,0 +1,6 @@
+# JOOX
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/JOOX.list — checked 2026-11-17
+# Note: kept DOMAIN-KEYWORD verbatim (only way upstream covers those hosts): jooxweb-api
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,joox.com
+DOMAIN-KEYWORD,jooxweb-api

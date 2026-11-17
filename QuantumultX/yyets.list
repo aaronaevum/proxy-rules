@@ -1,0 +1,18 @@
+# YYeTs
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/YYeTs.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,got001.com,PROXY
+HOST-SUFFIX,p4pfile.com,PROXY
+HOST-SUFFIX,rrys.tv,PROXY
+HOST-SUFFIX,rrys2020.com,PROXY
+HOST-SUFFIX,yyets.com,PROXY
+HOST-SUFFIX,zimuzu.io,PROXY
+HOST-SUFFIX,zimuzu.tv,PROXY
+HOST-SUFFIX,zmz001.com,PROXY
+HOST-SUFFIX,zmz002.com,PROXY
+HOST-SUFFIX,zmz003.com,PROXY
+HOST-SUFFIX,zmz004.com,PROXY
+HOST-SUFFIX,zmz2019.com,PROXY
+HOST-SUFFIX,zmzapi.com,PROXY
+HOST-SUFFIX,zmzapi.net,PROXY
+HOST-SUFFIX,zmzfile.com,PROXY

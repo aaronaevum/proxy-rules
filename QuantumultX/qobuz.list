@@ -1,0 +1,36 @@
+# Qobuz
+# Source: blackmatrix7/ios_rule_script rule/Loon/Qobuz/Qobuz.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cobeuz.fr,PROXY
+HOST-SUFFIX,cobuz.fr,PROXY
+HOST-SUFFIX,cobuzz.fr,PROXY
+HOST-SUFFIX,kobuz.fr,PROXY
+HOST-SUFFIX,qobuz.at,PROXY
+HOST-SUFFIX,qobuz.be,PROXY
+HOST-SUFFIX,qobuz.biz,PROXY
+HOST-SUFFIX,qobuz.ca,PROXY
+HOST-SUFFIX,qobuz.ch,PROXY
+HOST-SUFFIX,qobuz.co.uk,PROXY
+HOST-SUFFIX,qobuz.com,PROXY
+HOST-SUFFIX,qobuz.de,PROXY
+HOST-SUFFIX,qobuz.eu,PROXY
+HOST-SUFFIX,qobuz.fi,PROXY
+HOST-SUFFIX,qobuz.fr,PROXY
+HOST-SUFFIX,qobuz.gr,PROXY
+HOST-SUFFIX,qobuz.hk,PROXY
+HOST-SUFFIX,qobuz.info,PROXY
+HOST-SUFFIX,qobuz.it,PROXY
+HOST-SUFFIX,qobuz.lt,PROXY
+HOST-SUFFIX,qobuz.lu,PROXY
+HOST-SUFFIX,qobuz.net,PROXY
+HOST-SUFFIX,qobuz.org,PROXY
+HOST-SUFFIX,qobuz.pl,PROXY
+HOST-SUFFIX,qobuz.ro,PROXY
+HOST-SUFFIX,qobuz.se,PROXY
+HOST-SUFFIX,qobuz.tv,PROXY
+HOST-SUFFIX,qobuz.us,PROXY
+HOST-SUFFIX,quobuz.com,PROXY
+HOST-SUFFIX,quobuz.fr,PROXY
+HOST-SUFFIX,static-qobuz.com,PROXY
+IP-CIDR,52.211.1.180/32,PROXY
+IP-CIDR,99.81.97.56/32,PROXY

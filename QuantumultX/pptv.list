@@ -1,0 +1,22 @@
+# PPTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/PPTV/PPTV.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bkrent.cn,PROXY
+HOST-SUFFIX,g1d.net,PROXY
+HOST-SUFFIX,iptv.com.cn,PROXY
+HOST-SUFFIX,jiwunote.com.cn,PROXY
+HOST-SUFFIX,kidkk.cn,PROXY
+HOST-SUFFIX,kidpp.cn,PROXY
+HOST-SUFFIX,kidsn.cn,PROXY
+HOST-SUFFIX,kidyy.cn,PROXY
+HOST-SUFFIX,pplive.cn,PROXY
+HOST-SUFFIX,pplive.com,PROXY
+HOST-SUFFIX,pplive.com.cn,PROXY
+HOST-SUFFIX,pplive.net,PROXY
+HOST-SUFFIX,pptv.com,PROXY
+HOST-SUFFIX,pptvdata.com,PROXY
+HOST-SUFFIX,pptvimg.com,PROXY
+HOST-SUFFIX,pptvnet.com,PROXY
+HOST-SUFFIX,pptvyun.com,PROXY
+HOST-SUFFIX,snrent.cn,PROXY
+HOST-SUFFIX,synacast.com,PROXY

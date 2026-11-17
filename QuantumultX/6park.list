@@ -1,0 +1,7 @@
+# 6park
+# Source: blackmatrix7/ios_rule_script rule/Loon/6park/6park.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,6park.com,PROXY
+HOST-SUFFIX,6parkbbs.com,PROXY
+HOST-SUFFIX,6parknews.com,PROXY
+HOST-SUFFIX,cool18.com,PROXY

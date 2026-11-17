@@ -1,0 +1,8 @@
+# EncoreTVB
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/EncoreTVB.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,bcbolt446c5271-a.akamaihd.net
+DOMAIN-SUFFIX,content.jwplatform.com
+DOMAIN-SUFFIX,edge.api.brightcove.com
+DOMAIN-SUFFIX,encoretvb.com
+DOMAIN-SUFFIX,videos-f.jwpsrv.com

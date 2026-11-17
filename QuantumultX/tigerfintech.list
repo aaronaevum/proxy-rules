@@ -1,0 +1,22 @@
+# TigerFintech
+# Source: blackmatrix7/ios_rule_script rule/Loon/TigerFintech/TigerFintech.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ftfast.com,PROXY
+HOST-SUFFIX,iotaskyt.com,PROXY
+HOST-SUFFIX,iotaskyty.com,PROXY
+HOST-SUFFIX,itiger.com,PROXY
+HOST-SUFFIX,itigergrowtha.com,PROXY
+HOST-SUFFIX,itigerup.com,PROXY
+HOST-SUFFIX,laohu8.com,PROXY
+HOST-SUFFIX,play-analytics.com,PROXY
+HOST-SUFFIX,skytigris.cn,PROXY
+HOST-SUFFIX,tbdesk.com,PROXY
+HOST-SUFFIX,tigerbbs.cn,PROXY
+HOST-SUFFIX,tigerbbs.com,PROXY
+HOST-SUFFIX,tigerbrokers.net,PROXY
+HOST-SUFFIX,tigerfintech.com,PROXY
+HOST-SUFFIX,tigertcp.cn,PROXY
+HOST-SUFFIX,tigr.link,PROXY
+HOST-SUFFIX,xiaohu8.com,PROXY
+HOST-SUFFIX,zhijianfengyi.cn,PROXY
+HOST-SUFFIX,zhijianfengyi.com,PROXY

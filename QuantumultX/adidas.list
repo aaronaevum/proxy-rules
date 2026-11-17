@@ -1,0 +1,22 @@
+# Adidas
+# Source: blackmatrix7/ios_rule_script rule/Loon/Adidas/Adidas.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,adidas.at,PROXY
+HOST-SUFFIX,adidas.be,PROXY
+HOST-SUFFIX,adidas.ch,PROXY
+HOST-SUFFIX,adidas.co.in,PROXY
+HOST-SUFFIX,adidas.co.uk,PROXY
+HOST-SUFFIX,adidas.com,PROXY
+HOST-SUFFIX,adidas.com.cn,PROXY
+HOST-SUFFIX,adidas.com.sa,PROXY
+HOST-SUFFIX,adidas.com.tw,PROXY
+HOST-SUFFIX,adidas.cz,PROXY
+HOST-SUFFIX,adidas.de,PROXY
+HOST-SUFFIX,adidas.dk,PROXY
+HOST-SUFFIX,adidas.hu,PROXY
+HOST-SUFFIX,adidas.ie,PROXY
+HOST-SUFFIX,adidas.it,PROXY
+HOST-SUFFIX,adidas.nl,PROXY
+HOST-SUFFIX,adidas.pl,PROXY
+HOST-SUFFIX,adidas.ru,PROXY
+HOST-SUFFIX,adidas.se,PROXY

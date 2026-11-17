@@ -1,0 +1,20 @@
+# SteamRegionCheck
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/SteamRegionCheck.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ext1-hkg1.steamserver.net,PROXY
+HOST-SUFFIX,ext1-lax1.steamserver.net,PROXY
+HOST-SUFFIX,ext1-sgp1.steamserver.net,PROXY
+HOST-SUFFIX,ext1-tyo3.steamserver.net,PROXY
+HOST-SUFFIX,ext2-hkg1.steamserver.net,PROXY
+HOST-SUFFIX,ext2-lax1.steamserver.net,PROXY
+HOST-SUFFIX,ext2-sgp1.steamserver.net,PROXY
+HOST-SUFFIX,ext2-tyo3.steamserver.net,PROXY
+HOST-SUFFIX,ext3-hkg1.steamserver.net,PROXY
+HOST-SUFFIX,ext3-sgp1.steamserver.net,PROXY
+HOST-SUFFIX,ext3-tyo3.steamserver.net,PROXY
+HOST-SUFFIX,ext4-hkg1.steamserver.net,PROXY
+HOST-SUFFIX,ext4-sgp1.steamserver.net,PROXY
+HOST-SUFFIX,ext4-tyo3.steamserver.net,PROXY
+HOST-SUFFIX,ext5-hkg1.steamserver.net,PROXY
+HOST-SUFFIX,ext6-hkg1.steamserver.net,PROXY
+HOST-SUFFIX,ext7-hkg1.steamserver.net,PROXY

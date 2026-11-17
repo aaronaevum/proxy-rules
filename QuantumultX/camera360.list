@@ -1,0 +1,11 @@
+# Camera360
+# Source: blackmatrix7/ios_rule_script rule/Loon/Camera360/Camera360.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,360in.com,PROXY
+HOST-SUFFIX,52photo.com,PROXY
+HOST-SUFFIX,c360dn.com,PROXY
+HOST-SUFFIX,camera360.com,PROXY
+HOST-SUFFIX,saladvideo.com,PROXY
+HOST-SUFFIX,yipai.info,PROXY
+HOST-SUFFIX,yipai360.com,PROXY
+HOST-SUFFIX,ypjc.cloud,PROXY

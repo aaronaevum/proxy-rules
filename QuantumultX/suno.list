@@ -1,0 +1,5 @@
+# Suno
+# Source: VPSDance/ai-proxy-rules — rules/loon/suno.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,suno.ai,PROXY
+HOST-SUFFIX,suno.com,PROXY

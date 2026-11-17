@@ -1,0 +1,19 @@
+# Iqiyi
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Iqiyi.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,71.am
+DOMAIN-SUFFIX,71edge.com
+DOMAIN-SUFFIX,inter.ptqy.gitv.tv
+DOMAIN-SUFFIX,iq.com
+DOMAIN-SUFFIX,iqiyi.com
+DOMAIN-SUFFIX,iqiyipic.com
+DOMAIN-SUFFIX,ppsimg.com
+DOMAIN-SUFFIX,qiyi.com
+DOMAIN-SUFFIX,qiyipic.com
+DOMAIN-SUFFIX,qy.net
+IP-CIDR,23.40.241.251/32
+IP-CIDR,23.40.242.10/32
+IP-CIDR,103.44.56.0/22
+IP-CIDR,118.26.32.0/23
+IP-CIDR,118.26.120.0/24
+IP-CIDR,223.119.62.225/28

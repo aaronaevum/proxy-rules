@@ -1,0 +1,23 @@
+# SFExpress
+# Source: blackmatrix7/ios_rule_script rule/Loon/SFExpress/SFExpress.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,feng1.com,PROXY
+HOST-SUFFIX,fslinker.com,PROXY
+HOST-SUFFIX,hbjia.net,PROXY
+HOST-SUFFIX,rongechain.com,PROXY
+HOST-SUFFIX,sf-airlines.com,PROXY
+HOST-SUFFIX,sf-cityrush.com,PROXY
+HOST-SUFFIX,sf-express.com,PROXY
+HOST-SUFFIX,sf-financial.com,PROXY
+HOST-SUFFIX,sf-intra-city.com,PROXY
+HOST-SUFFIX,sf-jf.com,PROXY
+HOST-SUFFIX,sf-saas.cn,PROXY
+HOST-SUFFIX,sf-saas.com,PROXY
+HOST-SUFFIX,sf-saas.com.cn,PROXY
+HOST-SUFFIX,sf-tech.com.cn,PROXY
+HOST-SUFFIX,sf.cn,PROXY
+HOST-SUFFIX,sfair.com,PROXY
+HOST-SUFFIX,sfbuy.com,PROXY
+HOST-SUFFIX,sfcar.hk,PROXY
+HOST-SUFFIX,sffix.cn,PROXY
+HOST-SUFFIX,sfgy.org,PROXY

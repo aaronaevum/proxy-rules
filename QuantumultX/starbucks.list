@@ -1,0 +1,35 @@
+# Starbucks
+# Source: blackmatrix7/ios_rule_script rule/Loon/Starbucks/Starbucks.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,sbux.com.my,PROXY
+HOST-SUFFIX,sbuxcard.com,PROXY
+HOST-SUFFIX,starbucks-stars.com,PROXY
+HOST-SUFFIX,starbucks.ad,PROXY
+HOST-SUFFIX,starbucks.at,PROXY
+HOST-SUFFIX,starbucks.be,PROXY
+HOST-SUFFIX,starbucks.bg,PROXY
+HOST-SUFFIX,starbucks.ca,PROXY
+HOST-SUFFIX,starbucks.ch,PROXY
+HOST-SUFFIX,starbucks.co.id,PROXY
+HOST-SUFFIX,starbucks.co.jp,PROXY
+HOST-SUFFIX,starbucks.co.nz,PROXY
+HOST-SUFFIX,starbucks.co.th,PROXY
+HOST-SUFFIX,starbucks.co.uk,PROXY
+HOST-SUFFIX,starbucks.co.za,PROXY
+HOST-SUFFIX,starbucks.com,PROXY
+HOST-SUFFIX,starbucks.com.ar,PROXY
+HOST-SUFFIX,starbucks.com.bn,PROXY
+HOST-SUFFIX,starbucks.com.cn,PROXY
+HOST-SUFFIX,starbucks.com.co,PROXY
+HOST-SUFFIX,starbucks.com.cy,PROXY
+HOST-SUFFIX,starbucks.com.gr,PROXY
+HOST-SUFFIX,starbucks.com.hk,PROXY
+HOST-SUFFIX,starbucks.com.kh,PROXY
+HOST-SUFFIX,starbucks.com.kz,PROXY
+HOST-SUFFIX,starbucks.com.mx,PROXY
+HOST-SUFFIX,starbucks.com.my,PROXY
+HOST-SUFFIX,starbucks.de,PROXY
+HOST-SUFFIX,starbucks.fr,PROXY
+HOST-SUFFIX,starbucks.ie,PROXY
+HOST-SUFFIX,starbucksathome.com,PROXY
+HOST-SUFFIX,starbucksreserve.com,PROXY

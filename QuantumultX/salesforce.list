@@ -1,0 +1,16 @@
+# Salesforce
+# Source: blackmatrix7/ios_rule_script rule/Loon/Salesforce/Salesforce.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,force.com,PROXY
+HOST-SUFFIX,heroku.com,PROXY
+HOST-SUFFIX,herokuapp.com,PROXY
+HOST-SUFFIX,herokucdn.com,PROXY
+HOST-SUFFIX,mulesoft.com,PROXY
+HOST-SUFFIX,salesforce.com,PROXY
+HOST-SUFFIX,salesforce.org,PROXY
+HOST-SUFFIX,salesforceliveagent.com,PROXY
+HOST-SUFFIX,sfdcdigital.com,PROXY
+HOST-SUFFIX,sfdcstatic.com,PROXY
+HOST-SUFFIX,tableau.com,PROXY
+HOST-SUFFIX,trailblazer.me,PROXY
+HOST-SUFFIX,trailhead.com,PROXY

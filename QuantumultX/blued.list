@@ -1,0 +1,36 @@
+# Blued
+# Source: blackmatrix7/ios_rule_script rule/Loon/Blued/Blued.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,bf99.com,PROXY
+HOST-SUFFIX,bldimg.com,PROXY
+HOST-SUFFIX,bldlive.com,PROXY
+HOST-SUFFIX,blue-city.com,PROXY
+HOST-SUFFIX,blued.cdn-gw-dv.net,PROXY
+HOST-SUFFIX,blued.cn,PROXY
+HOST-SUFFIX,blued.com,PROXY
+HOST-SUFFIX,blued.gw-dv.net,PROXY
+HOST-SUFFIX,bluedgames.cn,PROXY
+HOST-SUFFIX,bluedgames.com,PROXY
+HOST-SUFFIX,bluedimg.cn,PROXY
+HOST-SUFFIX,bluedimg.com,PROXY
+HOST-SUFFIX,budimg.cn,PROXY
+HOST-SUFFIX,caihongqi.com,PROXY
+HOST-SUFFIX,danlan.org,PROXY
+HOST-SUFFIX,danlancare.cn,PROXY
+HOST-SUFFIX,danlancare.com,PROXY
+HOST-SUFFIX,danlanlove.cn,PROXY
+HOST-SUFFIX,danlanlove.com,PROXY
+HOST-SUFFIX,fleeper.com,PROXY
+HOST-SUFFIX,irisdt.cn,PROXY
+HOST-SUFFIX,irisdt.com,PROXY
+HOST-SUFFIX,irisdt.net,PROXY
+HOST-SUFFIX,irisgw.cn,PROXY
+HOST-SUFFIX,irisgw.com,PROXY
+HOST-SUFFIX,irisgw.net,PROXY
+HOST-SUFFIX,ourbluecity.cn,PROXY
+HOST-SUFFIX,ourbluecity.com,PROXY
+HOST-SUFFIX,xiaogegelive.cn,PROXY
+HOST-SUFFIX,xiaogegelive.com,PROXY
+HOST-SUFFIX,xiaolanapp.com,PROXY
+HOST-SUFFIX,yijian-app.cn,PROXY
+HOST-SUFFIX,yijian-app.com,PROXY

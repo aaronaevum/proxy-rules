@@ -1,0 +1,8 @@
+# PChome
+# Source: blackmatrix7/ios_rule_script rule/Loon/PChome/PChome.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ecapi-pchome.cdn.hinet.net,PROXY
+HOST-SUFFIX,ecimg.tw,PROXY
+HOST-SUFFIX,pchome.com.tw,PROXY
+HOST-SUFFIX,pchomepay.com.tw,PROXY
+HOST-SUFFIX,pcloud.tw,PROXY

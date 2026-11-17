@@ -1,0 +1,17 @@
+# Sina
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Sina.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,leju.com,PROXY
+HOST-SUFFIX,miaopai.com,PROXY
+HOST-SUFFIX,sina.cn,PROXY
+HOST-SUFFIX,sina.com,PROXY
+HOST-SUFFIX,sina.com.cn,PROXY
+HOST-SUFFIX,sinaapp.cn,PROXY
+HOST-SUFFIX,sinaapp.com,PROXY
+HOST-SUFFIX,sinaimg.cn,PROXY
+HOST-SUFFIX,sinaimg.com,PROXY
+HOST-SUFFIX,weibo.cn,PROXY
+HOST-SUFFIX,weibo.com,PROXY
+HOST-SUFFIX,weibocdn.cn,PROXY
+HOST-SUFFIX,weibocdn.com,PROXY
+HOST-SUFFIX,xiaoka.tv,PROXY

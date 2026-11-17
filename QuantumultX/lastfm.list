@@ -1,0 +1,34 @@
+# LastFM
+# Source: blackmatrix7/ios_rule_script rule/Loon/LastFM/LastFM.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,last.us11.list-manage.com,PROXY
+HOST-SUFFIX,lastfm-img2.akamaized.net,PROXY
+HOST-SUFFIX,audioscrobbler.com,PROXY
+HOST-SUFFIX,bbfc1.tk,PROXY
+HOST-SUFFIX,bc9oa.tk,PROXY
+HOST-SUFFIX,bvuno.tk,PROXY
+HOST-SUFFIX,cqyos.tk,PROXY
+HOST-SUFFIX,fuckyeahtfx.com,PROXY
+HOST-SUFFIX,halkz.tk,PROXY
+HOST-SUFFIX,itnnl.tk,PROXY
+HOST-SUFFIX,jdw1v.tk,PROXY
+HOST-SUFFIX,kn5ak.tk,PROXY
+HOST-SUFFIX,kwcnn.tk,PROXY
+HOST-SUFFIX,last.fm,PROXY
+HOST-SUFFIX,lastfm.cn,PROXY
+HOST-SUFFIX,lastfm.de,PROXY
+HOST-SUFFIX,lastfm.es,PROXY
+HOST-SUFFIX,lastfm.eu,PROXY
+HOST-SUFFIX,lastfm.freetls.fastly.net,PROXY
+HOST-SUFFIX,lastfm.ph,PROXY
+HOST-SUFFIX,lastfm.pl,PROXY
+HOST-SUFFIX,lastfm.ru,PROXY
+HOST-SUFFIX,lastfmpresents.com,PROXY
+HOST-SUFFIX,mwrel.tk,PROXY
+HOST-SUFFIX,oilofhaemony.com,PROXY
+HOST-SUFFIX,ouchmonkey.com,PROXY
+HOST-SUFFIX,pqqx2.tk,PROXY
+HOST-SUFFIX,rfnva.tk,PROXY
+HOST-SUFFIX,rmohl.tk,PROXY
+HOST-SUFFIX,tnjqk.tk,PROXY
+HOST-SUFFIX,wznka.tk,PROXY

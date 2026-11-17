@@ -1,0 +1,37 @@
+# ChinaUnicom
+# Source: blackmatrix7/ios_rule_script rule/Loon/ChinaUnicom/ChinaUnicom.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,10010.cn,PROXY
+HOST-SUFFIX,10010.com,PROXY
+HOST-SUFFIX,10010.com.cn,PROXY
+HOST-SUFFIX,10010.net,PROXY
+HOST-SUFFIX,17wo.cn,PROXY
+HOST-SUFFIX,chinaunicom.cn,PROXY
+HOST-SUFFIX,chinaunicom.com,PROXY
+HOST-SUFFIX,chinaunicom.com.cn,PROXY
+HOST-SUFFIX,chinaunicom.com.hk,PROXY
+HOST-SUFFIX,chinaunicombidding.cn,PROXY
+HOST-SUFFIX,chinaunicomglobal.com,PROXY
+HOST-SUFFIX,cu5gaia.cn,PROXY
+HOST-SUFFIX,cu5gaia.com,PROXY
+HOST-SUFFIX,cuecp.cn,PROXY
+HOST-SUFFIX,cupb.cn,PROXY
+HOST-SUFFIX,e-engine.com.cn,PROXY
+HOST-SUFFIX,gd10010.cn,PROXY
+HOST-SUFFIX,gd116114.net.cn,PROXY
+HOST-SUFFIX,gd165.com,PROXY
+HOST-SUFFIX,gnoc.com.cn,PROXY
+HOST-SUFFIX,mucfc.com,PROXY
+HOST-SUFFIX,mychinaunicom.com,PROXY
+HOST-SUFFIX,unicomgd.com,PROXY
+HOST-SUFFIX,unicompayment.cn,PROXY
+HOST-SUFFIX,unicompayment.com,PROXY
+HOST-SUFFIX,unicompayment.net,PROXY
+HOST-SUFFIX,unicompayment.org,PROXY
+HOST-SUFFIX,unimip.cn,PROXY
+HOST-SUFFIX,wo-link.tech,PROXY
+HOST-SUFFIX,wo.cn,PROXY
+HOST-SUFFIX,wo.com.cn,PROXY
+HOST-SUFFIX,wobaif.com,PROXY
+HOST-SUFFIX,wom186.com,PROXY
+IP-CIDR,113.200.56.63/32,PROXY

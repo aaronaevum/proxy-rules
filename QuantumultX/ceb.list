@@ -1,0 +1,18 @@
+# CEB
+# Source: blackmatrix7/ios_rule_script rule/Loon/CEB/CEB.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cebbank.com,PROXY
+HOST-SUFFIX,ceblease.com,PROXY
+HOST-SUFFIX,eb-ind.com,PROXY
+HOST-SUFFIX,ebasset.com,PROXY
+HOST-SUFFIX,ebchina.com,PROXY
+HOST-SUFFIX,ebchinaintl.com,PROXY
+HOST-SUFFIX,ebf.com.cn,PROXY
+HOST-SUFFIX,ebfcn.com,PROXY
+HOST-SUFFIX,ebfortune.com,PROXY
+HOST-SUFFIX,ebscn-am.com,PROXY
+HOST-SUFFIX,ebscn.com,PROXY
+HOST-SUFFIX,ebtrust.com,PROXY
+HOST-SUFFIX,everbright.com,PROXY
+HOST-SUFFIX,secec.com,PROXY
+HOST-SUFFIX,sunlife-everbright.com,PROXY

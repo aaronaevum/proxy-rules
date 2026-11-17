@@ -1,0 +1,9 @@
+# myTVSUPER
+# Source: blackmatrix7/ios_rule_script rule/Loon/myTVSUPER/myTVSUPER.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,mytvsuperlimited.hb.omtrdc.net,PROXY
+HOST-SUFFIX,mytvsuperlimited.sc.omtrdc.net,PROXY
+HOST-SUFFIX,mytvsuper.com,PROXY
+HOST-SUFFIX,tvb.com,PROXY
+HOST-KEYWORD,nowtv100,PROXY
+HOST-KEYWORD,rthklive,PROXY

@@ -1,0 +1,19 @@
+# SkyGO
+# Source: blackmatrix7/ios_rule_script rule/Loon/SkyGO/SkyGO.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com,PROXY
+HOST-SUFFIX,clientstream.launchdarkly.com,PROXY
+HOST-SUFFIX,sky.com.ssl.d1.sc.omtrdc.net,PROXY
+HOST-SUFFIX,2cnt.net,PROXY
+HOST-SUFFIX,epgsky.com,PROXY
+HOST-SUFFIX,eu.ems.eos.comcast.com,PROXY
+HOST-SUFFIX,sky.com,PROXY
+HOST-SUFFIX,skyanywhere.com,PROXY
+HOST-SUFFIX,skycdp.com,PROXY
+HOST-SUFFIX,skygo.co.nz,PROXY
+HOST-SUFFIX,skysports.com,PROXY
+HOST-SUFFIX,xcal.tv,PROXY
+HOST-SUFFIX,xmidt-eu.comcast.net,PROXY
+HOST-KEYWORD,bskyb,PROXY
+HOST-KEYWORD,skygo,PROXY
+HOST-KEYWORD,skyliveuk,PROXY

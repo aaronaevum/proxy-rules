@@ -1,0 +1,20 @@
+# SteamRegionCheck
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/SteamRegionCheck.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,ext1-hkg1.steamserver.net
+DOMAIN-SUFFIX,ext1-lax1.steamserver.net
+DOMAIN-SUFFIX,ext1-sgp1.steamserver.net
+DOMAIN-SUFFIX,ext1-tyo3.steamserver.net
+DOMAIN-SUFFIX,ext2-hkg1.steamserver.net
+DOMAIN-SUFFIX,ext2-lax1.steamserver.net
+DOMAIN-SUFFIX,ext2-sgp1.steamserver.net
+DOMAIN-SUFFIX,ext2-tyo3.steamserver.net
+DOMAIN-SUFFIX,ext3-hkg1.steamserver.net
+DOMAIN-SUFFIX,ext3-sgp1.steamserver.net
+DOMAIN-SUFFIX,ext3-tyo3.steamserver.net
+DOMAIN-SUFFIX,ext4-hkg1.steamserver.net
+DOMAIN-SUFFIX,ext4-sgp1.steamserver.net
+DOMAIN-SUFFIX,ext4-tyo3.steamserver.net
+DOMAIN-SUFFIX,ext5-hkg1.steamserver.net
+DOMAIN-SUFFIX,ext6-hkg1.steamserver.net
+DOMAIN-SUFFIX,ext7-hkg1.steamserver.net

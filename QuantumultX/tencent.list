@@ -1,0 +1,22 @@
+# Tencent
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Tencent.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,foxmail.com,PROXY
+HOST-SUFFIX,gtimg.com,PROXY
+HOST-SUFFIX,idqqimg.com,PROXY
+HOST-SUFFIX,igamecj.com,PROXY
+HOST-SUFFIX,myapp.com,PROXY
+HOST-SUFFIX,myqcloud.com,PROXY
+HOST-SUFFIX,qq.com,PROXY
+HOST-SUFFIX,qqmail.com,PROXY
+HOST-SUFFIX,qqurl.com,PROXY
+HOST-SUFFIX,smtcdns.com,PROXY
+HOST-SUFFIX,smtcdns.net,PROXY
+HOST-SUFFIX,soso.com,PROXY
+HOST-SUFFIX,tencent-cloud.net,PROXY
+HOST-SUFFIX,tencent.com,PROXY
+HOST-SUFFIX,tencentmind.com,PROXY
+HOST-SUFFIX,tenpay.com,PROXY
+HOST-SUFFIX,wechat.com,PROXY
+HOST-SUFFIX,weixin.com,PROXY
+HOST-SUFFIX,weiyun.com,PROXY

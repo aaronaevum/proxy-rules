@@ -1,0 +1,20 @@
+# Dropbox
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dropbox/Dropbox.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,db.tt,PROXY
+HOST-SUFFIX,dropbox-dns.com,PROXY
+HOST-SUFFIX,dropbox.com,PROXY
+HOST-SUFFIX,dropbox.tech,PROXY
+HOST-SUFFIX,dropbox.zendesk.com,PROXY
+HOST-SUFFIX,dropboxapi.com,PROXY
+HOST-SUFFIX,dropboxbusiness.com,PROXY
+HOST-SUFFIX,dropboxcaptcha.com,PROXY
+HOST-SUFFIX,dropboxforum.com,PROXY
+HOST-SUFFIX,dropboxforums.com,PROXY
+HOST-SUFFIX,dropboxinsiders.com,PROXY
+HOST-SUFFIX,dropboxmail.com,PROXY
+HOST-SUFFIX,dropboxpartners.com,PROXY
+HOST-SUFFIX,dropboxstatic.com,PROXY
+HOST-SUFFIX,dropboxusercontent.com,PROXY
+HOST-SUFFIX,getdropbox.com,PROXY
+HOST-SUFFIX,paper-attachments.s3.amazonaws.com,PROXY

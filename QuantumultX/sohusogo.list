@@ -1,0 +1,13 @@
+# SohuSogo
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/SohuSogo.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,go2map.com,PROXY
+HOST-SUFFIX,sogo.com,PROXY
+HOST-SUFFIX,sogou.com,PROXY
+HOST-SUFFIX,sogoucdn.com,PROXY
+HOST-SUFFIX,sohu-inc.com,PROXY
+HOST-SUFFIX,sohu.com,PROXY
+HOST-SUFFIX,sohucs.com,PROXY
+HOST-SUFFIX,sohuno.com,PROXY
+HOST-SUFFIX,sohurdc.com,PROXY
+HOST-SUFFIX,v-56.com,PROXY

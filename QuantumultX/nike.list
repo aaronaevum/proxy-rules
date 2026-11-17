@@ -1,0 +1,14 @@
+# Nike
+# Source: blackmatrix7/ios_rule_script rule/Loon/Nike/Nike.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,nike.com,PROXY
+HOST-SUFFIX,nike.com.br,PROXY
+HOST-SUFFIX,nike.com.hk,PROXY
+HOST-SUFFIX,nikecdn.com,PROXY
+HOST-SUFFIX,nikecloud.com,PROXY
+HOST-SUFFIX,nikeinc.com.cn,PROXY
+HOST-SUFFIX,nikestore.com.au,PROXY
+HOST-SUFFIX,niketracking.com,PROXY
+HOST-SUFFIX,static-nike.com,PROXY
+HOST-SUFFIX,swoo.sh,PROXY
+HOST-SUFFIX,swoosh.com,PROXY

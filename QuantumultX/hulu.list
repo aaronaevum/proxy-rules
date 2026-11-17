@@ -1,0 +1,10 @@
+# Hulu
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Hulu.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cws-hulu.conviva.com,PROXY
+HOST-SUFFIX,hulu.com,PROXY
+HOST-SUFFIX,hulu.hb.omtrdc.net,PROXY
+HOST-SUFFIX,hulu.sc.omtrdc.net,PROXY
+HOST-SUFFIX,huluad.com,PROXY
+HOST-SUFFIX,huluim.com,PROXY
+HOST-SUFFIX,hulustream.com,PROXY

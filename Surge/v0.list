@@ -1,0 +1,5 @@
+# v0
+# Source: VPSDance/ai-proxy-rules — rules/loon/v0.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev

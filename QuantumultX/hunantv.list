@@ -1,0 +1,10 @@
+# HunanTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/HunanTV/HunanTV.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,hifuntv.com,PROXY
+HOST-SUFFIX,hitv.com,PROXY
+HOST-SUFFIX,hunaniptv.com,PROXY
+HOST-SUFFIX,hunantv.com,PROXY
+HOST-SUFFIX,imgo.tv,PROXY
+HOST-SUFFIX,mgtv.com,PROXY
+HOST-SUFFIX,tazai.com,PROXY

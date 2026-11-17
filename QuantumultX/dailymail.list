@@ -1,0 +1,20 @@
+# Dailymail
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dailymail/Dailymail.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,anm.co.uk,PROXY
+HOST-SUFFIX,dailym.ai,PROXY
+HOST-SUFFIX,dailymail.co.uk,PROXY
+HOST-SUFFIX,dailymail.com,PROXY
+HOST-SUFFIX,dailymail.com.au,PROXY
+HOST-SUFFIX,dailymail.dk,PROXY
+HOST-SUFFIX,dailymailonline.com,PROXY
+HOST-SUFFIX,dmgmediaprivacy.co.uk,PROXY
+HOST-SUFFIX,mailhealth.com,PROXY
+HOST-SUFFIX,mailonline.co.uk,PROXY
+HOST-SUFFIX,mailonline.com,PROXY
+HOST-SUFFIX,mailonsunday.co.uk,PROXY
+HOST-SUFFIX,mailonsunday.ie,PROXY
+HOST-SUFFIX,metro.co.uk,PROXY
+HOST-SUFFIX,mol.im,PROXY
+HOST-SUFFIX,thisismoney.co.uk,PROXY
+HOST-SUFFIX,thismon.ee,PROXY

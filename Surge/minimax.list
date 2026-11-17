@@ -1,0 +1,7 @@
+# MiniMax
+# Source: VPSDance/ai-proxy-rules — rules/loon/minimax.list — checked 2026-11-17
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN,api.minimax.io
+DOMAIN,api.minimaxi.com
+DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,xingyeai.com

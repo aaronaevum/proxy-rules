@@ -1,0 +1,19 @@
+# DingXiangYuan
+# Source: blackmatrix7/ios_rule_script rule/Loon/DingXiangYuan/DingXiangYuan.list — checked 2026-11-17
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,0dxy.cn,PROXY
+HOST-SUFFIX,biomart.cn,PROXY
+HOST-SUFFIX,centerwatch.cn,PROXY
+HOST-SUFFIX,crou.cn,PROXY
+HOST-SUFFIX,dxy.cn,PROXY
+HOST-SUFFIX,dxy.com,PROXY
+HOST-SUFFIX,dxy.me,PROXY
+HOST-SUFFIX,dxy.net,PROXY
+HOST-SUFFIX,dxycdn.com,PROXY
+HOST-SUFFIX,dxyer.cn,PROXY
+HOST-SUFFIX,dxyer.com,PROXY
+HOST-SUFFIX,guanlannet.com,PROXY
+HOST-SUFFIX,jobmd.cn,PROXY
+HOST-SUFFIX,linkmed.com.cn,PROXY
+HOST-SUFFIX,mdnews.cn,PROXY
+HOST-SUFFIX,pubmed.cn,PROXY
