@@ -1,0 +1,5 @@
+# FuboTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/FuboTV/FuboTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,fubo.tv,PROXY
+  - DOMAIN-SUFFIX,fubotv.com,PROXY

@@ -1,0 +1,9 @@
+# myTVSUPER
+# Source: blackmatrix7/ios_rule_script rule/Loon/myTVSUPER/myTVSUPER.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,mytvsuperlimited.hb.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,mytvsuperlimited.sc.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,mytvsuper.com,PROXY
+  - DOMAIN-SUFFIX,tvb.com,PROXY
+  - DOMAIN-KEYWORD,nowtv100,PROXY
+  - DOMAIN-KEYWORD,rthklive,PROXY

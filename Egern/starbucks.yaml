@@ -1,0 +1,35 @@
+# Starbucks
+# Source: blackmatrix7/ios_rule_script rule/Loon/Starbucks/Starbucks.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,sbux.com.my,PROXY
+  - DOMAIN-SUFFIX,sbuxcard.com,PROXY
+  - DOMAIN-SUFFIX,starbucks-stars.com,PROXY
+  - DOMAIN-SUFFIX,starbucks.ad,PROXY
+  - DOMAIN-SUFFIX,starbucks.at,PROXY
+  - DOMAIN-SUFFIX,starbucks.be,PROXY
+  - DOMAIN-SUFFIX,starbucks.bg,PROXY
+  - DOMAIN-SUFFIX,starbucks.ca,PROXY
+  - DOMAIN-SUFFIX,starbucks.ch,PROXY
+  - DOMAIN-SUFFIX,starbucks.co.id,PROXY
+  - DOMAIN-SUFFIX,starbucks.co.jp,PROXY
+  - DOMAIN-SUFFIX,starbucks.co.nz,PROXY
+  - DOMAIN-SUFFIX,starbucks.co.th,PROXY
+  - DOMAIN-SUFFIX,starbucks.co.uk,PROXY
+  - DOMAIN-SUFFIX,starbucks.co.za,PROXY
+  - DOMAIN-SUFFIX,starbucks.com,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.ar,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.bn,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.cn,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.co,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.cy,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.gr,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.hk,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.kh,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.kz,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.mx,PROXY
+  - DOMAIN-SUFFIX,starbucks.com.my,PROXY
+  - DOMAIN-SUFFIX,starbucks.de,PROXY
+  - DOMAIN-SUFFIX,starbucks.fr,PROXY
+  - DOMAIN-SUFFIX,starbucks.ie,PROXY
+  - DOMAIN-SUFFIX,starbucksathome.com,PROXY
+  - DOMAIN-SUFFIX,starbucksreserve.com,PROXY

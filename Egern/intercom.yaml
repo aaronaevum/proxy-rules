@@ -1,0 +1,7 @@
+# Intercom
+# Source: blackmatrix7/ios_rule_script rule/Loon/Intercom/Intercom.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,intercom.com,PROXY
+  - DOMAIN-SUFFIX,intercom.io,PROXY
+  - DOMAIN-SUFFIX,intercomassets.com,PROXY
+  - DOMAIN-SUFFIX,intercomcdn.com,PROXY

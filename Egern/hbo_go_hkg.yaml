@@ -1,0 +1,21 @@
+# HBO_GO_HKG
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/HBO_GO_HKG.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net,PROXY
+  - DOMAIN-SUFFIX,dai3fd1oh325y.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,hboasia.com,PROXY
+  - DOMAIN-SUFFIX,hboasia1-i.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,hboasia2-i.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,hboasia3-i.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,hboasia4-i.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,hboasia5-i.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,hboasialive.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,hbogoasia.com,PROXY
+  - DOMAIN-SUFFIX,hbogoasia.hk,PROXY
+  - DOMAIN-SUFFIX,hbogoprod-vod.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,hbolb.onwardsmg.com,PROXY
+  - DOMAIN-SUFFIX,hbounify-prod.evergent.com,PROXY
+  - DOMAIN-SUFFIX,players.brightcove.net,PROXY
+  - DOMAIN-SUFFIX,s3-ap-southeast-1.amazonaws.com,PROXY

@@ -1,0 +1,5 @@
+# ABC
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/ABC.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,edgedatg.com,PROXY
+  - DOMAIN-SUFFIX,go.com,PROXY

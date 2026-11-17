@@ -1,0 +1,5 @@
+# Cohere
+# Source: VPSDance/ai-proxy-rules — rules/loon/cohere.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cohere.ai,PROXY
+  - DOMAIN-SUFFIX,cohere.com,PROXY

@@ -1,0 +1,6 @@
+# Disqus
+# Source: blackmatrix7/ios_rule_script rule/Loon/Disqus/Disqus.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,disqus.com,PROXY
+  - DOMAIN-SUFFIX,disquscdn.com,PROXY
+  - DOMAIN-SUFFIX,disqusservice.com,PROXY

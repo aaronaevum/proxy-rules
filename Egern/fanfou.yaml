@@ -1,0 +1,7 @@
+# FanFou
+# Source: blackmatrix7/ios_rule_script rule/Loon/FanFou/FanFou.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,comox.cn,PROXY
+  - DOMAIN-SUFFIX,comum.cn,PROXY
+  - DOMAIN-SUFFIX,ifanfou.cn,PROXY
+  - DOMAIN-SUFFIX,mlj130.cn,PROXY

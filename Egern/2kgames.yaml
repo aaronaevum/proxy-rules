@@ -1,0 +1,7 @@
+# 2KGames
+# Source: blackmatrix7/ios_rule_script rule/Loon/2KGames/2KGames.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,2k.com,PROXY
+  - DOMAIN-SUFFIX,2kcoretech.online,PROXY
+  - DOMAIN-SUFFIX,2kgames.com,PROXY
+  - DOMAIN-SUFFIX,take2games.com,PROXY

@@ -1,0 +1,27 @@
+# CaiXinChuanMei
+# Source: blackmatrix7/ios_rule_script rule/Loon/CaiXinChuanMei/CaiXinChuanMei.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,caing.cn,PROXY
+  - DOMAIN-SUFFIX,caing.com,PROXY
+  - DOMAIN-SUFFIX,caixin.com,PROXY
+  - DOMAIN-SUFFIX,caixinmedia.cn,PROXY
+  - DOMAIN-SUFFIX,caixinmedia.com,PROXY
+  - DOMAIN-SUFFIX,caixinmedia.com.cn,PROXY
+  - DOMAIN-SUFFIX,caixinonline.com,PROXY
+  - DOMAIN-SUFFIX,healthpoint.cn,PROXY
+  - DOMAIN-SUFFIX,healthpoint.com.cn,PROXY
+  - DOMAIN-SUFFIX,icaing.cn,PROXY
+  - DOMAIN-SUFFIX,jianhangcaifu.com,PROXY
+  - DOMAIN-SUFFIX,lifetmt.cn,PROXY
+  - DOMAIN-SUFFIX,lifetmt.com,PROXY
+  - DOMAIN-SUFFIX,lifetmt.com.cn,PROXY
+  - DOMAIN-SUFFIX,lifetmt.net,PROXY
+  - DOMAIN-SUFFIX,lifetmt.org,PROXY
+  - DOMAIN-SUFFIX,weinews.cn,PROXY
+  - DOMAIN-SUFFIX,weinews.com.cn,PROXY
+  - DOMAIN-SUFFIX,whyenjoy.com,PROXY
+  - DOMAIN-SUFFIX,whyenjoy.com.cn,PROXY
+  - DOMAIN-SUFFIX,wusuobuneng.cn,PROXY
+  - DOMAIN-SUFFIX,wusuobuneng.com,PROXY
+  - DOMAIN-SUFFIX,wusuobuneng.com.cn,PROXY
+  - DOMAIN-SUFFIX,wusuobuneng.org,PROXY

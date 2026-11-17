@@ -1,0 +1,10 @@
+# TCL
+# Source: blackmatrix7/ios_rule_script rule/Loon/TCL/TCL.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,alcatel-home.com,PROXY
+  - DOMAIN-SUFFIX,alcatelmobile.com,PROXY
+  - DOMAIN-SUFFIX,blackberry.com,PROXY
+  - DOMAIN-SUFFIX,hmeng.cn,PROXY
+  - DOMAIN-SUFFIX,hmeng.net.cn,PROXY
+  - DOMAIN-SUFFIX,tcl.com,PROXY
+  - DOMAIN-SUFFIX,tcl.com.cn,PROXY

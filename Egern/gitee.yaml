@@ -1,0 +1,5 @@
+# Gitee
+# Source: blackmatrix7/ios_rule_script rule/Loon/Gitee/Gitee.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,gitee.com,PROXY
+  - DOMAIN-SUFFIX,gitee.io,PROXY

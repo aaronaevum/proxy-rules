@@ -1,0 +1,26 @@
+# Pinterest
+# Source: blackmatrix7/ios_rule_script rule/Loon/Pinterest/Pinterest.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,pinimg.com,PROXY
+  - DOMAIN-SUFFIX,pinterest.at,PROXY
+  - DOMAIN-SUFFIX,pinterest.ca,PROXY
+  - DOMAIN-SUFFIX,pinterest.ch,PROXY
+  - DOMAIN-SUFFIX,pinterest.cl,PROXY
+  - DOMAIN-SUFFIX,pinterest.co.kr,PROXY
+  - DOMAIN-SUFFIX,pinterest.co.uk,PROXY
+  - DOMAIN-SUFFIX,pinterest.com,PROXY
+  - DOMAIN-SUFFIX,pinterest.com.au,PROXY
+  - DOMAIN-SUFFIX,pinterest.com.mx,PROXY
+  - DOMAIN-SUFFIX,pinterest.de,PROXY
+  - DOMAIN-SUFFIX,pinterest.dk,PROXY
+  - DOMAIN-SUFFIX,pinterest.es,PROXY
+  - DOMAIN-SUFFIX,pinterest.fr,PROXY
+  - DOMAIN-SUFFIX,pinterest.ie,PROXY
+  - DOMAIN-SUFFIX,pinterest.it,PROXY
+  - DOMAIN-SUFFIX,pinterest.jp,PROXY
+  - DOMAIN-SUFFIX,pinterest.nl,PROXY
+  - DOMAIN-SUFFIX,pinterest.nz,PROXY
+  - DOMAIN-SUFFIX,pinterest.ph,PROXY
+  - DOMAIN-SUFFIX,pinterest.pt,PROXY
+  - DOMAIN-SUFFIX,pinterest.ru,PROXY
+  - DOMAIN-SUFFIX,pinterest.se,PROXY

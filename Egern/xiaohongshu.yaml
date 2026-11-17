@@ -1,0 +1,7 @@
+# XiaoHongShu
+# Source: blackmatrix7/ios_rule_script rule/Loon/XiaoHongShu/XiaoHongShu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,fengkongcloud.com,PROXY
+  - DOMAIN-SUFFIX,xhscdn.com,PROXY
+  - DOMAIN-SUFFIX,xhscdn.net,PROXY
+  - DOMAIN-SUFFIX,xiaohongshu.com,PROXY

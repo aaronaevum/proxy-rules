@@ -1,0 +1,36 @@
+# EastMoney
+# Source: blackmatrix7/ios_rule_script rule/Loon/EastMoney/EastMoney.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,1234567.com.cn,PROXY
+  - DOMAIN-SUFFIX,18.cn,PROXY
+  - DOMAIN-SUFFIX,18.com.cn,PROXY
+  - DOMAIN-SUFFIX,95021.com,PROXY
+  - DOMAIN-SUFFIX,caifutong.com.cn,PROXY
+  - DOMAIN-SUFFIX,caimi.cn,PROXY
+  - DOMAIN-SUFFIX,caimi.com.cn,PROXY
+  - DOMAIN-SUFFIX,dfcfs.cn,PROXY
+  - DOMAIN-SUFFIX,dfcfs.com,PROXY
+  - DOMAIN-SUFFIX,dfcfw.com,PROXY
+  - DOMAIN-SUFFIX,dingqibao.cn,PROXY
+  - DOMAIN-SUFFIX,dingqibao.com,PROXY
+  - DOMAIN-SUFFIX,dingqibao.com.cn,PROXY
+  - DOMAIN-SUFFIX,dongfanglicaishi.com,PROXY
+  - DOMAIN-SUFFIX,eastmoney.com,PROXY
+  - DOMAIN-SUFFIX,eastmoneyfutures.com,PROXY
+  - DOMAIN-SUFFIX,emsec.hk,PROXY
+  - DOMAIN-SUFFIX,guba.com.cn,PROXY
+  - DOMAIN-SUFFIX,haitunzhibo.com,PROXY
+  - DOMAIN-SUFFIX,huoqibao.cn,PROXY
+  - DOMAIN-SUFFIX,huoqibao.com,PROXY
+  - DOMAIN-SUFFIX,huoqibao.com.cn,PROXY
+  - DOMAIN-SUFFIX,langke.tv,PROXY
+  - DOMAIN-SUFFIX,samacn.org.cn,PROXY
+  - DOMAIN-SUFFIX,tiantianfunds.cn,PROXY
+  - DOMAIN-SUFFIX,txjhqh.com,PROXY
+  - DOMAIN-SUFFIX,uufund.cn,PROXY
+  - DOMAIN-SUFFIX,uufund.com,PROXY
+  - DOMAIN-SUFFIX,xzsec.com,PROXY
+  - DOMAIN-SUFFIX,zhaiba.com,PROXY
+  - DOMAIN-SUFFIX,zhongcaisuo.cn,PROXY
+  - DOMAIN-SUFFIX,zhongcaisuo.com,PROXY
+  - DOMAIN-SUFFIX,zhongcaisuo.com.cn,PROXY

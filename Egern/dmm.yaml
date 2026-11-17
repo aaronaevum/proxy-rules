@@ -1,0 +1,17 @@
+# Dmm
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Dmm.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,akabeesoft2.com,PROXY
+  - DOMAIN-SUFFIX,akabeesoft3.com,PROXY
+  - DOMAIN-SUFFIX,akatsukiworks.com,PROXY
+  - DOMAIN-SUFFIX,alicesoft.com,PROXY
+  - DOMAIN-SUFFIX,cosmiccute.com,PROXY
+  - DOMAIN-SUFFIX,ddo.jp,PROXY
+  - DOMAIN-SUFFIX,dmm-extension.com,PROXY
+  - DOMAIN-SUFFIX,dmm.co.jp,PROXY
+  - DOMAIN-SUFFIX,dmm.com,PROXY
+  - DOMAIN-SUFFIX,dmm.hk,PROXY
+  - DOMAIN-SUFFIX,hibiki-site.com,PROXY
+  - DOMAIN-SUFFIX,minori.ph,PROXY
+  - DOMAIN-SUFFIX,tenco.cc,PROXY
+  - DOMAIN-SUFFIX,wheel-soft.com,PROXY

@@ -1,0 +1,14 @@
+# Alibaba AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/alibaba-ai.list — checked 2026-11-17
+rules:
+  - DOMAIN,bailian.console.aliyun.com,PROXY
+  - DOMAIN,dashscope.aliyuncs.com,PROXY
+  - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,PROXY
+  - DOMAIN-SUFFIX,qianwen.aliyun.com,PROXY
+  - DOMAIN-SUFFIX,qianwen.com,PROXY
+  - DOMAIN-SUFFIX,qoder.cn,PROXY
+  - DOMAIN-SUFFIX,qoder.com.cn,PROXY
+  - DOMAIN-SUFFIX,qwen.ai,PROXY
+  - DOMAIN-SUFFIX,qwenlm.ai,PROXY
+  - DOMAIN-SUFFIX,tongyi.aliyun.com,PROXY
+  - DOMAIN-SUFFIX,tongyi.com,PROXY

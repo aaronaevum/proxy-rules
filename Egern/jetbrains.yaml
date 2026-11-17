@@ -1,0 +1,16 @@
+# JetBrains
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/JetBrains.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,datalore.io,PROXY
+  - DOMAIN-SUFFIX,grazie.ai,PROXY
+  - DOMAIN-SUFFIX,intellij.com,PROXY
+  - DOMAIN-SUFFIX,intellij.net,PROXY
+  - DOMAIN-SUFFIX,intellij.org,PROXY
+  - DOMAIN-SUFFIX,jetbrains.ai,PROXY
+  - DOMAIN-SUFFIX,jetbrains.com,PROXY
+  - DOMAIN-SUFFIX,jetbrains.net,PROXY
+  - DOMAIN-SUFFIX,jetbrains.org,PROXY
+  - DOMAIN-SUFFIX,jetbrains.space,PROXY
+  - DOMAIN-SUFFIX,jetbrains.team,PROXY
+  - DOMAIN-SUFFIX,kotlinconf.com,PROXY
+  - DOMAIN-SUFFIX,kotlinlang.org,PROXY

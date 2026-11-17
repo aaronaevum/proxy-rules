@@ -1,0 +1,22 @@
+# 51Job
+# Source: blackmatrix7/ios_rule_script rule/Loon/51Job/51Job.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,51hr.com,PROXY
+  - DOMAIN-SUFFIX,51ideal.com,PROXY
+  - DOMAIN-SUFFIX,51jingying.com,PROXY
+  - DOMAIN-SUFFIX,51job.com,PROXY
+  - DOMAIN-SUFFIX,51jobcdn.com,PROXY
+  - DOMAIN-SUFFIX,51laiqiang.com,PROXY
+  - DOMAIN-SUFFIX,51mdd.com,PROXY
+  - DOMAIN-SUFFIX,51miduoduo.com,PROXY
+  - DOMAIN-SUFFIX,coolping.com,PROXY
+  - DOMAIN-SUFFIX,correlation-one.cn,PROXY
+  - DOMAIN-SUFFIX,ibmcampus.com,PROXY
+  - DOMAIN-SUFFIX,maketion.com,PROXY
+  - DOMAIN-SUFFIX,myyjs.com,PROXY
+  - DOMAIN-SUFFIX,wuyoudagong.com,PROXY
+  - DOMAIN-SUFFIX,xinghua.org.cn,PROXY
+  - DOMAIN-SUFFIX,yingjiesheng.com,PROXY
+  - DOMAIN-SUFFIX,yingjiesheng.net,PROXY
+  - DOMAIN-SUFFIX,yingjiesheng.org,PROXY
+  - DOMAIN-SUFFIX,zhiding.com.cn,PROXY

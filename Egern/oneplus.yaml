@@ -1,0 +1,10 @@
+# OnePlus
+# Source: blackmatrix7/ios_rule_script rule/Loon/OnePlus/OnePlus.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,h2os.com,PROXY
+  - DOMAIN-SUFFIX,oneplus.cn,PROXY
+  - DOMAIN-SUFFIX,oneplus.com,PROXY
+  - DOMAIN-SUFFIX,oneplus.net,PROXY
+  - DOMAIN-SUFFIX,oneplusbbs.com,PROXY
+  - DOMAIN-SUFFIX,oneplusmobile.com,PROXY
+  - DOMAIN-SUFFIX,opstatics.com,PROXY

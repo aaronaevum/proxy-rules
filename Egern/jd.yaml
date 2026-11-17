@@ -1,0 +1,11 @@
+# JD
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/JD.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,360buy.com,PROXY
+  - DOMAIN-SUFFIX,360buyimg.com,PROXY
+  - DOMAIN-SUFFIX,jcloudcs.com,PROXY
+  - DOMAIN-SUFFIX,jd.com,PROXY
+  - DOMAIN-SUFFIX,jd.hk,PROXY
+  - DOMAIN-SUFFIX,jdcloud.com,PROXY
+  - DOMAIN-SUFFIX,jdpay.com,PROXY
+  - DOMAIN-SUFFIX,paipai.com,PROXY

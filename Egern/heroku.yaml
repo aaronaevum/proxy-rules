@@ -1,0 +1,15 @@
+# Heroku
+# Source: blackmatrix7/ios_rule_script rule/Loon/Heroku/Heroku.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,codei.sh,PROXY
+  - DOMAIN-SUFFIX,codeish.co,PROXY
+  - DOMAIN-SUFFIX,codeish.io,PROXY
+  - DOMAIN-SUFFIX,heroku-app.com,PROXY
+  - DOMAIN-SUFFIX,heroku-charge.com,PROXY
+  - DOMAIN-SUFFIX,heroku.co,PROXY
+  - DOMAIN-SUFFIX,heroku.com,PROXY
+  - DOMAIN-SUFFIX,heroku.me,PROXY
+  - DOMAIN-SUFFIX,herokuapp.com,PROXY
+  - DOMAIN-SUFFIX,herokucdn.com,PROXY
+  - DOMAIN-SUFFIX,herokucharge.com,PROXY
+  - DOMAIN-SUFFIX,herokussl.com,PROXY

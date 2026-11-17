@@ -1,0 +1,28 @@
+# McDonalds
+# Source: blackmatrix7/ios_rule_script rule/Loon/McDonalds/McDonalds.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,4008-517-517.cn,PROXY
+  - DOMAIN-SUFFIX,aboutmcdonalds.com,PROXY
+  - DOMAIN-SUFFIX,happymeal.co.nz,PROXY
+  - DOMAIN-SUFFIX,happymeal.com.au,PROXY
+  - DOMAIN-SUFFIX,mcd.com,PROXY
+  - DOMAIN-SUFFIX,mcdelivery.co.id,PROXY
+  - DOMAIN-SUFFIX,mcdelivery.co.kr,PROXY
+  - DOMAIN-SUFFIX,mcdelivery.com.au,PROXY
+  - DOMAIN-SUFFIX,mcdelivery.com.my,PROXY
+  - DOMAIN-SUFFIX,mcdelivery.com.sg,PROXY
+  - DOMAIN-SUFFIX,mcdelivery.com.tw,PROXY
+  - DOMAIN-SUFFIX,mcdindonesia.com,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.ca,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.co.uk,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.com,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.com.cn,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.com.hk,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.hk,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.it,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.no,PROXY
+  - DOMAIN-SUFFIX,mcdonalds.se,PROXY
+  - DOMAIN-SUFFIX,mcdonaldsarabia.com,PROXY
+  - DOMAIN-SUFFIX,mcdonaldsparties.co.nz,PROXY
+  - DOMAIN-SUFFIX,mcdonaldsparties.com.au,PROXY
+  - DOMAIN-SUFFIX,xn--qhrx81fxh2a.xn--55qx5d.hk,PROXY

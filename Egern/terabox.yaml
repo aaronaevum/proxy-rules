@@ -1,0 +1,5 @@
+# TeraBox
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/TeraBox.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,terabox.com,PROXY
+  - DOMAIN-SUFFIX,teraboxcdn.com,PROXY

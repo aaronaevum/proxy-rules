@@ -1,0 +1,18 @@
+# Amazon Q Developer
+# Source: VPSDance/ai-proxy-rules — rules/loon/amazon-q.list — checked 2026-11-17
+rules:
+  - DOMAIN,aws-language-servers.us-east-1.amazonaws.com,PROXY
+  - DOMAIN,aws-toolkit-language-servers.amazonaws.com,PROXY
+  - DOMAIN,client-telemetry.us-east-1.amazonaws.com,PROXY
+  - DOMAIN,codewhisperer.us-east-1.amazonaws.com,PROXY
+  - DOMAIN,cognito-identity.us-east-1.amazonaws.com,PROXY
+  - DOMAIN,idetoolkits-hostedfiles.amazonaws.com,PROXY
+  - DOMAIN,idetoolkits.amazonwebservices.com,PROXY
+  - DOMAIN,q-developer-integration.us-east-1.api.aws,PROXY
+  - DOMAIN-SUFFIX,aws.dev,PROXY
+  - DOMAIN-SUFFIX,awsapps.com,PROXY
+  - DOMAIN-SUFFIX,awsstatic.com,PROXY
+  - DOMAIN-SUFFIX,console.aws.a2z.com,PROXY
+  - DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,q.us-east-1.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,sso.amazonaws.com,PROXY

@@ -1,0 +1,22 @@
+# TigerFintech
+# Source: blackmatrix7/ios_rule_script rule/Loon/TigerFintech/TigerFintech.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,ftfast.com,PROXY
+  - DOMAIN-SUFFIX,iotaskyt.com,PROXY
+  - DOMAIN-SUFFIX,iotaskyty.com,PROXY
+  - DOMAIN-SUFFIX,itiger.com,PROXY
+  - DOMAIN-SUFFIX,itigergrowtha.com,PROXY
+  - DOMAIN-SUFFIX,itigerup.com,PROXY
+  - DOMAIN-SUFFIX,laohu8.com,PROXY
+  - DOMAIN-SUFFIX,play-analytics.com,PROXY
+  - DOMAIN-SUFFIX,skytigris.cn,PROXY
+  - DOMAIN-SUFFIX,tbdesk.com,PROXY
+  - DOMAIN-SUFFIX,tigerbbs.cn,PROXY
+  - DOMAIN-SUFFIX,tigerbbs.com,PROXY
+  - DOMAIN-SUFFIX,tigerbrokers.net,PROXY
+  - DOMAIN-SUFFIX,tigerfintech.com,PROXY
+  - DOMAIN-SUFFIX,tigertcp.cn,PROXY
+  - DOMAIN-SUFFIX,tigr.link,PROXY
+  - DOMAIN-SUFFIX,xiaohu8.com,PROXY
+  - DOMAIN-SUFFIX,zhijianfengyi.cn,PROXY
+  - DOMAIN-SUFFIX,zhijianfengyi.com,PROXY

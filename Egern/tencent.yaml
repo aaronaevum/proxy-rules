@@ -1,0 +1,22 @@
+# Tencent
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Tencent.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,foxmail.com,PROXY
+  - DOMAIN-SUFFIX,gtimg.com,PROXY
+  - DOMAIN-SUFFIX,idqqimg.com,PROXY
+  - DOMAIN-SUFFIX,igamecj.com,PROXY
+  - DOMAIN-SUFFIX,myapp.com,PROXY
+  - DOMAIN-SUFFIX,myqcloud.com,PROXY
+  - DOMAIN-SUFFIX,qq.com,PROXY
+  - DOMAIN-SUFFIX,qqmail.com,PROXY
+  - DOMAIN-SUFFIX,qqurl.com,PROXY
+  - DOMAIN-SUFFIX,smtcdns.com,PROXY
+  - DOMAIN-SUFFIX,smtcdns.net,PROXY
+  - DOMAIN-SUFFIX,soso.com,PROXY
+  - DOMAIN-SUFFIX,tencent-cloud.net,PROXY
+  - DOMAIN-SUFFIX,tencent.com,PROXY
+  - DOMAIN-SUFFIX,tencentmind.com,PROXY
+  - DOMAIN-SUFFIX,tenpay.com,PROXY
+  - DOMAIN-SUFFIX,wechat.com,PROXY
+  - DOMAIN-SUFFIX,weixin.com,PROXY
+  - DOMAIN-SUFFIX,weiyun.com,PROXY

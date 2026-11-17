@@ -1,0 +1,6 @@
+# Tumblr
+# Source: blackmatrix7/ios_rule_script rule/Loon/Tumblr/Tumblr.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,tmblr.co,PROXY
+  - DOMAIN-SUFFIX,tumblr.co,PROXY
+  - DOMAIN-SUFFIX,tumblr.com,PROXY

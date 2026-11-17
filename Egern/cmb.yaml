@@ -1,0 +1,41 @@
+# CMB
+# Source: blackmatrix7/ios_rule_script rule/Loon/CMB/CMB.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,8008205555.cn,PROXY
+  - DOMAIN-SUFFIX,8008205555.com,PROXY
+  - DOMAIN-SUFFIX,bbf.org.cn,PROXY
+  - DOMAIN-SUFFIX,bjsbnet.com,PROXY
+  - DOMAIN-SUFFIX,chndoi.cn,PROXY
+  - DOMAIN-SUFFIX,chndoi.com,PROXY
+  - DOMAIN-SUFFIX,chndoi.com.cn,PROXY
+  - DOMAIN-SUFFIX,chndoi.net,PROXY
+  - DOMAIN-SUFFIX,chndoi.org,PROXY
+  - DOMAIN-SUFFIX,cignacmb-ipmi.com,PROXY
+  - DOMAIN-SUFFIX,cignacmb.com,PROXY
+  - DOMAIN-SUFFIX,cignacmbamc.com,PROXY
+  - DOMAIN-SUFFIX,cmb-leasing.com,PROXY
+  - DOMAIN-SUFFIX,cmbchina.biz,PROXY
+  - DOMAIN-SUFFIX,cmbchina.cn,PROXY
+  - DOMAIN-SUFFIX,cmbchina.com,PROXY
+  - DOMAIN-SUFFIX,cmbi.com.hk,PROXY
+  - DOMAIN-SUFFIX,cmbimg.cn,PROXY
+  - DOMAIN-SUFFIX,cmbimg.com,PROXY
+  - DOMAIN-SUFFIX,cmbt.cn,PROXY
+  - DOMAIN-SUFFIX,cmbuat.com,PROXY
+  - DOMAIN-SUFFIX,cmburl.cn,PROXY
+  - DOMAIN-SUFFIX,cmbwinglungbank.com,PROXY
+  - DOMAIN-SUFFIX,cmf.biz,PROXY
+  - DOMAIN-SUFFIX,cmf.ltd,PROXY
+  - DOMAIN-SUFFIX,cmfchina.com,PROXY
+  - DOMAIN-SUFFIX,cmfunds.cn,PROXY
+  - DOMAIN-SUFFIX,cnki.net,PROXY
+  - DOMAIN-SUFFIX,cnkidoi.cn,PROXY
+  - DOMAIN-SUFFIX,cnkidoi.com,PROXY
+  - DOMAIN-SUFFIX,cnkidoi.net,PROXY
+  - DOMAIN-SUFFIX,cnkidoi.org,PROXY
+  - DOMAIN-SUFFIX,test-cignacmb.com,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.cn,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.com,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.com.cn,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.net,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.net.cn,PROXY

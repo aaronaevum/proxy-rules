@@ -1,0 +1,10 @@
+# Xbox
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Xbox.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,gamepass.com,PROXY
+  - DOMAIN-SUFFIX,xbox.com,PROXY
+  - DOMAIN-SUFFIX,xboxab.com,PROXY
+  - DOMAIN-SUFFIX,xboxab.net,PROXY
+  - DOMAIN-SUFFIX,xboxlive.com,PROXY
+  - DOMAIN-SUFFIX,xboxservice.com,PROXY
+  - DOMAIN-SUFFIX,xboxservices.com,PROXY

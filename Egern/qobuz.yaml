@@ -1,0 +1,36 @@
+# Qobuz
+# Source: blackmatrix7/ios_rule_script rule/Loon/Qobuz/Qobuz.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cobeuz.fr,PROXY
+  - DOMAIN-SUFFIX,cobuz.fr,PROXY
+  - DOMAIN-SUFFIX,cobuzz.fr,PROXY
+  - DOMAIN-SUFFIX,kobuz.fr,PROXY
+  - DOMAIN-SUFFIX,qobuz.at,PROXY
+  - DOMAIN-SUFFIX,qobuz.be,PROXY
+  - DOMAIN-SUFFIX,qobuz.biz,PROXY
+  - DOMAIN-SUFFIX,qobuz.ca,PROXY
+  - DOMAIN-SUFFIX,qobuz.ch,PROXY
+  - DOMAIN-SUFFIX,qobuz.co.uk,PROXY
+  - DOMAIN-SUFFIX,qobuz.com,PROXY
+  - DOMAIN-SUFFIX,qobuz.de,PROXY
+  - DOMAIN-SUFFIX,qobuz.eu,PROXY
+  - DOMAIN-SUFFIX,qobuz.fi,PROXY
+  - DOMAIN-SUFFIX,qobuz.fr,PROXY
+  - DOMAIN-SUFFIX,qobuz.gr,PROXY
+  - DOMAIN-SUFFIX,qobuz.hk,PROXY
+  - DOMAIN-SUFFIX,qobuz.info,PROXY
+  - DOMAIN-SUFFIX,qobuz.it,PROXY
+  - DOMAIN-SUFFIX,qobuz.lt,PROXY
+  - DOMAIN-SUFFIX,qobuz.lu,PROXY
+  - DOMAIN-SUFFIX,qobuz.net,PROXY
+  - DOMAIN-SUFFIX,qobuz.org,PROXY
+  - DOMAIN-SUFFIX,qobuz.pl,PROXY
+  - DOMAIN-SUFFIX,qobuz.ro,PROXY
+  - DOMAIN-SUFFIX,qobuz.se,PROXY
+  - DOMAIN-SUFFIX,qobuz.tv,PROXY
+  - DOMAIN-SUFFIX,qobuz.us,PROXY
+  - DOMAIN-SUFFIX,quobuz.com,PROXY
+  - DOMAIN-SUFFIX,quobuz.fr,PROXY
+  - DOMAIN-SUFFIX,static-qobuz.com,PROXY
+  - IP-CIDR,52.211.1.180/32,PROXY,no-resolve
+  - IP-CIDR,99.81.97.56/32,PROXY,no-resolve

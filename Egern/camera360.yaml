@@ -1,0 +1,11 @@
+# Camera360
+# Source: blackmatrix7/ios_rule_script rule/Loon/Camera360/Camera360.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,360in.com,PROXY
+  - DOMAIN-SUFFIX,52photo.com,PROXY
+  - DOMAIN-SUFFIX,c360dn.com,PROXY
+  - DOMAIN-SUFFIX,camera360.com,PROXY
+  - DOMAIN-SUFFIX,saladvideo.com,PROXY
+  - DOMAIN-SUFFIX,yipai.info,PROXY
+  - DOMAIN-SUFFIX,yipai360.com,PROXY
+  - DOMAIN-SUFFIX,ypjc.cloud,PROXY

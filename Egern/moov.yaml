@@ -1,0 +1,5 @@
+# MOOV
+# Source: blackmatrix7/ios_rule_script rule/Loon/MOOV/MOOV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,moov.hk,PROXY
+  - DOMAIN-SUFFIX,mtg.now.com,PROXY

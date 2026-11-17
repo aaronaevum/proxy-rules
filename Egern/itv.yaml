@@ -1,0 +1,6 @@
+# ITV
+# Source: blackmatrix7/ios_rule_script rule/Loon/ITV/ITV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,itvpnpmobile-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,itv.com,PROXY
+  - DOMAIN-SUFFIX,itvstatic.com,PROXY

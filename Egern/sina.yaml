@@ -1,0 +1,17 @@
+# Sina
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Sina.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,leju.com,PROXY
+  - DOMAIN-SUFFIX,miaopai.com,PROXY
+  - DOMAIN-SUFFIX,sina.cn,PROXY
+  - DOMAIN-SUFFIX,sina.com,PROXY
+  - DOMAIN-SUFFIX,sina.com.cn,PROXY
+  - DOMAIN-SUFFIX,sinaapp.cn,PROXY
+  - DOMAIN-SUFFIX,sinaapp.com,PROXY
+  - DOMAIN-SUFFIX,sinaimg.cn,PROXY
+  - DOMAIN-SUFFIX,sinaimg.com,PROXY
+  - DOMAIN-SUFFIX,weibo.cn,PROXY
+  - DOMAIN-SUFFIX,weibo.com,PROXY
+  - DOMAIN-SUFFIX,weibocdn.cn,PROXY
+  - DOMAIN-SUFFIX,weibocdn.com,PROXY
+  - DOMAIN-SUFFIX,xiaoka.tv,PROXY

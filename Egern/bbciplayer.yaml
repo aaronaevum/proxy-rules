@@ -1,0 +1,15 @@
+# BBCiPlayer
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/BBCiPlayer.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,aod-dash-uk-live.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,aod-hls-uk-live.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,bbc.co,PROXY
+  - DOMAIN-SUFFIX,bbc.co.uk,PROXY
+  - DOMAIN-SUFFIX,bbc.com,PROXY
+  - DOMAIN-SUFFIX,bbc.net.uk,PROXY
+  - DOMAIN-SUFFIX,bbcfmt.hs.llnwd.net,PROXY
+  - DOMAIN-SUFFIX,bbci.co,PROXY
+  - DOMAIN-SUFFIX,bbci.co.uk,PROXY
+  - DOMAIN-SUFFIX,bidi.net.uk,PROXY
+  - DOMAIN-SUFFIX,vod-dash-uk-live.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,vod-thumb-uk-live.akamaized.net,PROXY

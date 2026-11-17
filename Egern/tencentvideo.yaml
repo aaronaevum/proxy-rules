@@ -1,0 +1,5 @@
+# TencentVideo
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/TencentVideo.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,v.smtcdns.com,PROXY
+  - DOMAIN-SUFFIX,vv.video.qq.com,PROXY

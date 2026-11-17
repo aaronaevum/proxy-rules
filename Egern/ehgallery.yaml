@@ -1,0 +1,9 @@
+# EHGallery
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/EHGallery.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,e-hentai.org,PROXY
+  - DOMAIN-SUFFIX,ehgt.org,PROXY
+  - DOMAIN-SUFFIX,ehwiki.org,PROXY
+  - DOMAIN-SUFFIX,exhentai.org,PROXY
+  - DOMAIN-SUFFIX,hath.network,PROXY
+  - DOMAIN-SUFFIX,hentaiverse.org,PROXY

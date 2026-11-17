@@ -1,0 +1,7 @@
+# SourceForge
+# Source: blackmatrix7/ios_rule_script rule/Loon/SourceForge/SourceForge.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,fsdn.com,PROXY
+  - DOMAIN-SUFFIX,sf.net,PROXY
+  - DOMAIN-SUFFIX,sourceforge.com,PROXY
+  - DOMAIN-SUFFIX,sourceforge.net,PROXY

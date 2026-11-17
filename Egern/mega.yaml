@@ -1,0 +1,16 @@
+# MEGA
+# Source: blackmatrix7/ios_rule_script rule/Loon/MEGA/MEGA.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,mega.co.nz,PROXY
+  - DOMAIN-SUFFIX,mega.io,PROXY
+  - DOMAIN-SUFFIX,mega.nz,PROXY
+  - IP-CIDR,185.206.24.0/22,PROXY,no-resolve
+  - IP-CIDR,66.203.126.0/23,PROXY,no-resolve
+  - IP-CIDR,94.24.36.0/23,PROXY,no-resolve
+  - IP-CIDR6,2a0b:e40:1::/48,PROXY,no-resolve
+  - IP-CIDR6,2a0b:e40:2::/47,PROXY,no-resolve
+  - IP-CIDR6,2a0b:e41:1::/48,PROXY,no-resolve
+  - IP-CIDR6,2a0b:e42:1::/48,PROXY,no-resolve
+  - IP-CIDR6,2a0b:e43:1::/48,PROXY,no-resolve
+  - IP-CIDR6,2a0b:e44:1::/48,PROXY,no-resolve
+  - IP-CIDR6,2a0b:e45:1::/48,PROXY,no-resolve

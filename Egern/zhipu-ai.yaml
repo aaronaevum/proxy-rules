@@ -1,0 +1,8 @@
+# Zhipu AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/zhipu-ai.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bigmodel.cn,PROXY
+  - DOMAIN-SUFFIX,chatglm.cn,PROXY
+  - DOMAIN-SUFFIX,z.ai,PROXY
+  - DOMAIN-SUFFIX,zhipuai.cn,PROXY
+  - DOMAIN-SUFFIX,zhipucn.com,PROXY

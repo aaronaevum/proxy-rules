@@ -1,0 +1,9 @@
+# Discord
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Discord.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,discord.co,PROXY
+  - DOMAIN-SUFFIX,discord.com,PROXY
+  - DOMAIN-SUFFIX,discord.gg,PROXY
+  - DOMAIN-SUFFIX,discord.media,PROXY
+  - DOMAIN-SUFFIX,discordapp.com,PROXY
+  - DOMAIN-SUFFIX,discordapp.net,PROXY

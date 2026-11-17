@@ -1,0 +1,9 @@
+# KuaiDi100
+# Source: blackmatrix7/ios_rule_script rule/Loon/KuaiDi100/KuaiDi100.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,baidiapp.com,PROXY
+  - DOMAIN-SUFFIX,baidinet.com,PROXY
+  - DOMAIN-SUFFIX,ckd.im,PROXY
+  - DOMAIN-SUFFIX,kd100.com,PROXY
+  - DOMAIN-SUFFIX,kuaidi100.com,PROXY
+  - DOMAIN-SUFFIX,kuaidilab.com,PROXY

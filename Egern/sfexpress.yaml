@@ -1,0 +1,23 @@
+# SFExpress
+# Source: blackmatrix7/ios_rule_script rule/Loon/SFExpress/SFExpress.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,feng1.com,PROXY
+  - DOMAIN-SUFFIX,fslinker.com,PROXY
+  - DOMAIN-SUFFIX,hbjia.net,PROXY
+  - DOMAIN-SUFFIX,rongechain.com,PROXY
+  - DOMAIN-SUFFIX,sf-airlines.com,PROXY
+  - DOMAIN-SUFFIX,sf-cityrush.com,PROXY
+  - DOMAIN-SUFFIX,sf-express.com,PROXY
+  - DOMAIN-SUFFIX,sf-financial.com,PROXY
+  - DOMAIN-SUFFIX,sf-intra-city.com,PROXY
+  - DOMAIN-SUFFIX,sf-jf.com,PROXY
+  - DOMAIN-SUFFIX,sf-saas.cn,PROXY
+  - DOMAIN-SUFFIX,sf-saas.com,PROXY
+  - DOMAIN-SUFFIX,sf-saas.com.cn,PROXY
+  - DOMAIN-SUFFIX,sf-tech.com.cn,PROXY
+  - DOMAIN-SUFFIX,sf.cn,PROXY
+  - DOMAIN-SUFFIX,sfair.com,PROXY
+  - DOMAIN-SUFFIX,sfbuy.com,PROXY
+  - DOMAIN-SUFFIX,sfcar.hk,PROXY
+  - DOMAIN-SUFFIX,sffix.cn,PROXY
+  - DOMAIN-SUFFIX,sfgy.org,PROXY

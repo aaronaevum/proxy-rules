@@ -1,0 +1,34 @@
+# LastFM
+# Source: blackmatrix7/ios_rule_script rule/Loon/LastFM/LastFM.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,last.us11.list-manage.com,PROXY
+  - DOMAIN-SUFFIX,lastfm-img2.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,audioscrobbler.com,PROXY
+  - DOMAIN-SUFFIX,bbfc1.tk,PROXY
+  - DOMAIN-SUFFIX,bc9oa.tk,PROXY
+  - DOMAIN-SUFFIX,bvuno.tk,PROXY
+  - DOMAIN-SUFFIX,cqyos.tk,PROXY
+  - DOMAIN-SUFFIX,fuckyeahtfx.com,PROXY
+  - DOMAIN-SUFFIX,halkz.tk,PROXY
+  - DOMAIN-SUFFIX,itnnl.tk,PROXY
+  - DOMAIN-SUFFIX,jdw1v.tk,PROXY
+  - DOMAIN-SUFFIX,kn5ak.tk,PROXY
+  - DOMAIN-SUFFIX,kwcnn.tk,PROXY
+  - DOMAIN-SUFFIX,last.fm,PROXY
+  - DOMAIN-SUFFIX,lastfm.cn,PROXY
+  - DOMAIN-SUFFIX,lastfm.de,PROXY
+  - DOMAIN-SUFFIX,lastfm.es,PROXY
+  - DOMAIN-SUFFIX,lastfm.eu,PROXY
+  - DOMAIN-SUFFIX,lastfm.freetls.fastly.net,PROXY
+  - DOMAIN-SUFFIX,lastfm.ph,PROXY
+  - DOMAIN-SUFFIX,lastfm.pl,PROXY
+  - DOMAIN-SUFFIX,lastfm.ru,PROXY
+  - DOMAIN-SUFFIX,lastfmpresents.com,PROXY
+  - DOMAIN-SUFFIX,mwrel.tk,PROXY
+  - DOMAIN-SUFFIX,oilofhaemony.com,PROXY
+  - DOMAIN-SUFFIX,ouchmonkey.com,PROXY
+  - DOMAIN-SUFFIX,pqqx2.tk,PROXY
+  - DOMAIN-SUFFIX,rfnva.tk,PROXY
+  - DOMAIN-SUFFIX,rmohl.tk,PROXY
+  - DOMAIN-SUFFIX,tnjqk.tk,PROXY
+  - DOMAIN-SUFFIX,wznka.tk,PROXY

@@ -1,0 +1,6 @@
+# GitBook
+# Source: blackmatrix7/ios_rule_script rule/Loon/GitBook/GitBook.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,gitbook.com,PROXY
+  - DOMAIN-SUFFIX,gitbook.io,PROXY
+  - DOMAIN-SUFFIX,gitbook.zendesk.com,PROXY

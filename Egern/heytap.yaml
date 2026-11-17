@@ -1,0 +1,15 @@
+# Heytap
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Heytap.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,allawnfs.com,PROXY
+  - DOMAIN-SUFFIX,allawno.com,PROXY
+  - DOMAIN-SUFFIX,allawntech.com,PROXY
+  - DOMAIN-SUFFIX,coloros.com,PROXY
+  - DOMAIN-SUFFIX,heytap.com,PROXY
+  - DOMAIN-SUFFIX,heytapcs.com,PROXY
+  - DOMAIN-SUFFIX,heytapdownload.com,PROXY
+  - DOMAIN-SUFFIX,heytapimage.com,PROXY
+  - DOMAIN-SUFFIX,heytapmobi.com,PROXY
+  - DOMAIN-SUFFIX,oppo.com,PROXY
+  - DOMAIN-SUFFIX,oppoer.me,PROXY
+  - DOMAIN-SUFFIX,oppomobile.com,PROXY

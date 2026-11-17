@@ -1,0 +1,6 @@
+# KKBOX
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/KKBOX.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,kfs.io,PROXY
+  - DOMAIN-SUFFIX,kkbox.com,PROXY
+  - DOMAIN-SUFFIX,kkbox.com.tw,PROXY

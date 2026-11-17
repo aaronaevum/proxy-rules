@@ -1,0 +1,12 @@
+# Binance
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Binance.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,appsflayer.com,PROXY
+  - DOMAIN-SUFFIX,binance.cloud,PROXY
+  - DOMAIN-SUFFIX,binance.com,PROXY
+  - DOMAIN-SUFFIX,binance.me,PROXY
+  - DOMAIN-SUFFIX,bnappzh.co,PROXY
+  - DOMAIN-SUFFIX,bnbstatic.com,PROXY
+  - DOMAIN-SUFFIX,bnbzh.ac,PROXY
+  - DOMAIN-SUFFIX,bntrace.com,PROXY
+  - DOMAIN-SUFFIX,saasexch.com,PROXY

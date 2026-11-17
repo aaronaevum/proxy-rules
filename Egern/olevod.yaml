@@ -1,0 +1,11 @@
+# Olevod
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Olevod.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,haiwaikan.com,PROXY
+  - DOMAIN-SUFFIX,iole.tv,PROXY
+  - DOMAIN-SUFFIX,olehd.com,PROXY
+  - DOMAIN-SUFFIX,olelive.com,PROXY
+  - DOMAIN-SUFFIX,olevod.com,PROXY
+  - DOMAIN-SUFFIX,olevod.io,PROXY
+  - DOMAIN-SUFFIX,olevod.tv,PROXY
+  - DOMAIN-SUFFIX,olevodtv.com,PROXY

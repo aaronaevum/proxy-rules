@@ -1,0 +1,6 @@
+# Mailru
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mailru/Mailru.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,imgsmail.ru,PROXY
+  - DOMAIN-SUFFIX,mail.ru,PROXY
+  - DOMAIN-SUFFIX,mycdn.me,PROXY

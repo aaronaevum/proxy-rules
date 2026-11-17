@@ -1,0 +1,24 @@
+# Wechat
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Wechat.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,qlogo.cn,PROXY
+  - DOMAIN-SUFFIX,qpic.cn,PROXY
+  - DOMAIN-SUFFIX,servicewechat.com,PROXY
+  - DOMAIN-SUFFIX,tenpay.com,PROXY
+  - DOMAIN-SUFFIX,wechat.com,PROXY
+  - DOMAIN-SUFFIX,wechatlegal.net,PROXY
+  - DOMAIN-SUFFIX,wechatpay.com,PROXY
+  - DOMAIN-SUFFIX,weixin.com,PROXY
+  - DOMAIN-SUFFIX,weixin.qq.com,PROXY
+  - DOMAIN-SUFFIX,weixinbridge.com,PROXY
+  - DOMAIN-SUFFIX,weixinsxy.com,PROXY
+  - DOMAIN-SUFFIX,wxapp.tc.qq.com,PROXY
+  - IP-CIDR,101.32.104.4/32,PROXY,no-resolve
+  - IP-CIDR,101.32.104.41/32,PROXY,no-resolve
+  - IP-CIDR,101.32.104.56/32,PROXY,no-resolve
+  - IP-CIDR,101.32.118.25/32,PROXY,no-resolve
+  - IP-CIDR,101.32.133.16/32,PROXY,no-resolve
+  - IP-CIDR,101.32.133.53/32,PROXY,no-resolve
+  - IP-CIDR,101.32.133.209/32,PROXY,no-resolve
+  - IP-CIDR,129.226.3.47/32,PROXY,no-resolve
+  - IP-CIDR,129.226.107.244/32,PROXY,no-resolve

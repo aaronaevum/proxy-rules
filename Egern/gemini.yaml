@@ -1,0 +1,41 @@
+# Gemini
+# Source: VPSDance/ai-proxy-rules — rules/loon/google-ai.list — checked 2026-11-17
+# Loon 远程规则：订阅时 policy=你的策略组名，例如 PROXY / 节点选择 / 美国
+# Google AI / Gemini / AI Studio / NotebookLM / Antigravity；Core 域名 + 与 Gemini 直接相关的 googleapis / labs / flow / jules / opal 域名
+# 上游文件无 Network 一节，故无 IP 行；上游精确域名（DOMAIN）条目未收录，仅用 DOMAIN-SUFFIX
+rules:
+  - DOMAIN-SUFFIX,ai.google.dev,PROXY
+  - DOMAIN-SUFFIX,ai.studio,PROXY
+  - DOMAIN-SUFFIX,aistudio.google.com,PROXY
+  - DOMAIN-SUFFIX,antigravity.google,PROXY
+  - DOMAIN-SUFFIX,antigravity.google.com,PROXY
+  - DOMAIN-SUFFIX,bard.google.com,PROXY
+  - DOMAIN-SUFFIX,deepmind.com,PROXY
+  - DOMAIN-SUFFIX,deepmind.google,PROXY
+  - DOMAIN-SUFFIX,gemini.google,PROXY
+  - DOMAIN-SUFFIX,gemini.google.com,PROXY
+  - DOMAIN-SUFFIX,generativeai.google,PROXY
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,notebooklm.google,PROXY
+  - DOMAIN-SUFFIX,notebooklm.google.com,PROXY
+  - DOMAIN-SUFFIX,aicode.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,aida.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,antigravity-unleash.goog,PROXY
+  - DOMAIN-SUFFIX,flow.google,PROXY
+  - DOMAIN-SUFFIX,flow.google.com,PROXY
+  - DOMAIN-SUFFIX,geller-pa.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,gemini.gstatic.com,PROXY
+  - DOMAIN-SUFFIX,jules.google,PROXY
+  - DOMAIN-SUFFIX,jules.google.com,PROXY
+  - DOMAIN-SUFFIX,labs.google,PROXY
+  - DOMAIN-SUFFIX,labs.google.com,PROXY
+  - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,makersuite.google.com,PROXY
+  - DOMAIN-SUFFIX,notebook.google,PROXY
+  - DOMAIN-SUFFIX,notebook.google.com,PROXY
+  - DOMAIN-SUFFIX,opal.google,PROXY
+  - DOMAIN-SUFFIX,opal.google.com,PROXY
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,stitch.withgoogle.com,PROXY

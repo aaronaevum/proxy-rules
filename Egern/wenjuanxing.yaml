@@ -1,0 +1,7 @@
+# WenJuanXing
+# Source: blackmatrix7/ios_rule_script rule/Loon/WenJuanXing/WenJuanXing.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,sojump.com,PROXY
+  - DOMAIN-SUFFIX,wjx.cn,PROXY
+  - DOMAIN-SUFFIX,wjx.com,PROXY
+  - DOMAIN-SUFFIX,wjx.top,PROXY

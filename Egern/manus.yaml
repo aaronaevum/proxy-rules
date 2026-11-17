@@ -1,0 +1,5 @@
+# Manus
+# Source: VPSDance/ai-proxy-rules — rules/loon/manus.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,manus.im,PROXY
+  - DOMAIN-SUFFIX,manuscdn.com,PROXY

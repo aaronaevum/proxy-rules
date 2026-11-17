@@ -1,0 +1,9 @@
+# Akamai
+# Source: blackmatrix7/ios_rule_script rule/Loon/Akamai/Akamai.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,akamai.com,PROXY
+  - DOMAIN-SUFFIX,akamai.net,PROXY
+  - DOMAIN-SUFFIX,akamaiedge.net,PROXY
+  - DOMAIN-SUFFIX,akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,akamaistream.net,PROXY
+  - DOMAIN-SUFFIX,akamaized.net,PROXY

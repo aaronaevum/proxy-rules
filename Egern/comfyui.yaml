@@ -1,0 +1,5 @@
+# ComfyUI
+# Source: VPSDance/ai-proxy-rules — rules/loon/comfyui.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,comfy.org,PROXY
+  - DOMAIN-SUFFIX,comfyregistry.org,PROXY

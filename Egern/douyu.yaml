@@ -1,0 +1,10 @@
+# Douyu
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Douyu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bytefcdnrd.com,PROXY
+  - DOMAIN-SUFFIX,douyu.com,PROXY
+  - DOMAIN-SUFFIX,douyu.tv,PROXY
+  - DOMAIN-SUFFIX,douyucdn.cn,PROXY
+  - DOMAIN-SUFFIX,douyuscdn.com,PROXY
+  - DOMAIN-SUFFIX,douyutv.com,PROXY
+  - DOMAIN-SUFFIX,edgesrv.com,PROXY

@@ -1,0 +1,6 @@
+# NYPost
+# Source: blackmatrix7/ios_rule_script rule/Loon/NYPost/NYPost.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,nypost.com,PROXY
+  - DOMAIN-SUFFIX,nypost.help,PROXY
+  - DOMAIN-SUFFIX,nypostreprints.com,PROXY

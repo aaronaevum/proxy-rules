@@ -1,0 +1,14 @@
+# Nike
+# Source: blackmatrix7/ios_rule_script rule/Loon/Nike/Nike.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,nike.com,PROXY
+  - DOMAIN-SUFFIX,nike.com.br,PROXY
+  - DOMAIN-SUFFIX,nike.com.hk,PROXY
+  - DOMAIN-SUFFIX,nikecdn.com,PROXY
+  - DOMAIN-SUFFIX,nikecloud.com,PROXY
+  - DOMAIN-SUFFIX,nikeinc.com.cn,PROXY
+  - DOMAIN-SUFFIX,nikestore.com.au,PROXY
+  - DOMAIN-SUFFIX,niketracking.com,PROXY
+  - DOMAIN-SUFFIX,static-nike.com,PROXY
+  - DOMAIN-SUFFIX,swoo.sh,PROXY
+  - DOMAIN-SUFFIX,swoosh.com,PROXY

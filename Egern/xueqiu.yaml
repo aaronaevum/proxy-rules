@@ -1,0 +1,14 @@
+# XueQiu
+# Source: blackmatrix7/ios_rule_script rule/Loon/XueQiu/XueQiu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,aiganggu.com,PROXY
+  - DOMAIN-SUFFIX,danjuanapp.com,PROXY
+  - DOMAIN-SUFFIX,danjuanfunds.com,PROXY
+  - DOMAIN-SUFFIX,iganggu.com,PROXY
+  - DOMAIN-SUFFIX,imedao.com,PROXY
+  - DOMAIN-SUFFIX,imeigu.cn,PROXY
+  - DOMAIN-SUFFIX,imeigu.com.cn,PROXY
+  - DOMAIN-SUFFIX,ncfjj.com,PROXY
+  - DOMAIN-SUFFIX,snowballfinance.com,PROXY
+  - DOMAIN-SUFFIX,snowballsecurities.com,PROXY
+  - DOMAIN-SUFFIX,xueqiu.com,PROXY

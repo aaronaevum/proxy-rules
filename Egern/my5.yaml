@@ -1,0 +1,6 @@
+# My5
+# Source: blackmatrix7/ios_rule_script rule/Loon/My5/My5.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,d349g9zuie06uo.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,channel5.com,PROXY
+  - DOMAIN-SUFFIX,my5.tv,PROXY

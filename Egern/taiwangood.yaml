@@ -1,0 +1,5 @@
+# TaiWanGood
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/TaiWanGood.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,hamifans.emome.net,PROXY
+  - DOMAIN-SUFFIX,skyking.com.tw,PROXY

@@ -1,0 +1,9 @@
+# TVer
+# Source: blackmatrix7/ios_rule_script rule/Loon/TVer/TVer.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,dogatch.jp,PROXY
+  - DOMAIN-SUFFIX,edge.api.brightcove.com,PROXY
+  - DOMAIN-SUFFIX,gorin.jp,PROXY
+  - DOMAIN-SUFFIX,screens-lab.jp,PROXY
+  - DOMAIN-SUFFIX,tver.co.jp,PROXY
+  - DOMAIN-SUFFIX,tver.jp,PROXY

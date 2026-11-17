@@ -1,0 +1,6 @@
+# Emojipedia
+# Source: blackmatrix7/ios_rule_script rule/Loon/Emojipedia/Emojipedia.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,emojipedia.org,PROXY
+  - DOMAIN-SUFFIX,worldemojiawards.com,PROXY
+  - DOMAIN-SUFFIX,worldemojiday.com,PROXY

@@ -1,0 +1,8 @@
+# Keep
+# Source: blackmatrix7/ios_rule_script rule/Loon/Keep/Keep.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,calorietech.com,PROXY
+  - DOMAIN-SUFFIX,gotokeep.com,PROXY
+  - DOMAIN-SUFFIX,keep.com,PROXY
+  - DOMAIN-SUFFIX,keep.com.cn,PROXY
+  - DOMAIN-SUFFIX,keepcdn.com,PROXY

@@ -1,0 +1,13 @@
+# Mogujie
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mogujie/Mogujie.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,juangua.com,PROXY
+  - DOMAIN-SUFFIX,linkeye.net,PROXY
+  - DOMAIN-SUFFIX,meili-inc.com,PROXY
+  - DOMAIN-SUFFIX,mogu.com,PROXY
+  - DOMAIN-SUFFIX,mogucdn.com,PROXY
+  - DOMAIN-SUFFIX,mogujie.com,PROXY
+  - DOMAIN-SUFFIX,mogujielive.com,PROXY
+  - DOMAIN-SUFFIX,styledata.cn,PROXY
+  - DOMAIN-SUFFIX,uniny.com,PROXY
+  - DOMAIN-SUFFIX,xdgogogo.com,PROXY

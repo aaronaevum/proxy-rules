@@ -1,0 +1,8 @@
+# Protonmail
+# Source: blackmatrix7/ios_rule_script rule/Loon/Protonmail/Protonmail.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,pm.me,PROXY
+  - DOMAIN-SUFFIX,proton.me,PROXY
+  - DOMAIN-SUFFIX,protonmail.ch,PROXY
+  - DOMAIN-SUFFIX,protonmail.com,PROXY
+  - DOMAIN-SUFFIX,protonstatus.com,PROXY

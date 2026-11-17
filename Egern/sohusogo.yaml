@@ -1,0 +1,13 @@
+# SohuSogo
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/SohuSogo.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,go2map.com,PROXY
+  - DOMAIN-SUFFIX,sogo.com,PROXY
+  - DOMAIN-SUFFIX,sogou.com,PROXY
+  - DOMAIN-SUFFIX,sogoucdn.com,PROXY
+  - DOMAIN-SUFFIX,sohu-inc.com,PROXY
+  - DOMAIN-SUFFIX,sohu.com,PROXY
+  - DOMAIN-SUFFIX,sohucs.com,PROXY
+  - DOMAIN-SUFFIX,sohuno.com,PROXY
+  - DOMAIN-SUFFIX,sohurdc.com,PROXY
+  - DOMAIN-SUFFIX,v-56.com,PROXY

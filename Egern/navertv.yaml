@@ -1,0 +1,5 @@
+# NaverTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/NaverTV/NaverTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,naver.com,PROXY
+  - DOMAIN-SUFFIX,smartmediarep.com,PROXY

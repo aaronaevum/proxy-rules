@@ -1,0 +1,7 @@
+# MeiTu
+# Source: blackmatrix7/ios_rule_script rule/Loon/MeiTu/MeiTu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,meipai.com,PROXY
+  - DOMAIN-SUFFIX,meitu.com,PROXY
+  - DOMAIN-SUFFIX,meitudata.com,PROXY
+  - DOMAIN-SUFFIX,meitustat.com,PROXY

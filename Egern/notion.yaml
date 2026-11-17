@@ -1,0 +1,9 @@
+# Notion
+# Source: blackmatrix7/ios_rule_script rule/Loon/Notion/Notion.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,http-inputs-notion.splunkcloud.com,PROXY
+  - DOMAIN-SUFFIX,notion-static.com,PROXY
+  - DOMAIN-SUFFIX,notion.com,PROXY
+  - DOMAIN-SUFFIX,notion.new,PROXY
+  - DOMAIN-SUFFIX,notion.site,PROXY
+  - DOMAIN-SUFFIX,notion.so,PROXY

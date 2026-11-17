@@ -1,0 +1,10 @@
+# Mojitianqi
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mojitianqi/Mojitianqi.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,airnut.com,PROXY
+  - DOMAIN-SUFFIX,moji.com,PROXY
+  - DOMAIN-SUFFIX,mojicb.com,PROXY
+  - DOMAIN-SUFFIX,mojichina.com,PROXY
+  - DOMAIN-SUFFIX,mojitest.com,PROXY
+  - DOMAIN-SUFFIX,moweather.com,PROXY
+  - DOMAIN-SUFFIX,xiaomo.cn,PROXY

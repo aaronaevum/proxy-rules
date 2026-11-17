@@ -1,0 +1,32 @@
+# MIUIPrivacy
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/MIUIPrivacy.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,a0.app.xiaomi.com,PROXY
+  - DOMAIN-SUFFIX,api.installer.xiaomi.com,PROXY
+  - DOMAIN-SUFFIX,api.jr.mi.com,PROXY
+  - DOMAIN-SUFFIX,auth.be.sec.miui.com,PROXY
+  - DOMAIN-SUFFIX,ccc.sys.miui.com,PROXY
+  - DOMAIN-SUFFIX,cn.app.chat.xiaomi.net,PROXY
+  - DOMAIN-SUFFIX,data.mistat.xiaomi.com,PROXY
+  - DOMAIN-SUFFIX,diagnosis.ad.xiaomi.com,PROXY
+  - DOMAIN-SUFFIX,etl-xlmc-ssl.sandai.net,PROXY
+  - DOMAIN-SUFFIX,flash.sec.miui.com,PROXY
+  - DOMAIN-SUFFIX,idm.api.io.mi.com,PROXY
+  - DOMAIN-SUFFIX,ixav-cse.avlyun.com,PROXY
+  - DOMAIN-SUFFIX,jupiter.sys.miui.com,PROXY
+  - DOMAIN-SUFFIX,log.ad.xiaomi.com,PROXY
+  - DOMAIN-SUFFIX,log.avlyun.sec.intl.miui.com,PROXY
+  - DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com,PROXY
+  - DOMAIN-SUFFIX,m.track.ad.xiaomi.com,PROXY
+  - DOMAIN-SUFFIX,mazu.sec.miui.com,PROXY
+  - DOMAIN-SUFFIX,metok.sys.miui.com,PROXY
+  - DOMAIN-SUFFIX,miav-cse.avlyun.com,PROXY
+  - DOMAIN-SUFFIX,miui-fxcse.avlyun.com,PROXY
+  - DOMAIN-SUFFIX,qsb.browser.miui.srv,PROXY
+  - DOMAIN-SUFFIX,rom.pt.miui.srv,PROXY
+  - DOMAIN-SUFFIX,sdkconf.avlyun.com,PROXY
+  - DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com,PROXY
+  - DOMAIN-SUFFIX,ssl-cdn.static.browser.mi-img.com,PROXY
+  - DOMAIN-SUFFIX,tmfsdk.m.qq.com,PROXY
+  - DOMAIN-SUFFIX,tracking.miui.com,PROXY
+  - DOMAIN-SUFFIX,update.avlyun.sec.miui.com,PROXY

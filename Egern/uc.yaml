@@ -1,0 +1,41 @@
+# UC
+# Source: blackmatrix7/ios_rule_script rule/Loon/UC/UC.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,appchaoshi.cn,PROXY
+  - DOMAIN-SUFFIX,appsmall.mobi,PROXY
+  - DOMAIN-SUFFIX,babybubble.cn,PROXY
+  - DOMAIN-SUFFIX,babymoment.net,PROXY
+  - DOMAIN-SUFFIX,blovestorm.com,PROXY
+  - DOMAIN-SUFFIX,coolppa.cn,PROXY
+  - DOMAIN-SUFFIX,effirst.cn,PROXY
+  - DOMAIN-SUFFIX,effirst.com,PROXY
+  - DOMAIN-SUFFIX,hdyzx.cn,PROXY
+  - DOMAIN-SUFFIX,minippa.cn,PROXY
+  - DOMAIN-SUFFIX,myquark.cn,PROXY
+  - DOMAIN-SUFFIX,open-uc.cn,PROXY
+  - DOMAIN-SUFFIX,qingzhou.biz,PROXY
+  - DOMAIN-SUFFIX,qingzhou.ltd,PROXY
+  - DOMAIN-SUFFIX,qingzhou.pro,PROXY
+  - DOMAIN-SUFFIX,quark.cn,PROXY
+  - DOMAIN-SUFFIX,tinya1.cn,PROXY
+  - DOMAIN-SUFFIX,tinyap2.cn,PROXY
+  - DOMAIN-SUFFIX,tinypap.cn,PROXY
+  - DOMAIN-SUFFIX,tinyppa.cn,PROXY
+  - DOMAIN-SUFFIX,u-mob.cn,PROXY
+  - DOMAIN-SUFFIX,ubibibi.com,PROXY
+  - DOMAIN-SUFFIX,uc-test.cn,PROXY
+  - DOMAIN-SUFFIX,uc-test.com,PROXY
+  - DOMAIN-SUFFIX,uc.cn,PROXY
+  - DOMAIN-SUFFIX,uc123.com,PROXY
+  - DOMAIN-SUFFIX,ucdesk.cn,PROXY
+  - DOMAIN-SUFFIX,ucfly.com,PROXY
+  - DOMAIN-SUFFIX,ucweb.cn,PROXY
+  - DOMAIN-SUFFIX,ucweb.com,PROXY
+  - DOMAIN-SUFFIX,ucweb.com.cn,PROXY
+  - DOMAIN-SUFFIX,uflowx.com,PROXY
+  - DOMAIN-SUFFIX,xiaomengquan.cn,PROXY
+  - DOMAIN-SUFFIX,xmq123.cn,PROXY
+  - DOMAIN-SUFFIX,yun.cn,PROXY
+  - DOMAIN-SUFFIX,zjbuc.cn,PROXY
+  - DOMAIN-SUFFIX,zjbuc.com,PROXY
+  - DOMAIN-SUFFIX,zjbuc.com.cn,PROXY

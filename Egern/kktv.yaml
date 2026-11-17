@@ -1,0 +1,7 @@
+# KKTV
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/KKTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,kktv-theater.kk.stream,PROXY
+  - DOMAIN-SUFFIX,kktv.com.tw,PROXY
+  - DOMAIN-SUFFIX,kktv.me,PROXY
+  - DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net,PROXY

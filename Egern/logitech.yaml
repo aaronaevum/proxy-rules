@@ -1,0 +1,12 @@
+# Logitech
+# Source: blackmatrix7/ios_rule_script rule/Loon/Logitech/Logitech.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,logi.com,PROXY
+  - DOMAIN-SUFFIX,logicool.co.jp,PROXY
+  - DOMAIN-SUFFIX,logicoolg.com,PROXY
+  - DOMAIN-SUFFIX,logitech.biz,PROXY
+  - DOMAIN-SUFFIX,logitech.com,PROXY
+  - DOMAIN-SUFFIX,logitech.fr,PROXY
+  - DOMAIN-SUFFIX,logitechg.com,PROXY
+  - DOMAIN-SUFFIX,logitechg.fr,PROXY
+  - DOMAIN-SUFFIX,worldsfastestgamer.net,PROXY

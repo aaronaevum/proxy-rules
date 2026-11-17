@@ -1,0 +1,8 @@
+# JianShu
+# Source: blackmatrix7/ios_rule_script rule/Loon/JianShu/JianShu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,baijii.com,PROXY
+  - DOMAIN-SUFFIX,jianshu.com,PROXY
+  - DOMAIN-SUFFIX,jianshu.io,PROXY
+  - DOMAIN-SUFFIX,jianshuapi.com,PROXY
+  - DOMAIN-SUFFIX,shengmingfa.com,PROXY

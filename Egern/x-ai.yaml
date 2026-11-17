@@ -1,0 +1,8 @@
+# xAI
+# Source: VPSDance/ai-proxy-rules — rules/loon/x-ai.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,grok.com,PROXY
+  - DOMAIN-SUFFIX,grok.x.com,PROXY
+  - DOMAIN-SUFFIX,grokbot.com,PROXY
+  - DOMAIN-SUFFIX,grokipedia.com,PROXY
+  - DOMAIN-SUFFIX,x.ai,PROXY

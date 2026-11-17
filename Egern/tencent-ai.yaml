@@ -1,0 +1,8 @@
+# Tencent AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/tencent-ai.list — checked 2026-11-17
+rules:
+  - DOMAIN,api.hunyuan.cloud.tencent.com,PROXY
+  - DOMAIN,hunyuan.tencentcloudapi.com,PROXY
+  - DOMAIN-SUFFIX,hunyuan.tencent.com,PROXY
+  - DOMAIN-SUFFIX,yuanbao.tencent.com,PROXY
+  - DOMAIN-SUFFIX,yuanqi.tencent.com,PROXY

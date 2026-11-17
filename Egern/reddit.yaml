@@ -1,0 +1,7 @@
+# Reddit
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Reddit.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,redd.it,PROXY
+  - DOMAIN-SUFFIX,reddit.com,PROXY
+  - DOMAIN-SUFFIX,redditmedia.com,PROXY
+  - DOMAIN-SUFFIX,redditstatic.com,PROXY

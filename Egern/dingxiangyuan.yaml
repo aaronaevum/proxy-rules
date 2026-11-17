@@ -1,0 +1,19 @@
+# DingXiangYuan
+# Source: blackmatrix7/ios_rule_script rule/Loon/DingXiangYuan/DingXiangYuan.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,0dxy.cn,PROXY
+  - DOMAIN-SUFFIX,biomart.cn,PROXY
+  - DOMAIN-SUFFIX,centerwatch.cn,PROXY
+  - DOMAIN-SUFFIX,crou.cn,PROXY
+  - DOMAIN-SUFFIX,dxy.cn,PROXY
+  - DOMAIN-SUFFIX,dxy.com,PROXY
+  - DOMAIN-SUFFIX,dxy.me,PROXY
+  - DOMAIN-SUFFIX,dxy.net,PROXY
+  - DOMAIN-SUFFIX,dxycdn.com,PROXY
+  - DOMAIN-SUFFIX,dxyer.cn,PROXY
+  - DOMAIN-SUFFIX,dxyer.com,PROXY
+  - DOMAIN-SUFFIX,guanlannet.com,PROXY
+  - DOMAIN-SUFFIX,jobmd.cn,PROXY
+  - DOMAIN-SUFFIX,linkmed.com.cn,PROXY
+  - DOMAIN-SUFFIX,mdnews.cn,PROXY
+  - DOMAIN-SUFFIX,pubmed.cn,PROXY

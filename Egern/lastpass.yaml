@@ -1,0 +1,4 @@
+# LastPass
+# Source: blackmatrix7/ios_rule_script rule/Loon/LastPass/LastPass.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,lastpass.com,PROXY

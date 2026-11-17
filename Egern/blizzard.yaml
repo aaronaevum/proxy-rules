@@ -1,0 +1,6 @@
+# Blizzard
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Blizzard.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,battle.net,PROXY
+  - DOMAIN-SUFFIX,battlenet.com,PROXY
+  - DOMAIN-SUFFIX,blizzard.com,PROXY

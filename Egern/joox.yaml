@@ -1,0 +1,6 @@
+# JOOX
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/JOOX.list — checked 2026-11-17
+# Note: kept DOMAIN-KEYWORD verbatim (only way upstream covers those hosts): jooxweb-api
+rules:
+  - DOMAIN-SUFFIX,joox.com,PROXY
+  - DOMAIN-KEYWORD,jooxweb-api,PROXY

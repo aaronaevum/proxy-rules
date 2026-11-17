@@ -1,0 +1,15 @@
+# Hupu
+# Source: blackmatrix7/ios_rule_script rule/Loon/Hupu/Hupu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,afpchinesesports.com,PROXY
+  - DOMAIN-SUFFIX,goalhi.cn,PROXY
+  - DOMAIN-SUFFIX,hellof1.com,PROXY
+  - DOMAIN-SUFFIX,hoopchina.com,PROXY
+  - DOMAIN-SUFFIX,hoopchina.com.cn,PROXY
+  - DOMAIN-SUFFIX,hupu.com,PROXY
+  - DOMAIN-SUFFIX,hupu.gg,PROXY
+  - DOMAIN-SUFFIX,hupu.io,PROXY
+  - DOMAIN-SUFFIX,hupucdn.com,PROXY
+  - DOMAIN-SUFFIX,hupujrs.com,PROXY
+  - DOMAIN-SUFFIX,shihuo.cn,PROXY
+  - DOMAIN-SUFFIX,vwanjia.com,PROXY

@@ -1,0 +1,18 @@
+# MeiZu
+# Source: blackmatrix7/ios_rule_script rule/Loon/MeiZu/MeiZu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,flyme.cn,PROXY
+  - DOMAIN-SUFFIX,flyme.com,PROXY
+  - DOMAIN-SUFFIX,flyme.net,PROXY
+  - DOMAIN-SUFFIX,flymeauto.com,PROXY
+  - DOMAIN-SUFFIX,lipro.com,PROXY
+  - DOMAIN-SUFFIX,lipro.net,PROXY
+  - DOMAIN-SUFFIX,mblu.com,PROXY
+  - DOMAIN-SUFFIX,meiklife.cn,PROXY
+  - DOMAIN-SUFFIX,meizu.cn,PROXY
+  - DOMAIN-SUFFIX,meizu.com,PROXY
+  - DOMAIN-SUFFIX,meizu.com.hk,PROXY
+  - DOMAIN-SUFFIX,meizuapi.com,PROXY
+  - DOMAIN-SUFFIX,mklink.com.cn,PROXY
+  - DOMAIN-SUFFIX,mzres.com,PROXY
+  - DOMAIN-SUFFIX,mzssp.cn,PROXY

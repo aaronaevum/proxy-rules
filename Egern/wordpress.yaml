@@ -1,0 +1,11 @@
+# Wordpress
+# Source: blackmatrix7/ios_rule_script rule/Loon/Wordpress/Wordpress.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,videopress.com,PROXY
+  - DOMAIN-SUFFIX,w.org,PROXY
+  - DOMAIN-SUFFIX,wordpress.com,PROXY
+  - DOMAIN-SUFFIX,wordpress.org,PROXY
+  - DOMAIN-SUFFIX,wordpress.tv,PROXY
+  - DOMAIN-SUFFIX,wp-themes.com,PROXY
+  - DOMAIN-SUFFIX,wp.com,PROXY
+  - DOMAIN-SUFFIX,wpvip.com,PROXY

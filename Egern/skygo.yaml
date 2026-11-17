@@ -1,0 +1,19 @@
+# SkyGO
+# Source: blackmatrix7/ios_rule_script rule/Loon/SkyGO/SkyGO.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com,PROXY
+  - DOMAIN-SUFFIX,clientstream.launchdarkly.com,PROXY
+  - DOMAIN-SUFFIX,sky.com.ssl.d1.sc.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,2cnt.net,PROXY
+  - DOMAIN-SUFFIX,epgsky.com,PROXY
+  - DOMAIN-SUFFIX,eu.ems.eos.comcast.com,PROXY
+  - DOMAIN-SUFFIX,sky.com,PROXY
+  - DOMAIN-SUFFIX,skyanywhere.com,PROXY
+  - DOMAIN-SUFFIX,skycdp.com,PROXY
+  - DOMAIN-SUFFIX,skygo.co.nz,PROXY
+  - DOMAIN-SUFFIX,skysports.com,PROXY
+  - DOMAIN-SUFFIX,xcal.tv,PROXY
+  - DOMAIN-SUFFIX,xmidt-eu.comcast.net,PROXY
+  - DOMAIN-KEYWORD,bskyb,PROXY
+  - DOMAIN-KEYWORD,skygo,PROXY
+  - DOMAIN-KEYWORD,skyliveuk,PROXY

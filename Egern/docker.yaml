@@ -1,0 +1,10 @@
+# Docker
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Docker.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,compose-spec.io,PROXY
+  - DOMAIN-SUFFIX,d1q6f0aelx0por.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,d2wy8f7a9ursnm.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,d36jcksde1wxzq.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,docker.com,PROXY
+  - DOMAIN-SUFFIX,docker.io,PROXY
+  - DOMAIN-SUFFIX,dockerhub.com,PROXY

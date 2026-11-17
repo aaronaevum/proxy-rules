@@ -1,0 +1,7 @@
+# HuYa
+# Source: blackmatrix7/ios_rule_script rule/Loon/HuYa/HuYa.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,huya.com,PROXY
+  - DOMAIN-SUFFIX,huyagame.cn,PROXY
+  - DOMAIN-SUFFIX,peiwanlu.com,PROXY
+  - DOMAIN-SUFFIX,snapplay.com,PROXY

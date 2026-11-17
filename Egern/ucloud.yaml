@@ -1,0 +1,40 @@
+# UCloud
+# Source: blackmatrix7/ios_rule_script rule/Loon/UCloud/UCloud.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cdndo.com,PROXY
+  - DOMAIN-SUFFIX,ecloud-gdu.com,PROXY
+  - DOMAIN-SUFFIX,fshark.cn,PROXY
+  - DOMAIN-SUFFIX,ibusre.cn,PROXY
+  - DOMAIN-SUFFIX,ipbaohe.com,PROXY
+  - DOMAIN-SUFFIX,ipssh.net,PROXY
+  - DOMAIN-SUFFIX,u-cdn.com,PROXY
+  - DOMAIN-SUFFIX,u-cdn.net,PROXY
+  - DOMAIN-SUFFIX,ucgslb.cn,PROXY
+  - DOMAIN-SUFFIX,ucgslb.com,PROXY
+  - DOMAIN-SUFFIX,ucgslb.info,PROXY
+  - DOMAIN-SUFFIX,ucgslb.net,PROXY
+  - DOMAIN-SUFFIX,ucgslb.top,PROXY
+  - DOMAIN-SUFFIX,ucloud.cn,PROXY
+  - DOMAIN-SUFFIX,ucloud.com.cn,PROXY
+  - DOMAIN-SUFFIX,ucloud365.com,PROXY
+  - DOMAIN-SUFFIX,ucloudadmin.com,PROXY
+  - DOMAIN-SUFFIX,ucloudapi.com,PROXY
+  - DOMAIN-SUFFIX,ucloudgda.com,PROXY
+  - DOMAIN-SUFFIX,ucloudoss.com,PROXY
+  - DOMAIN-SUFFIX,ucloudstack.cn,PROXY
+  - DOMAIN-SUFFIX,ucloudstack.com,PROXY
+  - DOMAIN-SUFFIX,ucloudstack.net,PROXY
+  - DOMAIN-SUFFIX,uclouduewaf.com,PROXY
+  - DOMAIN-SUFFIX,ucloudufile.com,PROXY
+  - DOMAIN-SUFFIX,uewaf.com,PROXY
+  - DOMAIN-SUFFIX,ufileos.com,PROXY
+  - DOMAIN-SUFFIX,ugslb.cn,PROXY
+  - DOMAIN-SUFFIX,ugslb.com,PROXY
+  - DOMAIN-SUFFIX,ugslb.info,PROXY
+  - DOMAIN-SUFFIX,ugslb.net,PROXY
+  - DOMAIN-SUFFIX,ugslb.top,PROXY
+  - DOMAIN-SUFFIX,ugslb2.net,PROXY
+  - DOMAIN-SUFFIX,uhasadmin.com,PROXY
+  - DOMAIN-SUFFIX,unaming.net,PROXY
+  - DOMAIN-SUFFIX,urome.cn,PROXY
+  - DOMAIN-SUFFIX,urtc.com.cn,PROXY

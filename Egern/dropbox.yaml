@@ -1,0 +1,20 @@
+# Dropbox
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dropbox/Dropbox.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,db.tt,PROXY
+  - DOMAIN-SUFFIX,dropbox-dns.com,PROXY
+  - DOMAIN-SUFFIX,dropbox.com,PROXY
+  - DOMAIN-SUFFIX,dropbox.tech,PROXY
+  - DOMAIN-SUFFIX,dropbox.zendesk.com,PROXY
+  - DOMAIN-SUFFIX,dropboxapi.com,PROXY
+  - DOMAIN-SUFFIX,dropboxbusiness.com,PROXY
+  - DOMAIN-SUFFIX,dropboxcaptcha.com,PROXY
+  - DOMAIN-SUFFIX,dropboxforum.com,PROXY
+  - DOMAIN-SUFFIX,dropboxforums.com,PROXY
+  - DOMAIN-SUFFIX,dropboxinsiders.com,PROXY
+  - DOMAIN-SUFFIX,dropboxmail.com,PROXY
+  - DOMAIN-SUFFIX,dropboxpartners.com,PROXY
+  - DOMAIN-SUFFIX,dropboxstatic.com,PROXY
+  - DOMAIN-SUFFIX,dropboxusercontent.com,PROXY
+  - DOMAIN-SUFFIX,getdropbox.com,PROXY
+  - DOMAIN-SUFFIX,paper-attachments.s3.amazonaws.com,PROXY

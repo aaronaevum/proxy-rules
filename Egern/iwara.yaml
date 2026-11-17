@@ -1,0 +1,4 @@
+# Iwara
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Iwara.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,iwara.tv,PROXY

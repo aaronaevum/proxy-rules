@@ -1,0 +1,10 @@
+# PikPak
+# Source: blackmatrix7/ios_rule_script rule/Loon/PikPak/PikPak.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,dlandroid.rcv.sandai.net,PROXY
+  - DOMAIN-SUFFIX,hub5idx.v6.shub.sandai.net,PROXY
+  - DOMAIN-SUFFIX,hub5pn.wap.sandai.net,PROXY
+  - DOMAIN-SUFFIX,hub5pnc.sandai.net,PROXY
+  - DOMAIN-SUFFIX,hub5pr.v6.phub.sandai.net,PROXY
+  - DOMAIN-SUFFIX,hubciddata.sandai.net,PROXY
+  - DOMAIN-KEYWORD,mypikpak,PROXY

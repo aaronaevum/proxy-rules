@@ -1,0 +1,11 @@
+# Japonx
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Japonx.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,japonx.com,PROXY
+  - DOMAIN-SUFFIX,japonx.net,PROXY
+  - DOMAIN-SUFFIX,japonx.tv,PROXY
+  - DOMAIN-SUFFIX,japonx.vip,PROXY
+  - DOMAIN-SUFFIX,japronx.com,PROXY
+  - DOMAIN-SUFFIX,japronx.net,PROXY
+  - DOMAIN-SUFFIX,japronx.tv,PROXY
+  - DOMAIN-SUFFIX,japronx.vip,PROXY

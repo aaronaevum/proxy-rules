@@ -1,0 +1,6 @@
+# Bootcss
+# Source: blackmatrix7/ios_rule_script rule/Loon/Bootcss/Bootcss.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bootcdn.cn,PROXY
+  - DOMAIN-SUFFIX,bootcss.com,PROXY
+  - DOMAIN-SUFFIX,phpcomposer.com,PROXY

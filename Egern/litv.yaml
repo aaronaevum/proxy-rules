@@ -1,0 +1,5 @@
+# LiTV
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/LiTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,litv.tv,PROXY
+  - DOMAIN-SUFFIX,litvfreemobile-hichannel.cdn.hinet.net,PROXY

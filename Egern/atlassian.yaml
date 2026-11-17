@@ -1,0 +1,8 @@
+# Atlassian
+# Source: blackmatrix7/ios_rule_script rule/Loon/Atlassian/Atlassian.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,atlassian.com,PROXY
+  - DOMAIN-SUFFIX,bitbucket.org,PROXY
+  - DOMAIN-SUFFIX,statuspage.io,PROXY
+  - DOMAIN-SUFFIX,trello.com,PROXY
+  - DOMAIN-SUFFIX,trellocdn.com,PROXY

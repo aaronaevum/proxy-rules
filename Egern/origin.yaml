@@ -1,0 +1,10 @@
+# Origin
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Origin.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cloudsync-prod.s3.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,ea.com,PROXY
+  - DOMAIN-SUFFIX,eaasserts-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,origin-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,origin.com,PROXY
+  - DOMAIN-SUFFIX,originasserts.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,rtm.tnt-ea.com,PROXY

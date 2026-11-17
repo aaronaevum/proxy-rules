@@ -1,0 +1,9 @@
+# Zendesk
+# Source: blackmatrix7/ios_rule_script rule/Loon/Zendesk/Zendesk.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,outbound.io,PROXY
+  - DOMAIN-SUFFIX,zdassets.com,PROXY
+  - DOMAIN-SUFFIX,zdusercontent.com,PROXY
+  - DOMAIN-SUFFIX,zendesk.com,PROXY
+  - DOMAIN-SUFFIX,zndsk.com,PROXY
+  - DOMAIN-SUFFIX,zopim.com,PROXY

@@ -1,0 +1,6 @@
+# LineTV
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/LineTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,d3c7rimkq79yfu.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,linetv.tw,PROXY
+  - DOMAIN-SUFFIX,profile.line-scdn.net,PROXY

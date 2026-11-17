@@ -1,0 +1,8 @@
+# AbemaTV
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/AbemaTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,abema.io,PROXY
+  - DOMAIN-SUFFIX,abema.tv,PROXY
+  - DOMAIN-SUFFIX,abematv.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,ameba.jp,PROXY
+  - DOMAIN-SUFFIX,hayabusa.io,PROXY

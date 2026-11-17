@@ -1,0 +1,14 @@
+# Espn
+# Source: blackmatrix7/ios_rule_script rule/Loon/Espn/Espn.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,espn.api.edge.bamgrid.com,PROXY
+  - DOMAIN-SUFFIX,espn.hb.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,espndotcom.tt.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,dtci.co,PROXY
+  - DOMAIN-SUFFIX,dtci.technology,PROXY
+  - DOMAIN-SUFFIX,espn.co.uk,PROXY
+  - DOMAIN-SUFFIX,espn.com,PROXY
+  - DOMAIN-SUFFIX,espn.net,PROXY
+  - DOMAIN-SUFFIX,espncdn.com,PROXY
+  - DOMAIN-SUFFIX,espnqa.com,PROXY
+  - DOMAIN-SUFFIX,watchespn.com,PROXY

@@ -1,0 +1,5 @@
+# CableTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/CableTV/CableTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cabletv.com.hk,PROXY
+  - DOMAIN-SUFFIX,i-cable.com,PROXY

@@ -1,0 +1,5 @@
+# Tmdb
+# Source: blackmatrix7/ios_rule_script rule/Loon/Tmdb/Tmdb.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,themoviedb.org,PROXY
+  - DOMAIN-SUFFIX,tmdb.org,PROXY

@@ -1,0 +1,6 @@
+# Nikkei
+# Source: blackmatrix7/ios_rule_script rule/Loon/Nikkei/Nikkei.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,nikkei.co.jp,PROXY
+  - DOMAIN-SUFFIX,nikkei.com,PROXY
+  - DOMAIN-SUFFIX,nikkei.jp,PROXY

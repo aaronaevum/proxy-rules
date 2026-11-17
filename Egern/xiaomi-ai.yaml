@@ -1,0 +1,6 @@
+# Xiaomi AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/xiaomi-ai.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,miaibox.com,PROXY
+  - DOMAIN-SUFFIX,xiaoaiassist.com,PROXY
+  - DOMAIN-SUFFIX,xiaomimimo.com,PROXY

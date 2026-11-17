@@ -1,0 +1,5 @@
+# Bing
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Bing.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bing.com,PROXY
+  - DOMAIN-SUFFIX,copilot.microsoft.com,PROXY

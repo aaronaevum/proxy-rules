@@ -1,0 +1,39 @@
+# Copilot
+# Source: VPSDance/ai-proxy-rules — rules/loon/copilot.list — checked 2026-11-17
+rules:
+  - DOMAIN,location.microsoft.com,PROXY
+  - DOMAIN,odc.officeapps.live.com,PROXY
+  - DOMAIN-SUFFIX,copilot.microsoft.com,PROXY
+  - DOMAIN-SUFFIX,githubcopilot.com,PROXY
+  - DOMAIN,api.msn.com,PROXY
+  - DOMAIN,api.statsig.com,PROXY
+  - DOMAIN,assets.msn.com,PROXY
+  - DOMAIN,browser-intake-datadoghq.com,PROXY
+  - DOMAIN,copilot-proxy.githubusercontent.com,PROXY
+  - DOMAIN,copilot-workspace.githubnext.com,PROXY
+  - DOMAIN,copilotprodattachments.blob.core.windows.net,PROXY
+  - DOMAIN,gateway.bingviz.microsoft.net,PROXY
+  - DOMAIN,gateway.bingviz.microsoftapp.net,PROXY
+  - DOMAIN,in.appcenter.ms,PROXY
+  - DOMAIN,production-copilot-host-westus.webpubsub.azure.com,PROXY
+  - DOMAIN,self.events.data.microsoft.com,PROXY
+  - DOMAIN,static.cloudflareinsights.com,PROXY
+  - DOMAIN,sydney.bing.com,PROXY
+  - DOMAIN-SUFFIX,algolia.net,PROXY
+  - DOMAIN-SUFFIX,api.microsoftapp.net,PROXY
+  - DOMAIN-SUFFIX,auth0.com,PROXY
+  - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io,PROXY
+  - DOMAIN-SUFFIX,challenges.cloudflare.com,PROXY
+  - DOMAIN-SUFFIX,client-api.arkoselabs.com,PROXY
+  - DOMAIN-SUFFIX,edgeservices.bing.com,PROXY
+  - DOMAIN-SUFFIX,events.statsigapi.net,PROXY
+  - DOMAIN-SUFFIX,featuregates.org,PROXY
+  - DOMAIN-SUFFIX,identrust.com,PROXY
+  - DOMAIN-SUFFIX,intercom.io,PROXY
+  - DOMAIN-SUFFIX,intercomcdn.com,PROXY
+  - DOMAIN-SUFFIX,launchdarkly.com,PROXY
+  - DOMAIN-SUFFIX,observeit.net,PROXY
+  - DOMAIN-SUFFIX,segment.io,PROXY
+  - DOMAIN-SUFFIX,sentry.io,PROXY
+  - DOMAIN-SUFFIX,stripe.com,PROXY
+  - IP-ASN,14061,PROXY,no-resolve

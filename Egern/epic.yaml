@@ -1,0 +1,8 @@
+# Epic
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Epic.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,epicgames.com,PROXY
+  - DOMAIN-SUFFIX,epicgames.dev,PROXY
+  - DOMAIN-SUFFIX,helpshift.com,PROXY
+  - DOMAIN-SUFFIX,paragon.com,PROXY
+  - DOMAIN-SUFFIX,unrealengine.com,PROXY

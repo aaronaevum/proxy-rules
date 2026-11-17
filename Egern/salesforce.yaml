@@ -1,0 +1,16 @@
+# Salesforce
+# Source: blackmatrix7/ios_rule_script rule/Loon/Salesforce/Salesforce.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,force.com,PROXY
+  - DOMAIN-SUFFIX,heroku.com,PROXY
+  - DOMAIN-SUFFIX,herokuapp.com,PROXY
+  - DOMAIN-SUFFIX,herokucdn.com,PROXY
+  - DOMAIN-SUFFIX,mulesoft.com,PROXY
+  - DOMAIN-SUFFIX,salesforce.com,PROXY
+  - DOMAIN-SUFFIX,salesforce.org,PROXY
+  - DOMAIN-SUFFIX,salesforceliveagent.com,PROXY
+  - DOMAIN-SUFFIX,sfdcdigital.com,PROXY
+  - DOMAIN-SUFFIX,sfdcstatic.com,PROXY
+  - DOMAIN-SUFFIX,tableau.com,PROXY
+  - DOMAIN-SUFFIX,trailblazer.me,PROXY
+  - DOMAIN-SUFFIX,trailhead.com,PROXY

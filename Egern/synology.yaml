@@ -1,0 +1,22 @@
+# Synology
+# Source: blackmatrix7/ios_rule_script rule/Loon/Synology/Synology.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,d2f0395ykn6hxb.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,diskstation.me,PROXY
+  - DOMAIN-SUFFIX,dscloud.biz,PROXY
+  - DOMAIN-SUFFIX,dscloud.me,PROXY
+  - DOMAIN-SUFFIX,dscloud.mobi,PROXY
+  - DOMAIN-SUFFIX,dsmunas.com,PROXY
+  - DOMAIN-SUFFIX,dsmunas.net,PROXY
+  - DOMAIN-SUFFIX,dsmunas.org,PROXY
+  - DOMAIN-SUFFIX,familyds.com,PROXY
+  - DOMAIN-SUFFIX,familyds.net,PROXY
+  - DOMAIN-SUFFIX,familyds.org,PROXY
+  - DOMAIN-SUFFIX,i234.me,PROXY
+  - DOMAIN-SUFFIX,myds.com,PROXY
+  - DOMAIN-SUFFIX,quickconnect.to,PROXY
+  - DOMAIN-SUFFIX,synodns.com,PROXY
+  - DOMAIN-SUFFIX,synology.cn,PROXY
+  - DOMAIN-SUFFIX,synology.com,PROXY
+  - DOMAIN-SUFFIX,synology.me,PROXY
+  - DOMAIN-KEYWORD,synology,PROXY

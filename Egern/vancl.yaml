@@ -1,0 +1,6 @@
+# Vancl
+# Source: blackmatrix7/ios_rule_script rule/Loon/Vancl/Vancl.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,vancl.com,PROXY
+  - DOMAIN-SUFFIX,vanclimg.com,PROXY
+  - DOMAIN-SUFFIX,vcimg.com,PROXY

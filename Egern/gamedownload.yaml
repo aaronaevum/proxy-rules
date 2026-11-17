@@ -1,0 +1,23 @@
+# GameDownload
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/GameDownload.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,assets1.xboxlive.com,PROXY
+  - DOMAIN-SUFFIX,assets2.xboxlive.com,PROXY
+  - DOMAIN-SUFFIX,cdn.ubi.com,PROXY
+  - DOMAIN-SUFFIX,client.hikarifield.co.jp,PROXY
+  - DOMAIN-SUFFIX,download.cdp.bethesda.net,PROXY
+  - DOMAIN-SUFFIX,download.epicgames.com,PROXY
+  - DOMAIN-SUFFIX,download.hikarifield.co.jp,PROXY
+  - DOMAIN-SUFFIX,download2.epicgames.com,PROXY
+  - DOMAIN-SUFFIX,download3.epicgames.com,PROXY
+  - DOMAIN-SUFFIX,download4.epicgames.com,PROXY
+  - DOMAIN-SUFFIX,dyn.riotcdn.net,PROXY
+  - DOMAIN-SUFFIX,epicgames-download1.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,gamedownloads-rockstargames-com.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,gog-cdn-lumen.secure2.footprint.net,PROXY
+  - DOMAIN-SUFFIX,origin-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,packagespc.xboxlive.com,PROXY
+  - DOMAIN-SUFFIX,ssl-lvlt.cdn.ea.com,PROXY
+  - DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubionline.com.cn,PROXY
+  - DOMAIN-SUFFIX,xvcf1.xboxlive.com,PROXY
+  - DOMAIN-SUFFIX,xvcf2.xboxlive.com,PROXY

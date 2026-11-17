@@ -1,0 +1,25 @@
+# Bloomberg
+# Source: blackmatrix7/ios_rule_script rule/Loon/Bloomberg/Bloomberg.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bloomberg.co.kr,PROXY
+  - DOMAIN-SUFFIX,bloomberg.com,PROXY
+  - DOMAIN-SUFFIX,bloomberg.com.br,PROXY
+  - DOMAIN-SUFFIX,bloomberg.fm,PROXY
+  - DOMAIN-SUFFIX,bloomberg.tv,PROXY
+  - DOMAIN-SUFFIX,bloombergapps.com,PROXY
+  - DOMAIN-SUFFIX,bloombergarcade.com,PROXY
+  - DOMAIN-SUFFIX,bloombergbeta.com,PROXY
+  - DOMAIN-SUFFIX,blpprofessional.com,PROXY
+  - DOMAIN-SUFFIX,bmia.org,PROXY
+  - DOMAIN-SUFFIX,bnef.com,PROXY
+  - DOMAIN-SUFFIX,businessweek.com,PROXY
+  - DOMAIN-SUFFIX,businessweekmag.com,PROXY
+  - DOMAIN-SUFFIX,bwbx.io,PROXY
+  - DOMAIN-SUFFIX,citylab.com,PROXY
+  - DOMAIN-SUFFIX,gotraffic.net,PROXY
+  - DOMAIN-SUFFIX,londonmithraeum.com,PROXY
+  - DOMAIN-SUFFIX,neweconomyforum.com,PROXY
+  - DOMAIN-SUFFIX,newenergyfinance.com,PROXY
+  - DOMAIN-SUFFIX,quicktake.video,PROXY
+  - DOMAIN-SUFFIX,techatbloomberg.com,PROXY
+  - DOMAIN-SUFFIX,tictoc.video,PROXY

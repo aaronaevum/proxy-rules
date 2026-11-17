@@ -1,0 +1,9 @@
+# HaiNanHangKong
+# Source: blackmatrix7/ios_rule_script rule/Loon/HaiNanHangKong/HaiNanHangKong.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,10044.cn,PROXY
+  - DOMAIN-SUFFIX,hainanairlines.com,PROXY
+  - DOMAIN-SUFFIX,hnacargo.com,PROXY
+  - DOMAIN-SUFFIX,hnair.com,PROXY
+  - DOMAIN-SUFFIX,hnair.net,PROXY
+  - DOMAIN-KEYWORD,hnagroup,PROXY

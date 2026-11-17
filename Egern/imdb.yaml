@@ -1,0 +1,7 @@
+# IMDB
+# Source: blackmatrix7/ios_rule_script rule/Loon/IMDB/IMDB.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,boxofficemojo.com,PROXY
+  - DOMAIN-SUFFIX,imdb.com,PROXY
+  - DOMAIN-SUFFIX,imdb.to,PROXY
+  - DOMAIN-SUFFIX,media-imdb.com,PROXY

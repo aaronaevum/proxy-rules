@@ -1,0 +1,11 @@
+# 360
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/360.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,360.com,PROXY
+  - DOMAIN-SUFFIX,360kuai.com,PROXY
+  - DOMAIN-SUFFIX,360safe.com,PROXY
+  - DOMAIN-SUFFIX,dhrest.com,PROXY
+  - DOMAIN-SUFFIX,qhres.com,PROXY
+  - DOMAIN-SUFFIX,qhstatic.com,PROXY
+  - DOMAIN-SUFFIX,qhupdate.com,PROXY
+  - DOMAIN-SUFFIX,so.com,PROXY

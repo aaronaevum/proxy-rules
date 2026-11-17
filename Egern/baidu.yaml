@@ -1,0 +1,15 @@
+# Baidu
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Baidu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,baidu.com,PROXY
+  - DOMAIN-SUFFIX,baidubcr.com,PROXY
+  - DOMAIN-SUFFIX,baidupcs.com,PROXY
+  - DOMAIN-SUFFIX,baidustatic.com,PROXY
+  - DOMAIN-SUFFIX,bcebos.com,PROXY
+  - DOMAIN-SUFFIX,bdimg.com,PROXY
+  - DOMAIN-SUFFIX,bdstatic.com,PROXY
+  - DOMAIN-SUFFIX,bdurl.net,PROXY
+  - DOMAIN-SUFFIX,hao123.com,PROXY
+  - DOMAIN-SUFFIX,hao123img.com,PROXY
+  - DOMAIN-SUFFIX,jomodns.com,PROXY
+  - DOMAIN-SUFFIX,yunjiasu-cdn.net,PROXY

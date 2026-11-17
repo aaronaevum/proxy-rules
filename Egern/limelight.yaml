@@ -1,0 +1,11 @@
+# Limelight
+# Source: blackmatrix7/ios_rule_script rule/Loon/Limelight/Limelight.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,delvenetworks.com,PROXY
+  - DOMAIN-SUFFIX,limelight.com,PROXY
+  - DOMAIN-SUFFIX,lldns.net,PROXY
+  - DOMAIN-SUFFIX,llnw-trials.com,PROXY
+  - DOMAIN-SUFFIX,llnw.com,PROXY
+  - DOMAIN-SUFFIX,llnw.net,PROXY
+  - DOMAIN-SUFFIX,llnwd.net,PROXY
+  - DOMAIN-SUFFIX,llnwi.net,PROXY

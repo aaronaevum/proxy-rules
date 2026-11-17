@@ -1,0 +1,4 @@
+# LangChain
+# Source: VPSDance/ai-proxy-rules — rules/loon/langchain.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,langchain.com,PROXY

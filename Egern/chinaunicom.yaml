@@ -1,0 +1,37 @@
+# ChinaUnicom
+# Source: blackmatrix7/ios_rule_script rule/Loon/ChinaUnicom/ChinaUnicom.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,10010.cn,PROXY
+  - DOMAIN-SUFFIX,10010.com,PROXY
+  - DOMAIN-SUFFIX,10010.com.cn,PROXY
+  - DOMAIN-SUFFIX,10010.net,PROXY
+  - DOMAIN-SUFFIX,17wo.cn,PROXY
+  - DOMAIN-SUFFIX,chinaunicom.cn,PROXY
+  - DOMAIN-SUFFIX,chinaunicom.com,PROXY
+  - DOMAIN-SUFFIX,chinaunicom.com.cn,PROXY
+  - DOMAIN-SUFFIX,chinaunicom.com.hk,PROXY
+  - DOMAIN-SUFFIX,chinaunicombidding.cn,PROXY
+  - DOMAIN-SUFFIX,chinaunicomglobal.com,PROXY
+  - DOMAIN-SUFFIX,cu5gaia.cn,PROXY
+  - DOMAIN-SUFFIX,cu5gaia.com,PROXY
+  - DOMAIN-SUFFIX,cuecp.cn,PROXY
+  - DOMAIN-SUFFIX,cupb.cn,PROXY
+  - DOMAIN-SUFFIX,e-engine.com.cn,PROXY
+  - DOMAIN-SUFFIX,gd10010.cn,PROXY
+  - DOMAIN-SUFFIX,gd116114.net.cn,PROXY
+  - DOMAIN-SUFFIX,gd165.com,PROXY
+  - DOMAIN-SUFFIX,gnoc.com.cn,PROXY
+  - DOMAIN-SUFFIX,mucfc.com,PROXY
+  - DOMAIN-SUFFIX,mychinaunicom.com,PROXY
+  - DOMAIN-SUFFIX,unicomgd.com,PROXY
+  - DOMAIN-SUFFIX,unicompayment.cn,PROXY
+  - DOMAIN-SUFFIX,unicompayment.com,PROXY
+  - DOMAIN-SUFFIX,unicompayment.net,PROXY
+  - DOMAIN-SUFFIX,unicompayment.org,PROXY
+  - DOMAIN-SUFFIX,unimip.cn,PROXY
+  - DOMAIN-SUFFIX,wo-link.tech,PROXY
+  - DOMAIN-SUFFIX,wo.cn,PROXY
+  - DOMAIN-SUFFIX,wo.com.cn,PROXY
+  - DOMAIN-SUFFIX,wobaif.com,PROXY
+  - DOMAIN-SUFFIX,wom186.com,PROXY
+  - IP-CIDR,113.200.56.63/32,PROXY,no-resolve

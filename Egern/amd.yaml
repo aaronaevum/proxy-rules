@@ -1,0 +1,7 @@
+# AMD
+# Source: blackmatrix7/ios_rule_script rule/Loon/AMD/AMD.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,amd.com,PROXY
+  - DOMAIN-SUFFIX,amd.com.cn,PROXY
+  - DOMAIN-SUFFIX,amdfanstore.com,PROXY
+  - DOMAIN-SUFFIX,radeon.com,PROXY

@@ -1,0 +1,5 @@
+# Duolingo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Duolingo/Duolingo.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,duolingo.cn,PROXY
+  - DOMAIN-SUFFIX,duolingo.com,PROXY

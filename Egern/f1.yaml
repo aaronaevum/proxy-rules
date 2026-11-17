@@ -1,0 +1,42 @@
+# F1
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/F1.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,autodromoimola.it,PROXY
+  - DOMAIN-SUFFIX,bahraingp.com,PROXY
+  - DOMAIN-SUFFIX,bakucitycircuit.com,PROXY
+  - DOMAIN-SUFFIX,bitmovin.com,PROXY
+  - DOMAIN-SUFFIX,circuitcat.com,PROXY
+  - DOMAIN-SUFFIX,circuitoftheamericas.com,PROXY
+  - DOMAIN-SUFFIX,d2n9h2wits23hf.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,dutchgp.com,PROXY
+  - DOMAIN-SUFFIX,f1.com,PROXY
+  - DOMAIN-SUFFIX,f1austria.com,PROXY
+  - DOMAIN-SUFFIX,f1authentics.com,PROXY
+  - DOMAIN-SUFFIX,f1esports.com,PROXY
+  - DOMAIN-SUFFIX,f1experiences.com,PROXY
+  - DOMAIN-SUFFIX,f1lasvegasgrandprix.com,PROXY
+  - DOMAIN-SUFFIX,f1manager.com,PROXY
+  - DOMAIN-SUFFIX,f1miamigp.com,PROXY
+  - DOMAIN-SUFFIX,f1play.com,PROXY
+  - DOMAIN-SUFFIX,f1prodlive.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,f1saopaulo.com.br,PROXY
+  - DOMAIN-SUFFIX,fiaformula1.com,PROXY
+  - DOMAIN-SUFFIX,fiaformula2.com,PROXY
+  - DOMAIN-SUFFIX,fiaformula3.com,PROXY
+  - DOMAIN-SUFFIX,formula1.com,PROXY
+  - DOMAIN-SUFFIX,formula1monaco.com,PROXY
+  - DOMAIN-SUFFIX,gpcanada.ca,PROXY
+  - DOMAIN-SUFFIX,gpfrance.com,PROXY
+  - DOMAIN-SUFFIX,grandprix.com.au,PROXY
+  - DOMAIN-SUFFIX,hungaroring.hu,PROXY
+  - DOMAIN-SUFFIX,mexicogp.mx,PROXY
+  - DOMAIN-SUFFIX,monacograndprixticket.com,PROXY
+  - DOMAIN-SUFFIX,montrealgrandprix.com,PROXY
+  - DOMAIN-SUFFIX,monzanet.it,PROXY
+  - DOMAIN-SUFFIX,rosgonki.ru,PROXY
+  - DOMAIN-SUFFIX,saudiarabiangp.com,PROXY
+  - DOMAIN-SUFFIX,silverstone.co.uk,PROXY
+  - DOMAIN-SUFFIX,singaporegp.sg,PROXY
+  - DOMAIN-SUFFIX,spagrandprix.com,PROXY
+  - DOMAIN-SUFFIX,suzukacircuit.jp,PROXY
+  - DOMAIN-SUFFIX,yasmarinacircuit.com,PROXY

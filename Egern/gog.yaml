@@ -1,0 +1,7 @@
+# Gog
+# Source: blackmatrix7/ios_rule_script rule/Loon/Gog/Gog.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,gog.salesmanago.com,PROXY
+  - DOMAIN-SUFFIX,gog-statics.com,PROXY
+  - DOMAIN-SUFFIX,gog.com,PROXY
+  - DOMAIN-SUFFIX,gog.qtlglb.com,PROXY

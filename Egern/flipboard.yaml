@@ -1,0 +1,5 @@
+# FlipBoard
+# Source: blackmatrix7/ios_rule_script rule/Loon/FlipBoard/FlipBoard.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,flipboard.com,PROXY
+  - DOMAIN-SUFFIX,flipchina.cn,PROXY

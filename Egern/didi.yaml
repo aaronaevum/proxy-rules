@@ -1,0 +1,6 @@
+# DiDi
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/DiDi.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,didialift.com,PROXY
+  - DOMAIN-SUFFIX,didiglobal.com,PROXY
+  - DOMAIN-SUFFIX,udache.com,PROXY

@@ -1,0 +1,12 @@
+# Unity
+# Source: blackmatrix7/ios_rule_script rule/Loon/Unity/Unity.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,multiplay.cn,PROXY
+  - DOMAIN-SUFFIX,unity.cn,PROXY
+  - DOMAIN-SUFFIX,unity.com,PROXY
+  - DOMAIN-SUFFIX,unity3d.com,PROXY
+  - DOMAIN-SUFFIX,unity3dusercontent.com,PROXY
+  - DOMAIN-SUFFIX,unitychina.cn,PROXY
+  - DOMAIN-SUFFIX,unityedu.cn,PROXY
+  - DOMAIN-SUFFIX,unityedu.com,PROXY
+  - DOMAIN-SUFFIX,unityedu.com.cn,PROXY

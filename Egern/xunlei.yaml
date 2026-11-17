@@ -1,0 +1,11 @@
+# Xunlei
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Xunlei.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,00cdn.com,PROXY
+  - DOMAIN-SUFFIX,88cdn.com,PROXY
+  - DOMAIN-SUFFIX,kanimg.com,PROXY
+  - DOMAIN-SUFFIX,kankan.com,PROXY
+  - DOMAIN-SUFFIX,p2cdn.com,PROXY
+  - DOMAIN-SUFFIX,sandai.net,PROXY
+  - DOMAIN-SUFFIX,thundercdn.com,PROXY
+  - DOMAIN-SUFFIX,xunlei.com,PROXY

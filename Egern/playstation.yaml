@@ -1,0 +1,7 @@
+# PlayStation
+# Source: blackmatrix7/ios_rule_script rule/Loon/PlayStation/PlayStation.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,playstation.com,PROXY
+  - DOMAIN-SUFFIX,playstation.net,PROXY
+  - DOMAIN-SUFFIX,playstationnetwork.com,PROXY
+  - DOMAIN-SUFFIX,sonyentertainmentnetwork.com,PROXY

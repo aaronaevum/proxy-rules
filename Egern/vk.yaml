@@ -1,0 +1,10 @@
+# VK
+# Source: blackmatrix7/ios_rule_script rule/Loon/VK/VK.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,mvk.com,PROXY
+  - DOMAIN-SUFFIX,userapi.com,PROXY
+  - DOMAIN-SUFFIX,vk-cdn.me,PROXY
+  - DOMAIN-SUFFIX,vk-cdn.net,PROXY
+  - DOMAIN-SUFFIX,vk-portal.net,PROXY
+  - DOMAIN-SUFFIX,vk.cc,PROXY
+  - DOMAIN-SUFFIX,vk.com,PROXY

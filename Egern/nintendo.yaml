@@ -1,0 +1,18 @@
+# Nintendo
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Nintendo.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,nintendo-europe.com,PROXY
+  - DOMAIN-SUFFIX,nintendo.be,PROXY
+  - DOMAIN-SUFFIX,nintendo.co.jp,PROXY
+  - DOMAIN-SUFFIX,nintendo.co.uk,PROXY
+  - DOMAIN-SUFFIX,nintendo.com,PROXY
+  - DOMAIN-SUFFIX,nintendo.com.au,PROXY
+  - DOMAIN-SUFFIX,nintendo.de,PROXY
+  - DOMAIN-SUFFIX,nintendo.es,PROXY
+  - DOMAIN-SUFFIX,nintendo.eu,PROXY
+  - DOMAIN-SUFFIX,nintendo.fr,PROXY
+  - DOMAIN-SUFFIX,nintendo.it,PROXY
+  - DOMAIN-SUFFIX,nintendo.jp,PROXY
+  - DOMAIN-SUFFIX,nintendo.net,PROXY
+  - DOMAIN-SUFFIX,nintendo.nl,PROXY
+  - DOMAIN-SUFFIX,nintendowifi.net,PROXY

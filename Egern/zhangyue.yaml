@@ -1,0 +1,29 @@
+# ZhangYue
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhangYue/ZhangYue.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,corp3g.cn,PROXY
+  - DOMAIN-SUFFIX,ireader.com,PROXY
+  - DOMAIN-SUFFIX,ireader.com.cn,PROXY
+  - DOMAIN-SUFFIX,ireader.live,PROXY
+  - DOMAIN-SUFFIX,ireader.mobi,PROXY
+  - DOMAIN-SUFFIX,ireaderm.com,PROXY
+  - DOMAIN-SUFFIX,ireaderm.net,PROXY
+  - DOMAIN-SUFFIX,iremaker.com,PROXY
+  - DOMAIN-SUFFIX,mgcube.cn,PROXY
+  - DOMAIN-SUFFIX,palmebook.com,PROXY
+  - DOMAIN-SUFFIX,palmeread.cn,PROXY
+  - DOMAIN-SUFFIX,palmeread.com,PROXY
+  - DOMAIN-SUFFIX,palmestore.cn,PROXY
+  - DOMAIN-SUFFIX,palmestore.com,PROXY
+  - DOMAIN-SUFFIX,transmonkey.cn,PROXY
+  - DOMAIN-SUFFIX,transmonkey.com,PROXY
+  - DOMAIN-SUFFIX,transmonkey.net,PROXY
+  - DOMAIN-SUFFIX,z3.cn,PROXY
+  - DOMAIN-SUFFIX,zhangyue.com,PROXY
+  - DOMAIN-SUFFIX,zhangyue.net,PROXY
+  - DOMAIN-SUFFIX,zhangyue01.com,PROXY
+  - DOMAIN-SUFFIX,zhangyue02.com,PROXY
+  - DOMAIN-SUFFIX,zhangyue03.com,PROXY
+  - DOMAIN-SUFFIX,zhi3.com.cn,PROXY
+  - DOMAIN-SUFFIX,zhi3.net,PROXY
+  - DOMAIN-SUFFIX,zuoshujiang.com,PROXY

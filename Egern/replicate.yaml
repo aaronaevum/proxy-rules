@@ -1,0 +1,5 @@
+# Replicate
+# Source: VPSDance/ai-proxy-rules — rules/loon/replicate.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,replicate.com,PROXY
+  - DOMAIN-SUFFIX,replicate.delivery,PROXY

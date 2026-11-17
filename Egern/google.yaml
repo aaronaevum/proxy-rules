@@ -1,0 +1,29 @@
+# Google
+# Source: ACL4SSR/ACL4SSR — Clash/Ruleset/Google.list — checked 2026-11-17
+# 注：上游用 DOMAIN-KEYWORD,google / gmail 覆盖 google.com、gmail 等主域名，本文件沿用
+rules:
+  - DOMAIN-SUFFIX,1e100.net,PROXY
+  - DOMAIN-SUFFIX,2mdn.net,PROXY
+  - DOMAIN-SUFFIX,app-measurement.net,PROXY
+  - DOMAIN-SUFFIX,c.gle,PROXY
+  - DOMAIN-SUFFIX,g.co,PROXY
+  - DOMAIN-SUFFIX,ggpht.com,PROXY
+  - DOMAIN-SUFFIX,goo.gl,PROXY
+  - DOMAIN-SUFFIX,googleapis.cn,PROXY
+  - DOMAIN-SUFFIX,googleapis.com,PROXY
+  - DOMAIN-SUFFIX,gstatic.cn,PROXY
+  - DOMAIN-SUFFIX,gstatic.com,PROXY
+  - DOMAIN-SUFFIX,gvt0.com,PROXY
+  - DOMAIN-SUFFIX,gvt1.com,PROXY
+  - DOMAIN-SUFFIX,gvt2.com,PROXY
+  - DOMAIN-SUFFIX,gvt3.com,PROXY
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com,PROXY
+  - DOMAIN-SUFFIX,youtu.be,PROXY
+  - DOMAIN-SUFFIX,youtube-nocookie.com,PROXY
+  - DOMAIN-SUFFIX,youtube.com,PROXY
+  - DOMAIN-SUFFIX,yt.be,PROXY
+  - DOMAIN-SUFFIX,ytimg.com,PROXY
+  - DOMAIN-KEYWORD,gmail,PROXY
+  - DOMAIN-KEYWORD,google,PROXY
+  - IP-CIDR,74.125.0.0/16,PROXY,no-resolve
+  - IP-CIDR,173.194.0.0/16,PROXY,no-resolve

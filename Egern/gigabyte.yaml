@@ -1,0 +1,10 @@
+# Gigabyte
+# Source: blackmatrix7/ios_rule_script rule/Loon/Gigabyte/Gigabyte.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,aorus.com,PROXY
+  - DOMAIN-SUFFIX,aoruszone.cn,PROXY
+  - DOMAIN-SUFFIX,gigabyte.cn,PROXY
+  - DOMAIN-SUFFIX,gigabyte.com,PROXY
+  - DOMAIN-SUFFIX,gigabyte2.azureedge.net,PROXY
+  - DOMAIN-SUFFIX,sa78gs.wpc.edgecastcdn.net,PROXY
+  - DOMAIN-SUFFIX,sni1dcb6gl.wpc.edgecastcdn.net,PROXY

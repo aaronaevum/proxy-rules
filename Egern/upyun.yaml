@@ -1,0 +1,19 @@
+# UPYun
+# Source: blackmatrix7/ios_rule_script rule/Loon/UPYun/UPYun.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,aicdn.com,PROXY
+  - DOMAIN-SUFFIX,aicdn2.com,PROXY
+  - DOMAIN-SUFFIX,aicdn3.com,PROXY
+  - DOMAIN-SUFFIX,aicdn4.com,PROXY
+  - DOMAIN-SUFFIX,aicdn5.com,PROXY
+  - DOMAIN-SUFFIX,authbus.com,PROXY
+  - DOMAIN-SUFFIX,oncdp.com,PROXY
+  - DOMAIN-SUFFIX,shangketang.com,PROXY
+  - DOMAIN-SUFFIX,shangzhibo.tv,PROXY
+  - DOMAIN-SUFFIX,sktcdn.com,PROXY
+  - DOMAIN-SUFFIX,upai.com,PROXY
+  - DOMAIN-SUFFIX,upaiyun.com,PROXY
+  - DOMAIN-SUFFIX,upcdn.net,PROXY
+  - DOMAIN-SUFFIX,upyun.com,PROXY
+  - DOMAIN-SUFFIX,yupoo.com,PROXY
+  - DOMAIN-SUFFIX,zhidian-inc.cn,PROXY

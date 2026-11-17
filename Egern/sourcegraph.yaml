@@ -1,0 +1,7 @@
+# Sourcegraph
+# Source: VPSDance/ai-proxy-rules — rules/loon/sourcegraph.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,ampcode.com,PROXY
+  - DOMAIN-SUFFIX,ampworkers.com,PROXY
+  - DOMAIN-SUFFIX,cody.dev,PROXY
+  - DOMAIN-SUFFIX,sourcegraph.com,PROXY

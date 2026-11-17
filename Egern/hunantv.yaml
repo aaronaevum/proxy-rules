@@ -1,0 +1,10 @@
+# HunanTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/HunanTV/HunanTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,hifuntv.com,PROXY
+  - DOMAIN-SUFFIX,hitv.com,PROXY
+  - DOMAIN-SUFFIX,hunaniptv.com,PROXY
+  - DOMAIN-SUFFIX,hunantv.com,PROXY
+  - DOMAIN-SUFFIX,imgo.tv,PROXY
+  - DOMAIN-SUFFIX,mgtv.com,PROXY
+  - DOMAIN-SUFFIX,tazai.com,PROXY

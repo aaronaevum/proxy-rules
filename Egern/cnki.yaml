@@ -1,0 +1,20 @@
+# CNKI
+# Source: blackmatrix7/ios_rule_script rule/Loon/CNKI/CNKI.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bbf.org.cn,PROXY
+  - DOMAIN-SUFFIX,bjsbnet.com,PROXY
+  - DOMAIN-SUFFIX,chndoi.cn,PROXY
+  - DOMAIN-SUFFIX,chndoi.com,PROXY
+  - DOMAIN-SUFFIX,chndoi.com.cn,PROXY
+  - DOMAIN-SUFFIX,chndoi.net,PROXY
+  - DOMAIN-SUFFIX,chndoi.org,PROXY
+  - DOMAIN-SUFFIX,cnki.net,PROXY
+  - DOMAIN-SUFFIX,cnkidoi.cn,PROXY
+  - DOMAIN-SUFFIX,cnkidoi.com,PROXY
+  - DOMAIN-SUFFIX,cnkidoi.net,PROXY
+  - DOMAIN-SUFFIX,cnkidoi.org,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.cn,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.com,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.com.cn,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.net,PROXY
+  - DOMAIN-SUFFIX,wuxizazhi.net.cn,PROXY

@@ -1,0 +1,14 @@
+# WanMeiShiJie
+# Source: blackmatrix7/ios_rule_script rule/Loon/WanMeiShiJie/WanMeiShiJie.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,counter-strike.cn,PROXY
+  - DOMAIN-SUFFIX,counter-strike.com.cn,PROXY
+  - DOMAIN-SUFFIX,csgo.com.cn,PROXY
+  - DOMAIN-SUFFIX,laohu.com,PROXY
+  - DOMAIN-SUFFIX,pwrdoverseagame.com,PROXY
+  - DOMAIN-SUFFIX,pwrdoverseas.com,PROXY
+  - DOMAIN-SUFFIX,wanmei.com,PROXY
+  - DOMAIN-SUFFIX,wanmei.net,PROXY
+  - DOMAIN-SUFFIX,wmupd.com,PROXY
+  - DOMAIN-SUFFIX,wmupd.com.cn,PROXY
+  - DOMAIN-SUFFIX,wmwm.com,PROXY

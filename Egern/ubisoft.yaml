@@ -1,0 +1,4 @@
+# Ubisoft
+# Source: blackmatrix7/ios_rule_script rule/Loon/Ubisoft/Ubisoft.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com,PROXY

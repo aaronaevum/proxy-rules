@@ -1,0 +1,10 @@
+# Zhihu
+# Source: blackmatrix7/ios_rule_script rule/Loon/Zhihu/Zhihu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,zhihu.com,PROXY
+  - DOMAIN-SUFFIX,zhimg.com,PROXY
+  - IP-CIDR,103.41.167.226/32,PROXY,no-resolve
+  - IP-CIDR,103.41.167.234/31,PROXY,no-resolve
+  - IP-CIDR,103.41.167.236/32,PROXY,no-resolve
+  - IP-CIDR,118.89.204.198/32,PROXY,no-resolve
+  - IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,PROXY,no-resolve

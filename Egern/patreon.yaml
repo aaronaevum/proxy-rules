@@ -1,0 +1,7 @@
+# Patreon
+# Source: blackmatrix7/ios_rule_script rule/Loon/Patreon/Patreon.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,live-patreon-marketing.pantheonsite.io,PROXY
+  - DOMAIN-SUFFIX,patreon.com,PROXY
+  - DOMAIN-SUFFIX,patreoncommunity.com,PROXY
+  - DOMAIN-SUFFIX,patreonusercontent.com,PROXY

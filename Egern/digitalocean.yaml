@@ -1,0 +1,7 @@
+# DigitalOcean
+# Source: blackmatrix7/ios_rule_script rule/Loon/DigitalOcean/DigitalOcean.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,digitalocean.com,PROXY
+  - DOMAIN-SUFFIX,digitaloceanspaces.com,PROXY
+  - DOMAIN-SUFFIX,do.co,PROXY
+  - DOMAIN-SUFFIX,nginxconfig.io,PROXY

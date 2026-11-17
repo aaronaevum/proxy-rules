@@ -1,0 +1,4 @@
+# Antutu
+# Source: blackmatrix7/ios_rule_script rule/Loon/Antutu/Antutu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,antutu.com,PROXY

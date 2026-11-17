@@ -1,0 +1,47 @@
+# ByteDance
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/ByteDance.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,amemv.com,PROXY
+  - DOMAIN-SUFFIX,bdxiguaimg.com,PROXY
+  - DOMAIN-SUFFIX,bdxiguastatic.com,PROXY
+  - DOMAIN-SUFFIX,byted-static.com,PROXY
+  - DOMAIN-SUFFIX,bytedance.com,PROXY
+  - DOMAIN-SUFFIX,bytedance.net,PROXY
+  - DOMAIN-SUFFIX,bytedns.net,PROXY
+  - DOMAIN-SUFFIX,bytednsdoc.com,PROXY
+  - DOMAIN-SUFFIX,bytegoofy.com,PROXY
+  - DOMAIN-SUFFIX,byteimg.com,PROXY
+  - DOMAIN-SUFFIX,bytescm.com,PROXY
+  - DOMAIN-SUFFIX,bytetos.com,PROXY
+  - DOMAIN-SUFFIX,bytexservice.com,PROXY
+  - DOMAIN-SUFFIX,douyin.com,PROXY
+  - DOMAIN-SUFFIX,douyincdn.com,PROXY
+  - DOMAIN-SUFFIX,douyinpic.com,PROXY
+  - DOMAIN-SUFFIX,douyinstatic.com,PROXY
+  - DOMAIN-SUFFIX,douyinvod.com,PROXY
+  - DOMAIN-SUFFIX,feelgood.cn,PROXY
+  - DOMAIN-SUFFIX,feiliao.com,PROXY
+  - DOMAIN-SUFFIX,gifshow.com,PROXY
+  - DOMAIN-SUFFIX,huoshan.com,PROXY
+  - DOMAIN-SUFFIX,huoshanzhibo.com,PROXY
+  - DOMAIN-SUFFIX,ibytedapm.com,PROXY
+  - DOMAIN-SUFFIX,iesdouyin.com,PROXY
+  - DOMAIN-SUFFIX,ixigua.com,PROXY
+  - DOMAIN-SUFFIX,kspkg.com,PROXY
+  - DOMAIN-SUFFIX,pstatp.com,PROXY
+  - DOMAIN-SUFFIX,snssdk.com,PROXY
+  - DOMAIN-SUFFIX,toutiao.com,PROXY
+  - DOMAIN-SUFFIX,toutiao13.com,PROXY
+  - DOMAIN-SUFFIX,toutiaoapi.com,PROXY
+  - DOMAIN-SUFFIX,toutiaocdn.com,PROXY
+  - DOMAIN-SUFFIX,toutiaocdn.net,PROXY
+  - DOMAIN-SUFFIX,toutiaocloud.com,PROXY
+  - DOMAIN-SUFFIX,toutiaohao.com,PROXY
+  - DOMAIN-SUFFIX,toutiaohao.net,PROXY
+  - DOMAIN-SUFFIX,toutiaoimg.com,PROXY
+  - DOMAIN-SUFFIX,toutiaopage.com,PROXY
+  - DOMAIN-SUFFIX,wukong.com,PROXY
+  - DOMAIN-SUFFIX,zijieapi.com,PROXY
+  - DOMAIN-SUFFIX,zijieimg.com,PROXY
+  - DOMAIN-SUFFIX,zjbyte.com,PROXY
+  - DOMAIN-SUFFIX,zjcdn.com,PROXY

@@ -1,0 +1,13 @@
+# 115
+# Source: blackmatrix7/ios_rule_script rule/Loon/115/115.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,fhnfile.oss-cn-shenzhen.aliyuncs.com,PROXY
+  - DOMAIN-SUFFIX,115.com,PROXY
+  - DOMAIN-SUFFIX,115cdn.com,PROXY
+  - DOMAIN-SUFFIX,115cdn.net,PROXY
+  - DOMAIN-SUFFIX,115img.com,PROXY
+  - DOMAIN-SUFFIX,116cd.cn,PROXY
+  - DOMAIN-SUFFIX,116cd.com,PROXY
+  - DOMAIN-SUFFIX,116cd.net,PROXY
+  - DOMAIN-SUFFIX,anxia.com,PROXY
+  - DOMAIN-SUFFIX,sq.cc,PROXY

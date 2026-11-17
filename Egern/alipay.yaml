@@ -1,0 +1,23 @@
+# AliPay
+# Source: blackmatrix7/ios_rule_script rule/Loon/AliPay/AliPay.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,alipay-corp.com,PROXY
+  - DOMAIN-SUFFIX,alipay-eco.com,PROXY
+  - DOMAIN-SUFFIX,alipay-inc.com,PROXY
+  - DOMAIN-SUFFIX,alipay-traffic.com,PROXY
+  - DOMAIN-SUFFIX,alipay.cn,PROXY
+  - DOMAIN-SUFFIX,alipay.com,PROXY
+  - DOMAIN-SUFFIX,alipay.com.cn,PROXY
+  - DOMAIN-SUFFIX,alipay.hk,PROXY
+  - DOMAIN-SUFFIX,alipay.net,PROXY
+  - DOMAIN-SUFFIX,alipaydesign.com,PROXY
+  - DOMAIN-SUFFIX,alipaydev.com,PROXY
+  - DOMAIN-SUFFIX,alipaydns.com,PROXY
+  - DOMAIN-SUFFIX,alipayeshop.com,PROXY
+  - DOMAIN-SUFFIX,alipaylog.com,PROXY
+  - DOMAIN-SUFFIX,alipaymo.com,PROXY
+  - DOMAIN-SUFFIX,alipayobjects.com,PROXY
+  - DOMAIN-SUFFIX,alipayplus.com,PROXY
+  - DOMAIN-SUFFIX,ifaa.org.cn,PROXY
+  - DOMAIN-SUFFIX,luohanacademy.com,PROXY
+  - DOMAIN-SUFFIX,sinopayment.com.cn,PROXY

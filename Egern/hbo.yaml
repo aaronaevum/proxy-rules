@@ -1,0 +1,8 @@
+# HBO
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/HBO.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,hbo.com,PROXY
+  - DOMAIN-SUFFIX,hbogo.com,PROXY
+  - DOMAIN-SUFFIX,hbomax.com,PROXY
+  - DOMAIN-SUFFIX,hbomaxcdn.com,PROXY
+  - DOMAIN-SUFFIX,hbonow.com,PROXY

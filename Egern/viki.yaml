@@ -1,0 +1,11 @@
+# Viki
+# Source: blackmatrix7/ios_rule_script rule/Loon/Viki/Viki.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,kalhlspd-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,m-content-viki.s.llnwi.net,PROXY
+  - DOMAIN-SUFFIX,twemoji.maxcdn.com,PROXY
+  - DOMAIN-SUFFIX,viki.com,PROXY
+  - DOMAIN-SUFFIX,viki.io,PROXY
+  - DOMAIN-SUFFIX,viki.net,PROXY
+  - DOMAIN-SUFFIX,vikidash.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,vikiplatform.com,PROXY

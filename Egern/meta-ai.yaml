@@ -1,0 +1,15 @@
+# Meta AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/meta-ai.list — checked 2026-11-17
+rules:
+  - DOMAIN,ai.developer.meta.com,PROXY
+  - DOMAIN,ai.meta.com,PROXY
+  - DOMAIN,aidemos.meta.com,PROXY
+  - DOMAIN,developer.meta.com,PROXY
+  - DOMAIN,llama.developer.meta.com,PROXY
+  - DOMAIN-SUFFIX,atmeta.com,PROXY
+  - DOMAIN-SUFFIX,llama.com,PROXY
+  - DOMAIN-SUFFIX,llamameta.net,PROXY
+  - DOMAIN-SUFFIX,meta.ai,PROXY
+  - DOMAIN-SUFFIX,metaaiusercontent.com,PROXY
+  - DOMAIN-SUFFIX,metaaivm.com,PROXY
+  - DOMAIN-SUFFIX,muse.ai,PROXY

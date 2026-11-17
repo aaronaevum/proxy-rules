@@ -1,0 +1,10 @@
+# MeiTuan
+# Source: blackmatrix7/ios_rule_script rule/Loon/MeiTuan/MeiTuan.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,dianping.com,PROXY
+  - DOMAIN-SUFFIX,maoyan.com,PROXY
+  - DOMAIN-SUFFIX,meituan.com,PROXY
+  - DOMAIN-SUFFIX,meituan.net,PROXY
+  - DOMAIN-SUFFIX,mtyun.com,PROXY
+  - DOMAIN-SUFFIX,neixin.cn,PROXY
+  - DOMAIN-SUFFIX,sankuai.com,PROXY

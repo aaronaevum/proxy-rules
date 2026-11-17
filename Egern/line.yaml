@@ -1,0 +1,18 @@
+# Line
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Line.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,lin.ee,PROXY
+  - DOMAIN-SUFFIX,line-apps.com,PROXY
+  - DOMAIN-SUFFIX,line-cdn.net,PROXY
+  - DOMAIN-SUFFIX,line-scdn.net,PROXY
+  - DOMAIN-SUFFIX,line.me,PROXY
+  - DOMAIN-SUFFIX,line.naver.jp,PROXY
+  - DOMAIN-SUFFIX,nhncorp.jp,PROXY
+  - IP-CIDR,103.2.28.0/24,PROXY,no-resolve
+  - IP-CIDR,103.2.30.0/23,PROXY,no-resolve
+  - IP-CIDR,119.235.224.0/24,PROXY,no-resolve
+  - IP-CIDR,119.235.232.0/24,PROXY,no-resolve
+  - IP-CIDR,119.235.235.0/24,PROXY,no-resolve
+  - IP-CIDR,119.235.236.0/23,PROXY,no-resolve
+  - IP-CIDR,147.92.128.0/17,PROXY,no-resolve
+  - IP-CIDR,203.104.128.0/19,PROXY,no-resolve

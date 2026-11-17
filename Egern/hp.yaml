@@ -1,0 +1,7 @@
+# HP
+# Source: blackmatrix7/ios_rule_script rule/Loon/HP/HP.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,hp.com,PROXY
+  - DOMAIN-SUFFIX,hpstore-china.com,PROXY
+  - DOMAIN-SUFFIX,hpstore.com,PROXY
+  - DOMAIN-SUFFIX,hpstore.corpmerchandise.com,PROXY

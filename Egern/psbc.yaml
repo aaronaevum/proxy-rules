@@ -1,0 +1,6 @@
+# PSBC
+# Source: blackmatrix7/ios_rule_script rule/Loon/PSBC/PSBC.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,95580.net,PROXY
+  - DOMAIN-SUFFIX,psbc.com,PROXY
+  - DOMAIN-SUFFIX,psbcoa.com.cn,PROXY

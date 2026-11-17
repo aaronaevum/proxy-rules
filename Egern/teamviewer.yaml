@@ -1,0 +1,13 @@
+# TeamViewer
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/TeamViewer.list — checked 2026-11-17
+# Note: Upstream TeamViewer IP block is identical to the IP block in Clash/ChinaDomain.list and includes RFC1918 172.16.102.56/32 — kept verbatim, flagged in report
+rules:
+  - DOMAIN-SUFFIX,teamviewer.com,PROXY
+  - IP-CIDR,139.220.243.27/32,PROXY,no-resolve
+  - IP-CIDR,172.16.102.56/32,PROXY,no-resolve
+  - IP-CIDR,185.188.32.1/28,PROXY,no-resolve
+  - IP-CIDR,221.226.128.146/32,PROXY,no-resolve
+  - IP-CIDR6,2a0b:b580::/48,PROXY,no-resolve
+  - IP-CIDR6,2a0b:b581::/48,PROXY,no-resolve
+  - IP-CIDR6,2a0b:b582::/48,PROXY,no-resolve
+  - IP-CIDR6,2a0b:b583::/48,PROXY,no-resolve

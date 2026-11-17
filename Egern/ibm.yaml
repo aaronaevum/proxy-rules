@@ -1,0 +1,13 @@
+# IBM
+# Source: blackmatrix7/ios_rule_script rule/Loon/IBM/IBM.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,appdomain.cloud,PROXY
+  - DOMAIN-SUFFIX,bluemix.com,PROXY
+  - DOMAIN-SUFFIX,bluemix.net,PROXY
+  - DOMAIN-SUFFIX,ibm.com,PROXY
+  - DOMAIN-SUFFIX,ibm.eu,PROXY
+  - DOMAIN-SUFFIX,ibm.net,PROXY
+  - DOMAIN-SUFFIX,ibm.us,PROXY
+  - DOMAIN-SUFFIX,s-bluemix.net,PROXY
+  - DOMAIN-SUFFIX,s81c.com,PROXY
+  - DOMAIN-SUFFIX,weather.com,PROXY

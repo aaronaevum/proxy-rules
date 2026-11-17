@@ -1,0 +1,10 @@
+# Hulu
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Hulu.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cws-hulu.conviva.com,PROXY
+  - DOMAIN-SUFFIX,hulu.com,PROXY
+  - DOMAIN-SUFFIX,hulu.hb.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,hulu.sc.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,huluad.com,PROXY
+  - DOMAIN-SUFFIX,huluim.com,PROXY
+  - DOMAIN-SUFFIX,hulustream.com,PROXY

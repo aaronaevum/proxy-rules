@@ -1,0 +1,5 @@
+# Cloudflare AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/cloudflare-ai.list — checked 2026-11-17
+rules:
+  - DOMAIN,api.cloudflare.com,PROXY
+  - DOMAIN-SUFFIX,ai.cloudflare.com,PROXY

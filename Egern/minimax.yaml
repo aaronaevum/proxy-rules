@@ -1,0 +1,7 @@
+# MiniMax
+# Source: VPSDance/ai-proxy-rules — rules/loon/minimax.list — checked 2026-11-17
+rules:
+  - DOMAIN,api.minimax.io,PROXY
+  - DOMAIN,api.minimaxi.com,PROXY
+  - DOMAIN-SUFFIX,hailuoai.com,PROXY
+  - DOMAIN-SUFFIX,xingyeai.com,PROXY

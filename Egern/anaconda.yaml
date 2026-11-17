@@ -1,0 +1,7 @@
+# Anaconda
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anaconda/Anaconda.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,anaconda.cloud,PROXY
+  - DOMAIN-SUFFIX,anaconda.com,PROXY
+  - DOMAIN-SUFFIX,anaconda.org,PROXY
+  - DOMAIN-SUFFIX,conda.io,PROXY

@@ -1,0 +1,18 @@
+# YYeTs
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/YYeTs.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,got001.com,PROXY
+  - DOMAIN-SUFFIX,p4pfile.com,PROXY
+  - DOMAIN-SUFFIX,rrys.tv,PROXY
+  - DOMAIN-SUFFIX,rrys2020.com,PROXY
+  - DOMAIN-SUFFIX,yyets.com,PROXY
+  - DOMAIN-SUFFIX,zimuzu.io,PROXY
+  - DOMAIN-SUFFIX,zimuzu.tv,PROXY
+  - DOMAIN-SUFFIX,zmz001.com,PROXY
+  - DOMAIN-SUFFIX,zmz002.com,PROXY
+  - DOMAIN-SUFFIX,zmz003.com,PROXY
+  - DOMAIN-SUFFIX,zmz004.com,PROXY
+  - DOMAIN-SUFFIX,zmz2019.com,PROXY
+  - DOMAIN-SUFFIX,zmzapi.com,PROXY
+  - DOMAIN-SUFFIX,zmzapi.net,PROXY
+  - DOMAIN-SUFFIX,zmzfile.com,PROXY

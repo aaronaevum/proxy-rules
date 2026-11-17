@@ -1,0 +1,7 @@
+# Windsurf
+# Source: VPSDance/ai-proxy-rules — rules/loon/windsurf.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,codeium.com,PROXY
+  - DOMAIN-SUFFIX,codeiumdata.com,PROXY
+  - DOMAIN-SUFFIX,windsurf.build,PROXY
+  - DOMAIN-SUFFIX,windsurf.com,PROXY

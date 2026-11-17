@@ -1,0 +1,6 @@
+# Jquery
+# Source: blackmatrix7/ios_rule_script rule/Loon/Jquery/Jquery.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,jquery.com,PROXY
+  - DOMAIN-SUFFIX,jquerymobile.com,PROXY
+  - DOMAIN-SUFFIX,jqueryui.com,PROXY

@@ -1,0 +1,5 @@
+# Imgur
+# Source: blackmatrix7/ios_rule_script rule/Loon/Imgur/Imgur.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,imgur.com,PROXY
+  - DOMAIN-SUFFIX,imgurinc.com,PROXY

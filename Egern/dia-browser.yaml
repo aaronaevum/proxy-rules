@@ -1,0 +1,5 @@
+# Dia Browser
+# Source: VPSDance/ai-proxy-rules — rules/loon/dia-browser.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,diabrowser.com,PROXY
+  - DOMAIN-SUFFIX,diabrowser.engineering,PROXY

@@ -1,0 +1,7 @@
+# 6park
+# Source: blackmatrix7/ios_rule_script rule/Loon/6park/6park.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,6park.com,PROXY
+  - DOMAIN-SUFFIX,6parkbbs.com,PROXY
+  - DOMAIN-SUFFIX,6parknews.com,PROXY
+  - DOMAIN-SUFFIX,cool18.com,PROXY

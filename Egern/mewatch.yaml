@@ -1,0 +1,4 @@
+# MeWatch
+# Source: blackmatrix7/ios_rule_script rule/Loon/MeWatch/MeWatch.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,mewatch.sg,PROXY

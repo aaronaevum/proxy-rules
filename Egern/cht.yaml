@@ -1,0 +1,10 @@
+# CHT
+# Source: blackmatrix7/ios_rule_script rule/Loon/CHT/CHT.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cht.com.tw,PROXY
+  - DOMAIN-SUFFIX,chtf.org.tw,PROXY
+  - DOMAIN-SUFFIX,emome.net,PROXY
+  - DOMAIN-SUFFIX,gtlsca.nat.gov.tw,PROXY
+  - DOMAIN-SUFFIX,hinet.net,PROXY
+  - DOMAIN-SUFFIX,litv.tv,PROXY
+  - DOMAIN-SUFFIX,xuite.net,PROXY

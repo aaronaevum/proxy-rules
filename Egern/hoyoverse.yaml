@@ -1,0 +1,14 @@
+# HoYoverse
+# Source: blackmatrix7/ios_rule_script rule/Loon/HoYoverse/HoYoverse.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,genshinimpact.com,PROXY
+  - DOMAIN-SUFFIX,honkaiimpact3.com,PROXY
+  - DOMAIN-SUFFIX,honkaistarrail.com,PROXY
+  - DOMAIN-SUFFIX,hoyo.link,PROXY
+  - DOMAIN-SUFFIX,hoyolab.com,PROXY
+  - DOMAIN-SUFFIX,hoyoverse.com,PROXY
+  - DOMAIN-SUFFIX,juequling.com,PROXY
+  - DOMAIN-SUFFIX,n0vadesktop.com,PROXY
+  - DOMAIN-SUFFIX,starrails.com,PROXY
+  - DOMAIN-SUFFIX,themisweeps.com,PROXY
+  - DOMAIN-SUFFIX,yuanshen.com,PROXY

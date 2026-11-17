@@ -1,0 +1,8 @@
+# Sling
+# Source: blackmatrix7/ios_rule_script rule/Loon/Sling/Sling.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,dishworld.com,PROXY
+  - DOMAIN-SUFFIX,movenetworks.com,PROXY
+  - DOMAIN-SUFFIX,movetv.com,PROXY
+  - DOMAIN-SUFFIX,sling.com,PROXY
+  - DOMAIN-SUFFIX,slinginternational.com,PROXY

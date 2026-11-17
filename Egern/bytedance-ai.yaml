@@ -1,0 +1,39 @@
+# ByteDance AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/bytedance-ai.list — checked 2026-11-17
+# Source: VPSDance/ai-proxy-rules — rules/loon/bytedance-ai-cn.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,abtestvm-sg.bytedance.com,PROXY
+  - DOMAIN-SUFFIX,bytegate-sg.byteintlapi.com,PROXY
+  - DOMAIN-SUFFIX,byteoversea.com,PROXY
+  - DOMAIN-SUFFIX,cici.com,PROXY
+  - DOMAIN-SUFFIX,ciciai.com,PROXY
+  - DOMAIN-SUFFIX,ciciaicdn.com,PROXY
+  - DOMAIN-SUFFIX,coze.com,PROXY
+  - DOMAIN-SUFFIX,lf3-static.bytednsdoc.com,PROXY
+  - DOMAIN-SUFFIX,marscode.com,PROXY
+  - DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com,PROXY
+  - DOMAIN-SUFFIX,starling.zijieapi.com,PROXY
+  - DOMAIN-SUFFIX,trae-api-sg.mchost.guru,PROXY
+  - DOMAIN-SUFFIX,trae.ai,PROXY
+  - DOMAIN-SUFFIX,tron-sg.bytelemon.com,PROXY
+  - DOMAIN-SUFFIX,coze.cn,PROXY
+  - DOMAIN-SUFFIX,cozeapp.net,PROXY
+  - DOMAIN-SUFFIX,cozebaas.cn,PROXY
+  - DOMAIN-SUFFIX,cozebuild.com,PROXY
+  - DOMAIN-SUFFIX,cozecdn.com,PROXY
+  - DOMAIN-SUFFIX,cozedeploy.com,PROXY
+  - DOMAIN-SUFFIX,cozefn.cn,PROXY
+  - DOMAIN-SUFFIX,cozeide.cn,PROXY
+  - DOMAIN-SUFFIX,cozesdk.com,PROXY
+  - DOMAIN-SUFFIX,doudou.com,PROXY
+  - DOMAIN-SUFFIX,marscode.cn,PROXY
+  - DOMAIN-SUFFIX,marscode.com.cn,PROXY
+  - DOMAIN-SUFFIX,mcbaas.work,PROXY
+  - DOMAIN-SUFFIX,mcdemo.show,PROXY
+  - DOMAIN-SUFFIX,mchost.guru,PROXY
+  - DOMAIN-SUFFIX,mcprev.cn,PROXY
+  - DOMAIN-SUFFIX,tcwqqdy.guru,PROXY
+  - DOMAIN-SUFFIX,trae.cn,PROXY
+  - DOMAIN-SUFFIX,trae.com.cn,PROXY
+  - DOMAIN-SUFFIX,trae.guru,PROXY
+  - DOMAIN-SUFFIX,yoma.cn,PROXY

@@ -1,0 +1,37 @@
+# ifanr
+# Source: blackmatrix7/ios_rule_script rule/Loon/ifanr/ifanr.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,01hub.com,PROXY
+  - DOMAIN-SUFFIX,app.so,PROXY
+  - DOMAIN-SUFFIX,appsolution.cc,PROXY
+  - DOMAIN-SUFFIX,bitbe.at,PROXY
+  - DOMAIN-SUFFIX,coolbuy.com,PROXY
+  - DOMAIN-SUFFIX,dongchehui.net,PROXY
+  - DOMAIN-SUFFIX,fabu.io,PROXY
+  - DOMAIN-SUFFIX,haomaishe.com,PROXY
+  - DOMAIN-SUFFIX,ifanr.cn,PROXY
+  - DOMAIN-SUFFIX,ifanr.com,PROXY
+  - DOMAIN-SUFFIX,ifanr.in,PROXY
+  - DOMAIN-SUFFIX,ifanrcloud.com,PROXY
+  - DOMAIN-SUFFIX,ifanrprod.cn,PROXY
+  - DOMAIN-SUFFIX,ifanrprod.com,PROXY
+  - DOMAIN-SUFFIX,ifanrprod.net,PROXY
+  - DOMAIN-SUFFIX,ifanrusercontent.com,PROXY
+  - DOMAIN-SUFFIX,ifdesigninc.cn,PROXY
+  - DOMAIN-SUFFIX,ifdesignstudio.cn,PROXY
+  - DOMAIN-SUFFIX,jmp.gd,PROXY
+  - DOMAIN-SUFFIX,menhu.io,PROXY
+  - DOMAIN-SUFFIX,minapp.com,PROXY
+  - DOMAIN-SUFFIX,mindstore.io,PROXY
+  - DOMAIN-SUFFIX,minshop.com,PROXY
+  - DOMAIN-SUFFIX,socialbase.cn,PROXY
+  - DOMAIN-SUFFIX,socialbasecustomercontent.com,PROXY
+  - DOMAIN-SUFFIX,socialbaseusercontent.com,PROXY
+  - DOMAIN-SUFFIX,triorder.com,PROXY
+  - DOMAIN-SUFFIX,tyqian.com,PROXY
+  - DOMAIN-SUFFIX,wantwu.com,PROXY
+  - DOMAIN-SUFFIX,weimen.hu,PROXY
+  - DOMAIN-SUFFIX,wuzhii.com,PROXY
+  - DOMAIN-SUFFIX,xiaoapp.io,PROXY
+  - DOMAIN-SUFFIX,xiaoma.io,PROXY
+  - DOMAIN-SUFFIX,zhixiaochengxu.com,PROXY

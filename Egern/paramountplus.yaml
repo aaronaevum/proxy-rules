@@ -1,0 +1,12 @@
+# ParamountPlus
+# Source: blackmatrix7/ios_rule_script rule/Loon/ParamountPlus/ParamountPlus.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cbsi.live.ott.irdeto.com,PROXY
+  - DOMAIN-SUFFIX,cbsplaylistserver.aws.syncbak.com,PROXY
+  - DOMAIN-SUFFIX,cbsservice.aws.syncbak.com,PROXY
+  - DOMAIN-SUFFIX,link.theplatform.com,PROXY
+  - DOMAIN-SUFFIX,cbsaavideo.com,PROXY
+  - DOMAIN-SUFFIX,cbsi.com,PROXY
+  - DOMAIN-SUFFIX,cbsivideo.com,PROXY
+  - DOMAIN-SUFFIX,paramountplus.com,PROXY
+  - DOMAIN-SUFFIX,pplusstatic.com,PROXY

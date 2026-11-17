@@ -1,0 +1,6 @@
+# DouBan
+# Source: blackmatrix7/ios_rule_script rule/Loon/DouBan/DouBan.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,douban.com,PROXY
+  - DOMAIN-SUFFIX,douban.fm,PROXY
+  - DOMAIN-SUFFIX,doubanio.com,PROXY

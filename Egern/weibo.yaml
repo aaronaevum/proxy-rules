@@ -1,0 +1,7 @@
+# Weibo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Weibo/Weibo.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,weibo.cn,PROXY
+  - DOMAIN-SUFFIX,weibo.com,PROXY
+  - DOMAIN-SUFFIX,weibocdn.com,PROXY
+  - DOMAIN-KEYWORD,weibo,PROXY

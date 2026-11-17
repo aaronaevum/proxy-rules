@@ -1,0 +1,10 @@
+# JinJiangWenXue
+# Source: blackmatrix7/ios_rule_script rule/Loon/JinJiangWenXue/JinJiangWenXue.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,chaba123.com,PROXY
+  - DOMAIN-SUFFIX,jjwxc.cn,PROXY
+  - DOMAIN-SUFFIX,jjwxc.com,PROXY
+  - DOMAIN-SUFFIX,jjwxc.net,PROXY
+  - DOMAIN-SUFFIX,jjwxc.org,PROXY
+  - DOMAIN-SUFFIX,jjycw.net,PROXY
+  - DOMAIN-SUFFIX,robook.com,PROXY

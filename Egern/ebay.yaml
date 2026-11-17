@@ -1,0 +1,47 @@
+# eBay
+# Source: blackmatrix7/ios_rule_script rule/Loon/eBay/eBay.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,about.co.kr,PROXY
+  - DOMAIN-SUFFIX,auction.co.kr,PROXY
+  - DOMAIN-SUFFIX,e-bay.it,PROXY
+  - DOMAIN-SUFFIX,ebay-us.com,PROXY
+  - DOMAIN-SUFFIX,ebay.at,PROXY
+  - DOMAIN-SUFFIX,ebay.be,PROXY
+  - DOMAIN-SUFFIX,ebay.ca,PROXY
+  - DOMAIN-SUFFIX,ebay.ch,PROXY
+  - DOMAIN-SUFFIX,ebay.cn,PROXY
+  - DOMAIN-SUFFIX,ebay.co.krhe,PROXY
+  - DOMAIN-SUFFIX,ebay.co.nz,PROXY
+  - DOMAIN-SUFFIX,ebay.co.uk,PROXY
+  - DOMAIN-SUFFIX,ebay.co.ve,PROXY
+  - DOMAIN-SUFFIX,ebay.co.za,PROXY
+  - DOMAIN-SUFFIX,ebay.com,PROXY
+  - DOMAIN-SUFFIX,ebay.com.ar,PROXY
+  - DOMAIN-SUFFIX,ebay.com.au,PROXY
+  - DOMAIN-SUFFIX,ebay.com.ec,PROXY
+  - DOMAIN-SUFFIX,ebay.com.hk,PROXY
+  - DOMAIN-SUFFIX,ebay.com.mt,PROXY
+  - DOMAIN-SUFFIX,ebay.com.ph,PROXY
+  - DOMAIN-SUFFIX,ebay.com.sg,PROXY
+  - DOMAIN-SUFFIX,ebay.de,PROXY
+  - DOMAIN-SUFFIX,ebay.es,PROXY
+  - DOMAIN-SUFFIX,ebay.fr,PROXY
+  - DOMAIN-SUFFIX,ebay.ie,PROXY
+  - DOMAIN-SUFFIX,ebay.in,PROXY
+  - DOMAIN-SUFFIX,ebay.it,PROXY
+  - DOMAIN-SUFFIX,ebay.lt,PROXY
+  - DOMAIN-SUFFIX,ebay.nl,PROXY
+  - DOMAIN-SUFFIX,ebay.ph,PROXY
+  - DOMAIN-SUFFIX,ebay.pk,PROXY
+  - DOMAIN-SUFFIX,ebay.pl,PROXY
+  - DOMAIN-SUFFIX,ebaycdn.net,PROXY
+  - DOMAIN-SUFFIX,ebayimg.com,PROXY
+  - DOMAIN-SUFFIX,ebayinc.com,PROXY
+  - DOMAIN-SUFFIX,ebaykorea.com,PROXY
+  - DOMAIN-SUFFIX,ebaymainstreet.com,PROXY
+  - DOMAIN-SUFFIX,ebayprivacycenter.com,PROXY
+  - DOMAIN-SUFFIX,ebayrtm.com,PROXY
+  - DOMAIN-SUFFIX,ebaystatic.com,PROXY
+  - DOMAIN-SUFFIX,esmplus.com,PROXY
+  - DOMAIN-SUFFIX,g9.co.kr,PROXY
+  - DOMAIN-SUFFIX,gmarket.co.kr,PROXY

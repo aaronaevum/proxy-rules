@@ -1,0 +1,11 @@
+# Spotify
+# Source: ACL4SSR/ACL4SSR — Clash/Ruleset/Spotify.list — checked 2026-11-17
+# 上游文件无 IP 规则，故本文件不含 IP 行
+rules:
+  - DOMAIN-SUFFIX,pscdn.co,PROXY
+  - DOMAIN-SUFFIX,scdn.co,PROXY
+  - DOMAIN-SUFFIX,spoti.fi,PROXY
+  - DOMAIN-SUFFIX,spotify.com,PROXY
+  - DOMAIN-SUFFIX,spotifycdn.com,PROXY
+  - DOMAIN-SUFFIX,spotifycdn.net,PROXY
+  - DOMAIN-KEYWORD,-spotify-,PROXY

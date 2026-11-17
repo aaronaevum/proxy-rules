@@ -1,0 +1,7 @@
+# AcFun
+# Source: blackmatrix7/ios_rule_script rule/Loon/AcFun/AcFun.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,acfun.cn,PROXY
+  - DOMAIN-SUFFIX,acfun.com,PROXY
+  - DOMAIN-SUFFIX,acfun.tv,PROXY
+  - DOMAIN-SUFFIX,aixifan.com,PROXY

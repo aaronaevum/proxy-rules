@@ -1,0 +1,25 @@
+# Samsung
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Samsung.list — checked 2026-11-17
+# Note: kept DOMAIN-KEYWORD verbatim (only way upstream covers those hosts): samsung
+rules:
+  - DOMAIN-SUFFIX,aibixby.com.cn,PROXY
+  - DOMAIN-SUFFIX,aspserver.cn,PROXY
+  - DOMAIN-SUFFIX,bixbyai.cn,PROXY
+  - DOMAIN-SUFFIX,bixbydevelopers.cn,PROXY
+  - DOMAIN-SUFFIX,bixbyllm.com.cn,PROXY
+  - DOMAIN-SUFFIX,cloudpifarms.cn,PROXY
+  - DOMAIN-SUFFIX,coapciserver.cn,PROXY
+  - DOMAIN-SUFFIX,cspserver.cn,PROXY
+  - DOMAIN-SUFFIX,galaxyclub.cn,PROXY
+  - DOMAIN-SUFFIX,mdc-dev.cn,PROXY
+  - DOMAIN-SUFFIX,mdc-prd.cn,PROXY
+  - DOMAIN-SUFFIX,mdc-stg.cn,PROXY
+  - DOMAIN-SUFFIX,secb2b.com.cn,PROXY
+  - DOMAIN-SUFFIX,smartthingstlm.cn,PROXY
+  - DOMAIN-SUFFIX,srcbeijing.com,PROXY
+  - DOMAIN-SUFFIX,srcgsre.com,PROXY
+  - DOMAIN-SUFFIX,sreminder.cn,PROXY
+  - DOMAIN-SUFFIX,stadmin.cn,PROXY
+  - DOMAIN-SUFFIX,streleng.cn,PROXY
+  - DOMAIN-SUFFIX,yogiio.cn,PROXY
+  - DOMAIN-KEYWORD,samsung,PROXY

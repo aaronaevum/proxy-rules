@@ -1,0 +1,37 @@
+# CBS
+# Source: blackmatrix7/ios_rule_script rule/Loon/CBS/CBS.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,amlg.io,PROXY
+  - DOMAIN-SUFFIX,cbs.com,PROXY
+  - DOMAIN-SUFFIX,cbsaavideo.com,PROXY
+  - DOMAIN-SUFFIX,cbscorporation.com,PROXY
+  - DOMAIN-SUFFIX,cbsi.com,PROXY
+  - DOMAIN-SUFFIX,cbsi.live.ott.irdeto.com,PROXY
+  - DOMAIN-SUFFIX,cbsi.video,PROXY
+  - DOMAIN-SUFFIX,cbsiam.com,PROXY
+  - DOMAIN-SUFFIX,cbsig.net,PROXY
+  - DOMAIN-SUFFIX,cbsimg.net,PROXY
+  - DOMAIN-SUFFIX,cbsinteractive.com,PROXY
+  - DOMAIN-SUFFIX,cbsistatic.com,PROXY
+  - DOMAIN-SUFFIX,cbsivideo.com,PROXY
+  - DOMAIN-SUFFIX,cbsnews.com,PROXY
+  - DOMAIN-SUFFIX,cbsplaylistserver.aws.syncbak.com,PROXY
+  - DOMAIN-SUFFIX,cbspressexpress.com,PROXY
+  - DOMAIN-SUFFIX,cbsradio.com,PROXY
+  - DOMAIN-SUFFIX,cbsservice.aws.syncbak.com,PROXY
+  - DOMAIN-SUFFIX,cbssports.com,PROXY
+  - DOMAIN-SUFFIX,cbsstatic.com,PROXY
+  - DOMAIN-SUFFIX,cbsstore.com,PROXY
+  - DOMAIN-SUFFIX,cbssvideo.com,PROXY
+  - DOMAIN-SUFFIX,cbstelevisioncity.com,PROXY
+  - DOMAIN-SUFFIX,mtvnservices.com,PROXY
+  - DOMAIN-SUFFIX,paramount.com,PROXY
+  - DOMAIN-SUFFIX,paramountplus.com,PROXY
+  - DOMAIN-SUFFIX,pluto.tv,PROXY
+  - DOMAIN-SUFFIX,plutotv.net,PROXY
+  - DOMAIN-SUFFIX,pplusstatic.com,PROXY
+  - DOMAIN-SUFFIX,showtime.com,PROXY
+  - DOMAIN-SUFFIX,viacbs.com,PROXY
+  - DOMAIN-SUFFIX,viacom.com,PROXY
+  - DOMAIN-SUFFIX,viacomcbs.com,PROXY
+  - DOMAIN-SUFFIX,viacomcbspressexpress.com,PROXY

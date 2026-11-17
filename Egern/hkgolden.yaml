@@ -1,0 +1,5 @@
+# Hkgolden
+# Source: blackmatrix7/ios_rule_script rule/Loon/Hkgolden/Hkgolden.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,hkgolden.com,PROXY
+  - DOMAIN-SUFFIX,hkgolden.media,PROXY

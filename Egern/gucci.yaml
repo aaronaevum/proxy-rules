@@ -1,0 +1,9 @@
+# Gucci
+# Source: blackmatrix7/ios_rule_script rule/Loon/Gucci/Gucci.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,chimeforchange.org,PROXY
+  - DOMAIN-SUFFIX,gucci.cn,PROXY
+  - DOMAIN-SUFFIX,gucci.com,PROXY
+  - DOMAIN-SUFFIX,guccimuseo.com,PROXY
+  - DOMAIN-SUFFIX,guccitimeless.com,PROXY
+  - DOMAIN-SUFFIX,regiongold.com,PROXY

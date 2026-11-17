@@ -1,0 +1,22 @@
+# PPTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/PPTV/PPTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bkrent.cn,PROXY
+  - DOMAIN-SUFFIX,g1d.net,PROXY
+  - DOMAIN-SUFFIX,iptv.com.cn,PROXY
+  - DOMAIN-SUFFIX,jiwunote.com.cn,PROXY
+  - DOMAIN-SUFFIX,kidkk.cn,PROXY
+  - DOMAIN-SUFFIX,kidpp.cn,PROXY
+  - DOMAIN-SUFFIX,kidsn.cn,PROXY
+  - DOMAIN-SUFFIX,kidyy.cn,PROXY
+  - DOMAIN-SUFFIX,pplive.cn,PROXY
+  - DOMAIN-SUFFIX,pplive.com,PROXY
+  - DOMAIN-SUFFIX,pplive.com.cn,PROXY
+  - DOMAIN-SUFFIX,pplive.net,PROXY
+  - DOMAIN-SUFFIX,pptv.com,PROXY
+  - DOMAIN-SUFFIX,pptvdata.com,PROXY
+  - DOMAIN-SUFFIX,pptvimg.com,PROXY
+  - DOMAIN-SUFFIX,pptvnet.com,PROXY
+  - DOMAIN-SUFFIX,pptvyun.com,PROXY
+  - DOMAIN-SUFFIX,snrent.cn,PROXY
+  - DOMAIN-SUFFIX,synacast.com,PROXY

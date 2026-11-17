@@ -1,0 +1,19 @@
+# GoogleEarth
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/GoogleEarth.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,earth-pa.clients6.google.com,PROXY
+  - DOMAIN-SUFFIX,earth.google.com,PROXY
+  - DOMAIN-SUFFIX,kh.google.com,PROXY
+  - DOMAIN-SUFFIX,khm.google.com,PROXY
+  - DOMAIN-SUFFIX,khm.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,khm0.google.com,PROXY
+  - DOMAIN-SUFFIX,khm0.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,khm1.google.com,PROXY
+  - DOMAIN-SUFFIX,khm1.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,khm2.google.com,PROXY
+  - DOMAIN-SUFFIX,khm2.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,khm3.google.com,PROXY
+  - DOMAIN-SUFFIX,khm3.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,khmdb.google.com,PROXY
+  - DOMAIN-SUFFIX,khmdb.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,mw1.google.com,PROXY

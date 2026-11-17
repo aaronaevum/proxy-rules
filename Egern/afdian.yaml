@@ -1,0 +1,5 @@
+# Afdian
+# Source: blackmatrix7/ios_rule_script rule/Loon/Afdian/Afdian.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,afdian.net,PROXY
+  - DOMAIN-SUFFIX,afdiancdn.com,PROXY

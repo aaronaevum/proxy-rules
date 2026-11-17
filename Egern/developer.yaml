@@ -1,0 +1,23 @@
+# Developer
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Developer.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,apache.org,PROXY
+  - DOMAIN-SUFFIX,docker.com,PROXY
+  - DOMAIN-SUFFIX,docker.io,PROXY
+  - DOMAIN-SUFFIX,elastic.co,PROXY
+  - DOMAIN-SUFFIX,elastic.com,PROXY
+  - DOMAIN-SUFFIX,gcr.io,PROXY
+  - DOMAIN-SUFFIX,gitlab.com,PROXY
+  - DOMAIN-SUFFIX,gitlab.io,PROXY
+  - DOMAIN-SUFFIX,jitpack.io,PROXY
+  - DOMAIN-SUFFIX,maven.org,PROXY
+  - DOMAIN-SUFFIX,medium.com,PROXY
+  - DOMAIN-SUFFIX,mvnrepository.com,PROXY
+  - DOMAIN-SUFFIX,quay.io,PROXY
+  - DOMAIN-SUFFIX,reddit.com,PROXY
+  - DOMAIN-SUFFIX,redhat.com,PROXY
+  - DOMAIN-SUFFIX,sonatype.org,PROXY
+  - DOMAIN-SUFFIX,sourcegraph.com,PROXY
+  - DOMAIN-SUFFIX,spring.io,PROXY
+  - DOMAIN-SUFFIX,spring.net,PROXY
+  - DOMAIN-SUFFIX,stackoverflow.com,PROXY

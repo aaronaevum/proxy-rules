@@ -1,0 +1,24 @@
+# TVB
+# Source: blackmatrix7/ios_rule_script rule/Loon/TVB/TVB.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bcbolt446c5271-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,edge.api.brightcove.com,PROXY
+  - DOMAIN-SUFFIX,tvbtracking.azurewebsites.net,PROXY
+  - DOMAIN-SUFFIX,bigbigchannel.com.hk,PROXY
+  - DOMAIN-SUFFIX,bigbigshop.com,PROXY
+  - DOMAIN-SUFFIX,content.jwplatform.com,PROXY
+  - DOMAIN-SUFFIX,encoretvb.com,PROXY
+  - DOMAIN-SUFFIX,mytvsuper.com,PROXY
+  - DOMAIN-SUFFIX,mytvsuperlimited.hb.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,mytvsuperlimited.sc.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,tvb.com,PROXY
+  - DOMAIN-SUFFIX,tvb.com.au,PROXY
+  - DOMAIN-SUFFIX,tvbanywhere.com,PROXY
+  - DOMAIN-SUFFIX,tvbanywhere.com.sg,PROXY
+  - DOMAIN-SUFFIX,tvbc.com.cn,PROXY
+  - DOMAIN-SUFFIX,tvbeventpower.com.hk,PROXY
+  - DOMAIN-SUFFIX,tvbusa.com,PROXY
+  - DOMAIN-SUFFIX,tvbweekly.com,PROXY
+  - DOMAIN-SUFFIX,tvmedia.net.au,PROXY
+  - DOMAIN-SUFFIX,videos-f.jwpsrv.com,PROXY
+  - DOMAIN-SUFFIX,youboranqs01.com,PROXY

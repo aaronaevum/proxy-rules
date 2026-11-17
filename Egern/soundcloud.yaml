@@ -1,0 +1,6 @@
+# SoundCloud
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/SoundCloud.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,p-cdn.us,PROXY
+  - DOMAIN-SUFFIX,sndcdn.com,PROXY
+  - DOMAIN-SUFFIX,soundcloud.com,PROXY

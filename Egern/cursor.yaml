@@ -1,0 +1,8 @@
+# Cursor
+# Source: VPSDance/ai-proxy-rules — rules/loon/cursor.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cursor-cdn.com,PROXY
+  - DOMAIN-SUFFIX,cursor.com,PROXY
+  - DOMAIN-SUFFIX,cursor.sh,PROXY
+  - DOMAIN-SUFFIX,cursorapi.com,PROXY
+  - DOMAIN-SUFFIX,cursorvm.com,PROXY

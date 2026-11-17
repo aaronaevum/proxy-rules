@@ -1,0 +1,5 @@
+# Runway
+# Source: VPSDance/ai-proxy-rules — rules/loon/runway.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,runway.com,PROXY
+  - DOMAIN-SUFFIX,runwayml.com,PROXY

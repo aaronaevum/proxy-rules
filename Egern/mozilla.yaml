@@ -1,0 +1,24 @@
+# Mozilla
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mozilla/Mozilla.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bugzilla.org,PROXY
+  - DOMAIN-SUFFIX,crates.io,PROXY
+  - DOMAIN-SUFFIX,docs.rs,PROXY
+  - DOMAIN-SUFFIX,extensionworkshop.com,PROXY
+  - DOMAIN-SUFFIX,firefox.com,PROXY
+  - DOMAIN-SUFFIX,firefox.com.cn,PROXY
+  - DOMAIN-SUFFIX,firefoxusercontent.com,PROXY
+  - DOMAIN-SUFFIX,getpocket.com,PROXY
+  - DOMAIN-SUFFIX,mdn.mozillademos.org,PROXY
+  - DOMAIN-SUFFIX,media.prod.mdn.mozit.cloud,PROXY
+  - DOMAIN-SUFFIX,mofoprod.net,PROXY
+  - DOMAIN-SUFFIX,mozilla.com,PROXY
+  - DOMAIN-SUFFIX,mozilla.community,PROXY
+  - DOMAIN-SUFFIX,mozilla.net,PROXY
+  - DOMAIN-SUFFIX,mozilla.org,PROXY
+  - DOMAIN-SUFFIX,pocket-image-cache.com,PROXY
+  - DOMAIN-SUFFIX,rust-lang.org,PROXY
+  - DOMAIN-SUFFIX,rustup.rs,PROXY
+  - DOMAIN-SUFFIX,seamonkey-project.org,PROXY
+  - DOMAIN-SUFFIX,sentry.prod.mozaws.net,PROXY
+  - DOMAIN-SUFFIX,thunderbird.net,PROXY

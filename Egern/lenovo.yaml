@@ -1,0 +1,35 @@
+# Lenovo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Lenovo/Lenovo.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,blurdev.com,PROXY
+  - DOMAIN-SUFFIX,cftsupport.com,PROXY
+  - DOMAIN-SUFFIX,fm365.com,PROXY
+  - DOMAIN-SUFFIX,idea123.cn,PROXY
+  - DOMAIN-SUFFIX,ileapcloud.com,PROXY
+  - DOMAIN-SUFFIX,jhwan.com.cn,PROXY
+  - DOMAIN-SUFFIX,juhuiwan.com,PROXY
+  - DOMAIN-SUFFIX,juhuiwan.com.cn,PROXY
+  - DOMAIN-SUFFIX,juhuiwan.net,PROXY
+  - DOMAIN-SUFFIX,lenauth.com,PROXY
+  - DOMAIN-SUFFIX,lenovo.cn,PROXY
+  - DOMAIN-SUFFIX,lenovo.com,PROXY
+  - DOMAIN-SUFFIX,lenovo.com.cn,PROXY
+  - DOMAIN-SUFFIX,lenovocloudos.com,PROXY
+  - DOMAIN-SUFFIX,lenovoeservice.com,PROXY
+  - DOMAIN-SUFFIX,lenovogame.com,PROXY
+  - DOMAIN-SUFFIX,lenovomm.cn,PROXY
+  - DOMAIN-SUFFIX,lenovomm.com,PROXY
+  - DOMAIN-SUFFIX,lenovovip.com.cn,PROXY
+  - DOMAIN-SUFFIX,lx.pub,PROXY
+  - DOMAIN-SUFFIX,lx.run,PROXY
+  - DOMAIN-SUFFIX,lxzjjt.cn,PROXY
+  - DOMAIN-SUFFIX,lxzjjt.com,PROXY
+  - DOMAIN-SUFFIX,surepush.cn,PROXY
+  - DOMAIN-SUFFIX,thinkcloudlab.com,PROXY
+  - DOMAIN-SUFFIX,thinkpad.com,PROXY
+  - DOMAIN-SUFFIX,zhiliaowenda.com.cn,PROXY
+  - DOMAIN-SUFFIX,zui.cn,PROXY
+  - DOMAIN-SUFFIX,zui.com,PROXY
+  - DOMAIN-SUFFIX,zuk.cn,PROXY
+  - DOMAIN-SUFFIX,zuk.com,PROXY
+  - DOMAIN-SUFFIX,zuk.com.cn,PROXY

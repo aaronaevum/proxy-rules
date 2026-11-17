@@ -1,0 +1,6 @@
+# MGTVTV
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/MGTVTV.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,hitv.com,PROXY
+  - DOMAIN-SUFFIX,hunantv.com,PROXY
+  - DOMAIN-SUFFIX,mgtv.com,PROXY

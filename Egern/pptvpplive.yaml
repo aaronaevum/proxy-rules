@@ -1,0 +1,5 @@
+# PPTVPPLive
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/PPTVPPLive.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,pplive.com,PROXY
+  - DOMAIN-SUFFIX,pptv.com,PROXY

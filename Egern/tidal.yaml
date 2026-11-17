@@ -1,0 +1,6 @@
+# TIDAL
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/TIDAL.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,tidal.com,PROXY
+  - DOMAIN-SUFFIX,tidalhifi.com,PROXY

@@ -1,0 +1,7 @@
+# NGA
+# Source: blackmatrix7/ios_rule_script rule/Loon/NGA/NGA.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,178.com,PROXY
+  - DOMAIN-SUFFIX,nga.cn,PROXY
+  - DOMAIN-SUFFIX,ngabbs.com,PROXY
+  - DOMAIN-SUFFIX,ngacn.cc,PROXY

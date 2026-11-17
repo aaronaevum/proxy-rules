@@ -1,0 +1,6 @@
+# DiscoveryPlus
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/DiscoveryPlus.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,disco-api.com,PROXY
+  - DOMAIN-SUFFIX,discovery.com,PROXY
+  - DOMAIN-SUFFIX,uplynk.com,PROXY

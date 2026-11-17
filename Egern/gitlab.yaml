@@ -1,0 +1,9 @@
+# GitLab
+# Source: blackmatrix7/ios_rule_script rule/Loon/GitLab/GitLab.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com,PROXY
+  - DOMAIN-SUFFIX,gitlab-static.net,PROXY
+  - DOMAIN-SUFFIX,gitlab.com,PROXY
+  - DOMAIN-SUFFIX,gitlab.net,PROXY
+  - DOMAIN-SUFFIX,gitter-static.net,PROXY
+  - DOMAIN-SUFFIX,gitter.im,PROXY

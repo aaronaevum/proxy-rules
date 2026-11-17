@@ -1,0 +1,21 @@
+# Steam
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Steam.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,fanatical.com,PROXY
+  - DOMAIN-SUFFIX,humblebundle.com,PROXY
+  - DOMAIN-SUFFIX,playartifact.com,PROXY
+  - DOMAIN-SUFFIX,steam-chat.com,PROXY
+  - DOMAIN-SUFFIX,steambroadcast.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,steamcommunity.com,PROXY
+  - DOMAIN-SUFFIX,steamgames.com,PROXY
+  - DOMAIN-SUFFIX,steampipe.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,steampowered.com,PROXY
+  - DOMAIN-SUFFIX,steamserver.net,PROXY
+  - DOMAIN-SUFFIX,steamstat.us,PROXY
+  - DOMAIN-SUFFIX,steamstatic.com,PROXY
+  - DOMAIN-SUFFIX,steamstore-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,steamusercontent-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,steamuserimages-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,underlords.com,PROXY
+  - DOMAIN-SUFFIX,valvesoftware.com,PROXY

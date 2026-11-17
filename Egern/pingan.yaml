@@ -1,0 +1,30 @@
+# PingAn
+# Source: blackmatrix7/ios_rule_script rule/Loon/PingAn/PingAn.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,1010-0000.com,PROXY
+  - DOMAIN-SUFFIX,18ebank.com,PROXY
+  - DOMAIN-SUFFIX,1qianbao.cn,PROXY
+  - DOMAIN-SUFFIX,1qianbao.com,PROXY
+  - DOMAIN-SUFFIX,1qianbao.com.cn,PROXY
+  - DOMAIN-SUFFIX,1qianbao.net,PROXY
+  - DOMAIN-SUFFIX,4008000000.com,PROXY
+  - DOMAIN-SUFFIX,4008824365.com,PROXY
+  - DOMAIN-SUFFIX,4008880999.cn,PROXY
+  - DOMAIN-SUFFIX,4008880999.com,PROXY
+  - DOMAIN-SUFFIX,4008880999.net,PROXY
+  - DOMAIN-SUFFIX,eka.cn,PROXY
+  - DOMAIN-SUFFIX,ekapay.cn,PROXY
+  - DOMAIN-SUFFIX,mingyuanfund.com,PROXY
+  - DOMAIN-SUFFIX,olatop.cn,PROXY
+  - DOMAIN-SUFFIX,olatop.com,PROXY
+  - DOMAIN-SUFFIX,olatop.net,PROXY
+  - DOMAIN-SUFFIX,pingan.com,PROXY
+  - DOMAIN-SUFFIX,pingan.com.cn,PROXY
+  - DOMAIN-SUFFIX,pingan.com.hk,PROXY
+  - DOMAIN-SUFFIX,pinganonline.com.cn,PROXY
+  - DOMAIN-SUFFIX,pinganventures.com,PROXY
+  - DOMAIN-SUFFIX,yiqianbao.com.cn,PROXY
+  - DOMAIN-SUFFIX,yiqianbao.net,PROXY
+  - DOMAIN-SUFFIX,yqb.com,PROXY
+  - DOMAIN-SUFFIX,yqbimg.com,PROXY
+  - DOMAIN-SUFFIX,yqbimg.net,PROXY

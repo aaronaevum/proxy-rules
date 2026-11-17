@@ -1,0 +1,4 @@
+# Eigent
+# Source: VPSDance/ai-proxy-rules — rules/loon/eigent.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,eigent.ai,PROXY

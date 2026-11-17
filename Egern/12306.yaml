@@ -1,0 +1,18 @@
+# 12306
+# Source: blackmatrix7/ios_rule_script rule/Loon/12306/12306.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,12306.cn,PROXY
+  - DOMAIN-SUFFIX,95306.cn,PROXY
+  - DOMAIN-SUFFIX,95572.com,PROXY
+  - DOMAIN-SUFFIX,china-railway.com.cn,PROXY
+  - DOMAIN-SUFFIX,china-ric.com,PROXY
+  - DOMAIN-SUFFIX,crct.com,PROXY
+  - DOMAIN-SUFFIX,cre.cn,PROXY
+  - DOMAIN-SUFFIX,crecc.com.cn,PROXY
+  - DOMAIN-SUFFIX,creip.cn,PROXY
+  - DOMAIN-SUFFIX,crscl.com.cn,PROXY
+  - DOMAIN-SUFFIX,gzrailway.com.cn,PROXY
+  - DOMAIN-SUFFIX,nntlj.com,PROXY
+  - DOMAIN-SUFFIX,peoplerail.com,PROXY
+  - DOMAIN-SUFFIX,rails.cn,PROXY
+  - DOMAIN-SUFFIX,tdpress.com,PROXY

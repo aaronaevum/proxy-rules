@@ -1,0 +1,38 @@
+# Adobe
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Adobe.list — checked 2026-11-17
+# Note: kept DOMAIN-KEYWORD verbatim (only way upstream covers those hosts): adobe
+rules:
+  - DOMAIN-SUFFIX,acrobat.com,PROXY
+  - DOMAIN-SUFFIX,adbecrsl.com,PROXY
+  - DOMAIN-SUFFIX,adbemdigitalmediarebootprod2.112.2o7.net,PROXY
+  - DOMAIN-SUFFIX,bam.nr-data.net,PROXY
+  - DOMAIN-SUFFIX,behance.net,PROXY
+  - DOMAIN-SUFFIX,businesscatalyst.com,PROXY
+  - DOMAIN-SUFFIX,cc-ext-prod-pkgs.s3.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,creativecloud.com,PROXY
+  - DOMAIN-SUFFIX,ctldl.windowsupdate.com,PROXY
+  - DOMAIN-SUFFIX,demandbase.com,PROXY
+  - DOMAIN-SUFFIX,demdex.net,PROXY
+  - DOMAIN-SUFFIX,digicert.com,PROXY
+  - DOMAIN-SUFFIX,echocdn.com,PROXY
+  - DOMAIN-SUFFIX,echosign.com,PROXY
+  - DOMAIN-SUFFIX,edgefonts.net,PROXY
+  - DOMAIN-SUFFIX,ftcdn.net,PROXY
+  - DOMAIN-SUFFIX,geotrust.com,PROXY
+  - DOMAIN-SUFFIX,globalsign.com,PROXY
+  - DOMAIN-SUFFIX,godaddy.com,PROXY
+  - DOMAIN-SUFFIX,macromedia.com,PROXY
+  - DOMAIN-SUFFIX,newrelic.com,PROXY
+  - DOMAIN-SUFFIX,omniroot.com,PROXY
+  - DOMAIN-SUFFIX,omniture.com,PROXY
+  - DOMAIN-SUFFIX,omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,photoshop.com,PROXY
+  - DOMAIN-SUFFIX,symantec.com,PROXY
+  - DOMAIN-SUFFIX,symcb.com,PROXY
+  - DOMAIN-SUFFIX,symcd.com,PROXY
+  - DOMAIN-SUFFIX,thawte.com,PROXY
+  - DOMAIN-SUFFIX,typekit.com,PROXY
+  - DOMAIN-SUFFIX,typekit.net,PROXY
+  - DOMAIN-SUFFIX,verisign.com,PROXY
+  - DOMAIN-SUFFIX,worldsecuresystems.com,PROXY
+  - DOMAIN-KEYWORD,adobe,PROXY

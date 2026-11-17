@@ -1,0 +1,4 @@
+# Luma AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/luma-ai.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,lumalabs.ai,PROXY

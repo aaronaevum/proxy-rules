@@ -1,0 +1,4 @@
+# Black Forest Labs
+# Source: VPSDance/ai-proxy-rules — rules/loon/black-forest-labs.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,bfl.ai,PROXY

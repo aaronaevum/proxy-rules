@@ -1,0 +1,9 @@
+# CNN
+# Source: blackmatrix7/ios_rule_script rule/Loon/CNN/CNN.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,cnn.com,PROXY
+  - DOMAIN-SUFFIX,cnn.io,PROXY
+  - DOMAIN-SUFFIX,cnn.it,PROXY
+  - DOMAIN-SUFFIX,cnnarabic.com,PROXY
+  - DOMAIN-SUFFIX,cnnlabs.com,PROXY
+  - DOMAIN-SUFFIX,cnnmoney.ch,PROXY

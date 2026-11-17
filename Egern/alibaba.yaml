@@ -1,0 +1,44 @@
+# Alibaba
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Alibaba.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,1688.com,PROXY
+  - DOMAIN-SUFFIX,aliapp.org,PROXY
+  - DOMAIN-SUFFIX,alibaba.com,PROXY
+  - DOMAIN-SUFFIX,alibabachengdun.com,PROXY
+  - DOMAIN-SUFFIX,alibabacloud.com,PROXY
+  - DOMAIN-SUFFIX,alibabausercontent.com,PROXY
+  - DOMAIN-SUFFIX,alicdn.com,PROXY
+  - DOMAIN-SUFFIX,alicloudccp.com,PROXY
+  - DOMAIN-SUFFIX,aliexpress.com,PROXY
+  - DOMAIN-SUFFIX,aliimg.com,PROXY
+  - DOMAIN-SUFFIX,alikunlun.com,PROXY
+  - DOMAIN-SUFFIX,alipay.com,PROXY
+  - DOMAIN-SUFFIX,alipayobjects.com,PROXY
+  - DOMAIN-SUFFIX,alisoft.com,PROXY
+  - DOMAIN-SUFFIX,aliyun.com,PROXY
+  - DOMAIN-SUFFIX,aliyuncdn.com,PROXY
+  - DOMAIN-SUFFIX,aliyuncs.com,PROXY
+  - DOMAIN-SUFFIX,aliyundrive.com,PROXY
+  - DOMAIN-SUFFIX,aliyundrive.net,PROXY
+  - DOMAIN-SUFFIX,amap.com,PROXY
+  - DOMAIN-SUFFIX,autonavi.com,PROXY
+  - DOMAIN-SUFFIX,dingtalk.com,PROXY
+  - DOMAIN-SUFFIX,ele.me,PROXY
+  - DOMAIN-SUFFIX,elemecdn.com,PROXY
+  - DOMAIN-SUFFIX,hichina.com,PROXY
+  - DOMAIN-SUFFIX,mmstat.com,PROXY
+  - DOMAIN-SUFFIX,mxhichina.com,PROXY
+  - DOMAIN-SUFFIX,qwen.ai,PROXY
+  - DOMAIN-SUFFIX,soku.com,PROXY
+  - DOMAIN-SUFFIX,taobao.com,PROXY
+  - DOMAIN-SUFFIX,taobaocdn.com,PROXY
+  - DOMAIN-SUFFIX,tbcache.com,PROXY
+  - DOMAIN-SUFFIX,tbcdn.cn,PROXY
+  - DOMAIN-SUFFIX,tbcdn.com,PROXY
+  - DOMAIN-SUFFIX,tmall.com,PROXY
+  - DOMAIN-SUFFIX,tmall.hk,PROXY
+  - DOMAIN-SUFFIX,ucweb.com,PROXY
+  - DOMAIN-SUFFIX,xiami.com,PROXY
+  - DOMAIN-SUFFIX,xiami.net,PROXY
+  - DOMAIN-SUFFIX,ykimg.com,PROXY
+  - DOMAIN-SUFFIX,youku.com,PROXY

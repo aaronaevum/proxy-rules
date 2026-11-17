@@ -1,0 +1,25 @@
+# 178
+# Source: blackmatrix7/ios_rule_script rule/Loon/178/178.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,178.com,PROXY
+  - DOMAIN-SUFFIX,178.net,PROXY
+  - DOMAIN-SUFFIX,766.com,PROXY
+  - DOMAIN-SUFFIX,766app.com,PROXY
+  - DOMAIN-SUFFIX,766er.com,PROXY
+  - DOMAIN-SUFFIX,766test.com,PROXY
+  - DOMAIN-SUFFIX,a9vg.com,PROXY
+  - DOMAIN-SUFFIX,bigccq.cn,PROXY
+  - DOMAIN-SUFFIX,bjyueshenzj.com,PROXY
+  - DOMAIN-SUFFIX,carry6.cn,PROXY
+  - DOMAIN-SUFFIX,carry6.com,PROXY
+  - DOMAIN-SUFFIX,carry6.net,PROXY
+  - DOMAIN-SUFFIX,dospy.com,PROXY
+  - DOMAIN-SUFFIX,nga.cn,PROXY
+  - DOMAIN-SUFFIX,nga.wiki,PROXY
+  - DOMAIN-SUFFIX,ngabbs.com,PROXY
+  - DOMAIN-SUFFIX,ngacn.cc,PROXY
+  - DOMAIN-SUFFIX,psnine.com,PROXY
+  - DOMAIN-SUFFIX,stargame.com,PROXY
+  - DOMAIN-SUFFIX,tgbus.com,PROXY
+  - DOMAIN-SUFFIX,tgbusdata.cn,PROXY
+  - DOMAIN-SUFFIX,xyous.com,PROXY

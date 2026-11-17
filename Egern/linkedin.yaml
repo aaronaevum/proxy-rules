@@ -1,0 +1,15 @@
+# LinkedIn
+# Source: blackmatrix7/ios_rule_script rule/Loon/LinkedIn/LinkedIn.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,e122475.dscg.akamaiedge.net,PROXY
+  - DOMAIN-SUFFIX,licdn.cn.cdn20.com,PROXY
+  - DOMAIN-SUFFIX,linkedin.sc.omtrdc.net,PROXY
+  - DOMAIN-SUFFIX,bizographics.com,PROXY
+  - DOMAIN-SUFFIX,l-0005.dc-msedge.net,PROXY
+  - DOMAIN-SUFFIX,l-0005.l-msedge.net,PROXY
+  - DOMAIN-SUFFIX,licdn.cn,PROXY
+  - DOMAIN-SUFFIX,licdn.com,PROXY
+  - DOMAIN-SUFFIX,linkedin.at,PROXY
+  - DOMAIN-SUFFIX,linkedin.cn,PROXY
+  - DOMAIN-SUFFIX,linkedin.com,PROXY
+  - DOMAIN-SUFFIX,lnkd.in,PROXY

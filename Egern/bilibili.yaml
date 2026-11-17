@@ -1,0 +1,22 @@
+# Bilibili
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Bilibili.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,acg.tv,PROXY
+  - DOMAIN-SUFFIX,acgvideo.com,PROXY
+  - DOMAIN-SUFFIX,b23.tv,PROXY
+  - DOMAIN-SUFFIX,bigfun.cn,PROXY
+  - DOMAIN-SUFFIX,bigfunapp.cn,PROXY
+  - DOMAIN-SUFFIX,biliapi.com,PROXY
+  - DOMAIN-SUFFIX,biliapi.net,PROXY
+  - DOMAIN-SUFFIX,bilibili.co,PROXY
+  - DOMAIN-SUFFIX,bilibili.com,PROXY
+  - DOMAIN-SUFFIX,bilibili.tv,PROXY
+  - DOMAIN-SUFFIX,biligame.com,PROXY
+  - DOMAIN-SUFFIX,biligame.net,PROXY
+  - DOMAIN-SUFFIX,biliintl.co,PROXY
+  - DOMAIN-SUFFIX,bilivideo.cn,PROXY
+  - DOMAIN-SUFFIX,bilivideo.com,PROXY
+  - DOMAIN-SUFFIX,hdslb.com,PROXY
+  - DOMAIN-SUFFIX,im9.com,PROXY
+  - DOMAIN-SUFFIX,smtcdns.net,PROXY
+  - DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net,PROXY

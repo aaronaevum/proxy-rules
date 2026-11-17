@@ -1,0 +1,25 @@
+# CSDN
+# Source: blackmatrix7/ios_rule_script rule/Loon/CSDN/CSDN.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,codechina.net,PROXY
+  - DOMAIN-SUFFIX,csdn.com,PROXY
+  - DOMAIN-SUFFIX,csdn.net,PROXY
+  - DOMAIN-SUFFIX,csdn.net.cn,PROXY
+  - DOMAIN-SUFFIX,csdnimg.cn,PROXY
+  - DOMAIN-SUFFIX,csto.com,PROXY
+  - DOMAIN-SUFFIX,datasea.cn,PROXY
+  - DOMAIN-SUFFIX,gitbook.cn,PROXY
+  - DOMAIN-SUFFIX,gitchat.cn,PROXY
+  - DOMAIN-SUFFIX,gitcode.com,PROXY
+  - DOMAIN-SUFFIX,gitcode.net,PROXY
+  - DOMAIN-SUFFIX,iteye.com,PROXY
+  - DOMAIN-SUFFIX,kaifayun.com,PROXY
+  - DOMAIN-SUFFIX,linuxpower.com.cn,PROXY
+  - DOMAIN-SUFFIX,powerlinux.com.cn,PROXY
+  - DOMAIN-SUFFIX,programmer.com.cn,PROXY
+  - DOMAIN-SUFFIX,programmer.net.cn,PROXY
+  - DOMAIN-SUFFIX,qualcomm-challenge.com,PROXY
+  - DOMAIN-SUFFIX,tinymind.cn,PROXY
+  - DOMAIN-SUFFIX,tinymind.com,PROXY
+  - DOMAIN-SUFFIX,tinymind.com.cn,PROXY
+  - DOMAIN-SUFFIX,topcto50.com,PROXY

@@ -1,0 +1,23 @@
+# ZhongXingTongXun
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhongXingTongXun/ZhongXingTongXun.list — checked 2026-11-17
+rules:
+  - DOMAIN-SUFFIX,3gcare.cn,PROXY
+  - DOMAIN-SUFFIX,nubia.cc,PROXY
+  - DOMAIN-SUFFIX,nubia.cn,PROXY
+  - DOMAIN-SUFFIX,nubia.com,PROXY
+  - DOMAIN-SUFFIX,nubia.com.cn,PROXY
+  - DOMAIN-SUFFIX,nubia.mobi,PROXY
+  - DOMAIN-SUFFIX,nubia.net.cn,PROXY
+  - DOMAIN-SUFFIX,redmagic.com,PROXY
+  - DOMAIN-SUFFIX,shouhubao.com.cn,PROXY
+  - DOMAIN-SUFFIX,zte.com.cn,PROXY
+  - DOMAIN-SUFFIX,zte.net,PROXY
+  - DOMAIN-SUFFIX,ztedevice.com,PROXY
+  - DOMAIN-SUFFIX,ztedevice.com.cn,PROXY
+  - DOMAIN-SUFFIX,ztedevices.com,PROXY
+  - DOMAIN-SUFFIX,ztehotel.com,PROXY
+  - DOMAIN-SUFFIX,ztehotel.com.cn,PROXY
+  - DOMAIN-SUFFIX,ztehotel.net,PROXY
+  - DOMAIN-SUFFIX,ztemall.com,PROXY
+  - DOMAIN-SUFFIX,ztems.com,PROXY
+  - DOMAIN-SUFFIX,zxingyun.com,PROXY
