@@ -1,0 +1,5 @@
+# Zoom
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Zoom.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,zoom.us
+  - DOMAIN-SUFFIX,zoomgov.com

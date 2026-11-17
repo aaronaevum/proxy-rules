@@ -1,0 +1,5 @@
+# AFP
+# Source: blackmatrix7/ios_rule_script rule/Loon/AFP/AFP.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,afp.com
+  - DOMAIN-SUFFIX,afpforum.com

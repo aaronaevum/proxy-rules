@@ -1,0 +1,8 @@
+# Sling
+# Source: blackmatrix7/ios_rule_script rule/Loon/Sling/Sling.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,dishworld.com
+  - DOMAIN-SUFFIX,movenetworks.com
+  - DOMAIN-SUFFIX,movetv.com
+  - DOMAIN-SUFFIX,sling.com
+  - DOMAIN-SUFFIX,slinginternational.com

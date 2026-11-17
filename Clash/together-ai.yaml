@@ -1,0 +1,5 @@
+# Together AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/together-ai.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,together.ai
+  - DOMAIN-SUFFIX,together.xyz

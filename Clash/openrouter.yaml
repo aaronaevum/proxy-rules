@@ -1,0 +1,4 @@
+# OpenRouter
+# Source: VPSDance/ai-proxy-rules — rules/loon/openrouter.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,openrouter.ai

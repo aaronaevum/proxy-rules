@@ -1,0 +1,7 @@
+# Instagram
+# Source: blackmatrix7/ios_rule_script — rule/Loon/Instagram/Instagram.list (identical rules also in ACL4SSR/ACL4SSR — Clash/Ruleset/Instagram.list) — checked 2026-11-17
+# No IP lines: neither upstream lists service-specific IPs for Instagram. Meta AS32934 is shared across Facebook / Instagram / WhatsApp / Messenger / Threads — see muse.list, do not add it here.
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-KEYWORD,instagram

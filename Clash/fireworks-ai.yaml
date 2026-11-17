@@ -1,0 +1,4 @@
+# Fireworks AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/fireworks-ai.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,fireworks.ai

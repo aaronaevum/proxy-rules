@@ -1,0 +1,5 @@
+# AirChina
+# Source: blackmatrix7/ios_rule_script rule/Loon/AirChina/AirChina.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,airchina.com.cn
+  - DOMAIN-SUFFIX,airchinacargo.com

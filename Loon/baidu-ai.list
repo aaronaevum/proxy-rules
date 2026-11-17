@@ -1,0 +1,5 @@
+# Baidu AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/baidu-ai.list — checked 2026-11-17
+DOMAIN,ernie.baidu.com
+DOMAIN,qianfan.baidubce.com
+DOMAIN,yiyan.baidu.com

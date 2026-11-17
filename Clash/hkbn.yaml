@@ -1,0 +1,9 @@
+# HKBN
+# Source: blackmatrix7/ios_rule_script rule/Loon/HKBN/HKBN.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,csifund.org
+  - DOMAIN-SUFFIX,hkbn.com.hk
+  - DOMAIN-SUFFIX,hkbn.net
+  - DOMAIN-SUFFIX,hkbnes.net
+  - DOMAIN-SUFFIX,jos.com
+  - DOMAIN-SUFFIX,speedtest.com.hk

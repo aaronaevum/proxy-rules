@@ -1,0 +1,7 @@
+# Perplexity
+# Source: VPSDance/ai-proxy-rules — rules/loon/perplexity.list — checked 2026-11-17
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai

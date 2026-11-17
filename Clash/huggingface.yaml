@@ -1,0 +1,6 @@
+# Hugging Face
+# Source: VPSDance/ai-proxy-rules — rules/loon/huggingface.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,hf.space
+  - DOMAIN-SUFFIX,huggingface.co

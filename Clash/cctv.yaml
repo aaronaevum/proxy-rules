@@ -1,0 +1,6 @@
+# CCTV
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/CCTV.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,cctv.com
+  - DOMAIN-SUFFIX,cctvpic.com
+  - DOMAIN-SUFFIX,livechina.com

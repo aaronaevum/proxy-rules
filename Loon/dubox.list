@@ -1,0 +1,4 @@
+# Dubox
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Dubox.list — checked 2026-11-17
+DOMAIN-SUFFIX,dubox.com
+DOMAIN-SUFFIX,duboxcdn.com

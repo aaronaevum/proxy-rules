@@ -1,0 +1,6 @@
+# Niconico
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Niconico.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,dmc.nico
+  - DOMAIN-SUFFIX,nicovideo.jp
+  - DOMAIN-SUFFIX,nimg.jp

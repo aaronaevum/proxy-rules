@@ -1,0 +1,20 @@
+# Zalo
+# VNG / Zalo ASN
+# zadn.vn 在 Viettel / VNPT 机房的网段
+payload:
+  - DOMAIN-SUFFIX,zalo.me
+  - DOMAIN-SUFFIX,zaloapp.com
+  - DOMAIN-SUFFIX,zalo.cloud
+  - DOMAIN-SUFFIX,zalo.ai
+  - DOMAIN-SUFFIX,zalopay.vn
+  - DOMAIN-SUFFIX,zdn.vn
+  - DOMAIN-SUFFIX,zadn.vn
+  - DOMAIN-SUFFIX,zingmp3.vn
+  - DOMAIN-KEYWORD,zalo
+  - IP-ASN,38244,no-resolve
+  - IP-ASN,132708,no-resolve
+  - IP-ASN,154105,no-resolve
+  - IP-ASN,150856,no-resolve
+  - IP-ASN,154106,no-resolve
+  - IP-CIDR,171.244.25.0/24,no-resolve
+  - IP-CIDR,14.225.199.0/24,no-resolve

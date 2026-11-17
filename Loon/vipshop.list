@@ -1,0 +1,6 @@
+# VipShop
+# Source: blackmatrix7/ios_rule_script rule/Loon/VipShop/VipShop.list — checked 2026-11-17
+DOMAIN-SUFFIX,appsimg.com
+DOMAIN-SUFFIX,appvipshop.com
+DOMAIN-SUFFIX,vip.com
+DOMAIN-SUFFIX,vipstatic.com

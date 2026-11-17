@@ -1,0 +1,8 @@
+# Snap
+# Source: blackmatrix7/ios_rule_script rule/Loon/Snap/Snap.list — checked 2026-11-17
+DOMAIN-SUFFIX,sc-cdn.net
+DOMAIN-SUFFIX,snap-dev.net
+DOMAIN-SUFFIX,snap.com
+DOMAIN-SUFFIX,snapads.com
+DOMAIN-SUFFIX,snapchat.com
+DOMAIN-SUFFIX,snapkit.co

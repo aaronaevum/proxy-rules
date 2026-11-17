@@ -1,0 +1,4 @@
+# ClaudeAI
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/ClaudeAI.list — checked 2026-11-17
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai

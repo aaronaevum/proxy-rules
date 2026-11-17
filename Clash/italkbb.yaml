@@ -1,0 +1,6 @@
+# iTalkBB
+# Source: blackmatrix7/ios_rule_script rule/Loon/iTalkBB/iTalkBB.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,api.tv.colnv.com
+  - DOMAIN-SUFFIX,italkbb.com
+  - DOMAIN-SUFFIX,italkbbtv.com

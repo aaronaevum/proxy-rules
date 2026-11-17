@@ -1,0 +1,4 @@
+# Inflection / Pi
+# Source: VPSDance/ai-proxy-rules — rules/loon/inflection.list — checked 2026-11-17
+DOMAIN-SUFFIX,inflection.ai
+DOMAIN-SUFFIX,pi.ai

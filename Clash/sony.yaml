@@ -1,0 +1,8 @@
+# Sony
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Sony.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,playstation.com
+  - DOMAIN-SUFFIX,playstation.net
+  - DOMAIN-SUFFIX,playstationnetwork.com
+  - DOMAIN-SUFFIX,sony.com
+  - DOMAIN-SUFFIX,sonyentertainmentnetwork.com

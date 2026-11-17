@@ -1,0 +1,4 @@
+# Cerebras
+# Source: VPSDance/ai-proxy-rules — rules/loon/cerebras.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,cerebras.ai

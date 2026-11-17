@@ -1,0 +1,17 @@
+# Vivo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Vivo/Vivo.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,bbk.com
+  - DOMAIN-SUFFIX,bbktel.com.cn
+  - DOMAIN-SUFFIX,funtouchos.com
+  - DOMAIN-SUFFIX,gdbbk.com
+  - DOMAIN-SUFFIX,iqoo.com
+  - DOMAIN-SUFFIX,vivo.cn
+  - DOMAIN-SUFFIX,vivo.com
+  - DOMAIN-SUFFIX,vivo.com.cn
+  - DOMAIN-SUFFIX,vivo.xyz
+  - DOMAIN-SUFFIX,vivoglobal.com
+  - DOMAIN-SUFFIX,vivosjpt.com
+  - DOMAIN-SUFFIX,vivotc.com
+  - DOMAIN-SUFFIX,vmic.xyz
+  - DOMAIN-SUFFIX,vsearch.club

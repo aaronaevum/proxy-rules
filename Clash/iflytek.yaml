@@ -1,0 +1,6 @@
+# Iflytek
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Iflytek.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,iflyink.com
+  - DOMAIN-SUFFIX,iflyrec.com
+  - DOMAIN-SUFFIX,iflytek.com

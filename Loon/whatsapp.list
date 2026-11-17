@@ -1,0 +1,10 @@
+# WhatsApp
+# Source: blackmatrix7/ios_rule_script — rule/Loon/Whatsapp/Whatsapp.list — checked 2026-11-17
+# No IP lines: upstream lists 11 IP-CIDR ranges, but they are legacy shared AWS / SoftLayer cloud ranges (e.g. 34.224.0.0/12, 18.194.0.0/15), not WhatsApp-specific — omitted. Domain rules cover the service.
+# Skipped from upstream: DOMAIN-SUFFIX,bintray.com (defunct generic artifact host, not a WhatsApp domain)
+# graph.facebook.com is shared with Facebook; included because the upstream WhatsApp file lists it (WhatsApp client uses it)
+DOMAIN,graph.facebook.com
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-KEYWORD,whatsapp

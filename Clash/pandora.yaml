@@ -1,0 +1,4 @@
+# Pandora
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Pandora.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,pandora.com

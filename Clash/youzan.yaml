@@ -1,0 +1,6 @@
+# YouZan
+# Source: blackmatrix7/ios_rule_script rule/Loon/YouZan/YouZan.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,youzan.com
+  - DOMAIN-SUFFIX,youzanyun.com
+  - DOMAIN-SUFFIX,yzcdn.cn

@@ -1,0 +1,24 @@
+# OpenAI
+# Source: VPSDance/ai-proxy-rules — rules/loon/openai.list — checked 2026-11-17
+# Loon 远程规则：订阅时 policy=你的策略组名，例如 PROXY / 节点选择 / 美国
+# 仅收录上游 Core 域名 + Network IP 段；Third-Party 统计/客服域名（statsig / intercom / sentry 等）已略去
+# IP 段来自上游 Network 一节：AS401518 为 OpenAI ASN
+payload:
+  - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,chat.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,crixet.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+  - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,sora.com
+  - DOMAIN-KEYWORD,chatgpt-async-webps-prod
+  - DOMAIN-KEYWORD,openai
+  - IP-CIDR,199.47.142.0/23,no-resolve
+  - IP-CIDR,24.199.123.28/32,no-resolve
+  - IP-CIDR,64.23.132.171/32,no-resolve
+  - IP-CIDR6,2604:f20::/32,no-resolve
+  - IP-ASN,401518,no-resolve

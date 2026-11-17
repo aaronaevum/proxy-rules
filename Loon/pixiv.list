@@ -1,0 +1,5 @@
+# Pixiv
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Pixiv.list — checked 2026-11-17
+DOMAIN-SUFFIX,fanbox.cc
+DOMAIN-SUFFIX,pixiv.net
+DOMAIN-SUFFIX,pximg.net

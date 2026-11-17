@@ -1,0 +1,6 @@
+# ChinaNews
+# Source: blackmatrix7/ios_rule_script rule/Loon/ChinaNews/ChinaNews.list — checked 2026-11-17
+DOMAIN-SUFFIX,chinanews.com
+DOMAIN-SUFFIX,chinanews.com.cn
+DOMAIN-SUFFIX,cns.com.cn
+DOMAIN-SUFFIX,ecns.cn

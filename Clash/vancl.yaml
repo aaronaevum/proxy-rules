@@ -1,0 +1,6 @@
+# Vancl
+# Source: blackmatrix7/ios_rule_script rule/Loon/Vancl/Vancl.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,vancl.com
+  - DOMAIN-SUFFIX,vanclimg.com
+  - DOMAIN-SUFFIX,vcimg.com

@@ -1,0 +1,7 @@
+# Spark
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Spark.list — checked 2026-11-17
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,hockeyapp.net
+DOMAIN-SUFFIX,readdle.com
+DOMAIN-SUFFIX,smartmailcloud.com

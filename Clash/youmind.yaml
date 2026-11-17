@@ -1,0 +1,6 @@
+# YouMind
+# Source: VPSDance/ai-proxy-rules — rules/loon/youmind.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,youmind.ai
+  - DOMAIN-SUFFIX,youmind.com
+  - DOMAIN-SUFFIX,youmind.site

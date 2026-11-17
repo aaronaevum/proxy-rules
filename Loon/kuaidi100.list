@@ -1,0 +1,8 @@
+# KuaiDi100
+# Source: blackmatrix7/ios_rule_script rule/Loon/KuaiDi100/KuaiDi100.list — checked 2026-11-17
+DOMAIN-SUFFIX,baidiapp.com
+DOMAIN-SUFFIX,baidinet.com
+DOMAIN-SUFFIX,ckd.im
+DOMAIN-SUFFIX,kd100.com
+DOMAIN-SUFFIX,kuaidi100.com
+DOMAIN-SUFFIX,kuaidilab.com

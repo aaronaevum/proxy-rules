@@ -1,0 +1,7 @@
+# BBC
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/BBC.list — checked 2026-11-17
+# Note: kept DOMAIN-KEYWORD verbatim (only way upstream covers those hosts): uk-live
+payload:
+  - DOMAIN-SUFFIX,bbc.co
+  - DOMAIN-SUFFIX,bbc.com
+  - DOMAIN-KEYWORD,uk-live

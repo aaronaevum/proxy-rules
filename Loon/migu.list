@@ -1,0 +1,5 @@
+# Migu
+# Source: blackmatrix7/ios_rule_script rule/Loon/Migu/Migu.list — checked 2026-11-17
+DOMAIN-SUFFIX,cmvideo.cn
+DOMAIN-SUFFIX,migu.cn
+DOMAIN-SUFFIX,miguvideo.com

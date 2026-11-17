@@ -1,0 +1,5 @@
+# TencentLolm
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/TencentLolm.list — checked 2026-11-17
+DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,riotgames.com
+DOMAIN-SUFFIX,wr.pvp.net

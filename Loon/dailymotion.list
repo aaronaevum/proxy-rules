@@ -1,0 +1,7 @@
+# Dailymotion
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dailymotion/Dailymotion.list — checked 2026-11-17
+DOMAIN-SUFFIX,dai.ly
+DOMAIN-SUFFIX,dailymotion.com
+DOMAIN-SUFFIX,dm-event.net
+DOMAIN-SUFFIX,dmcdn.net
+DOMAIN-SUFFIX,dmxleo.com

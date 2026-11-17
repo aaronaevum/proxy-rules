@@ -1,0 +1,4 @@
+# Civitai
+# Source: VPSDance/ai-proxy-rules — rules/loon/civitai.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,civitai.com

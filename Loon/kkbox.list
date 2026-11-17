@@ -1,0 +1,5 @@
+# KKBOX
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/KKBOX.list — checked 2026-11-17
+DOMAIN-SUFFIX,kfs.io
+DOMAIN-SUFFIX,kkbox.com
+DOMAIN-SUFFIX,kkbox.com.tw

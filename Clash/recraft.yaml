@@ -1,0 +1,4 @@
+# Recraft
+# Source: VPSDance/ai-proxy-rules — rules/loon/recraft.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,recraft.ai

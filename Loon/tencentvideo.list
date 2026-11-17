@@ -1,0 +1,4 @@
+# TencentVideo
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/TencentVideo.list — checked 2026-11-17
+DOMAIN-SUFFIX,v.smtcdns.com
+DOMAIN-SUFFIX,vv.video.qq.com

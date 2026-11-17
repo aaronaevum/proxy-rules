@@ -1,0 +1,5 @@
+# Kiro
+# Source: VPSDance/ai-proxy-rules — rules/loon/kiro.list — checked 2026-11-17
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
+DOMAIN-SUFFIX,q.us-east-1.amazonaws.com

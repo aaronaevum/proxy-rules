@@ -1,0 +1,4 @@
+# TapTap
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/TapTap.list — checked 2026-11-17
+DOMAIN-SUFFIX,tap.io
+DOMAIN-SUFFIX,taptap.tw

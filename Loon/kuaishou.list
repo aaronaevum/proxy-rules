@@ -1,0 +1,4 @@
+# Kuaishou
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Kuaishou.list — checked 2026-11-17
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN-SUFFIX,yximgs.com

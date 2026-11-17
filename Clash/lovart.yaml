@@ -1,0 +1,4 @@
+# Lovart
+# Source: VPSDance/ai-proxy-rules — rules/loon/lovart.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,lovart.ai

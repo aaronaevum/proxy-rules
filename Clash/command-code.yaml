@@ -1,0 +1,4 @@
+# Command Code
+# Source: VPSDance/ai-proxy-rules — rules/loon/command-code.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,commandcode.ai

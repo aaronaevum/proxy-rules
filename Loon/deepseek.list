@@ -1,0 +1,4 @@
+# DeepSeek
+# Source: VPSDance/ai-proxy-rules — rules/loon/deepseek.list — checked 2026-11-17
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseeksvc.com

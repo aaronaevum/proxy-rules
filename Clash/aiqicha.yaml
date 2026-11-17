@@ -1,0 +1,4 @@
+# AiQiCha
+# Source: blackmatrix7/ios_rule_script rule/Loon/AiQiCha/AiQiCha.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,aiqicha.baidu.com

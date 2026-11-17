@@ -1,0 +1,4 @@
+# Figma
+# Source: blackmatrix7/ios_rule_script rule/Loon/Figma/Figma.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,figma.com

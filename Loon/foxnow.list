@@ -1,0 +1,5 @@
+# FoxNow
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/FoxNow.list — checked 2026-11-17
+DOMAIN-SUFFIX,fox.com
+DOMAIN-SUFFIX,foxdcg.com
+DOMAIN-SUFFIX,uplynk.com

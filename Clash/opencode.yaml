@@ -1,0 +1,4 @@
+# OpenCode
+# Source: VPSDance/ai-proxy-rules — rules/loon/opencode.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,opencode.ai

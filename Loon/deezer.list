@@ -1,0 +1,4 @@
+# Deezer
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Deezer.list — checked 2026-11-17
+DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,dzcdn.net

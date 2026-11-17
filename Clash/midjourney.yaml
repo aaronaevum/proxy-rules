@@ -1,0 +1,4 @@
+# Midjourney
+# Source: VPSDance/ai-proxy-rules — rules/loon/midjourney.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,midjourney.com

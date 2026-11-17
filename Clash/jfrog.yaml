@@ -1,0 +1,6 @@
+# Jfrog
+# Source: blackmatrix7/ios_rule_script rule/Loon/Jfrog/Jfrog.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,bintray.com
+  - DOMAIN-SUFFIX,jfrog.com
+  - DOMAIN-SUFFIX,jfrog.org

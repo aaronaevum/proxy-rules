@@ -1,0 +1,4 @@
+# ElevenLabs
+# Source: VPSDance/ai-proxy-rules — rules/loon/elevenlabs.list — checked 2026-11-17
+DOMAIN-SUFFIX,elevenlabs.com
+DOMAIN-SUFFIX,elevenlabs.io

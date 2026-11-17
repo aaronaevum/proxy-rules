@@ -1,0 +1,6 @@
+# Kingsoft
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Kingsoft.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,iciba.com
+  - DOMAIN-SUFFIX,ksosoft.com
+  - DOMAIN-SUFFIX,ksyun.com

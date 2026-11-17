@@ -1,0 +1,6 @@
+# Vip
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Vip.list — checked 2026-11-17
+DOMAIN-SUFFIX,appsimg.com
+DOMAIN-SUFFIX,appvipshop.com
+DOMAIN-SUFFIX,vip.com
+DOMAIN-SUFFIX,vipstatic.com

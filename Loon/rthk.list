@@ -1,0 +1,15 @@
+# RTHK
+# Source: blackmatrix7/ios_rule_script rule/Loon/RTHK/RTHK.list — checked 2026-11-17
+DOMAIN-SUFFIX,rthklive2-lh.akamaihd.net
+DOMAIN-SUFFIX,rthkradio1-live.akamaized.net
+DOMAIN-SUFFIX,rthkradio2-live.akamaized.net
+DOMAIN-SUFFIX,rthkradio3-live.akamaized.net
+DOMAIN-SUFFIX,rthkradio4-live.akamaized.net
+DOMAIN-SUFFIX,rthkradio5-live.akamaized.net
+DOMAIN-SUFFIX,rthkradiocmgrgb-live.akamaized.net
+DOMAIN-SUFFIX,rthkradiocnrhk-live.akamaized.net
+DOMAIN-SUFFIX,rthkradiopth-live.akamaized.net
+DOMAIN-SUFFIX,rthktv31-live.akamaized.net
+DOMAIN-SUFFIX,rthktv32-live.akamaized.net
+DOMAIN-SUFFIX,rthk.hk
+DOMAIN-SUFFIX,rthk.org.hk

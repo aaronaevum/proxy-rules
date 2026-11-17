@@ -1,0 +1,7 @@
+# Acer
+# Source: blackmatrix7/ios_rule_script rule/Loon/Acer/Acer.list — checked 2026-11-17
+DOMAIN-SUFFIX,acer-group.com
+DOMAIN-SUFFIX,acer.com
+DOMAIN-SUFFIX,acer.com.cn
+DOMAIN-SUFFIX,founderpc.cn
+DOMAIN-SUFFIX,founderpc.com

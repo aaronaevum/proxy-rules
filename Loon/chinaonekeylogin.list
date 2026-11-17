@@ -1,0 +1,16 @@
+# ChinaOneKeyLogin
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/ChinaOneKeyLogin.list — checked 2026-11-17
+# Note: Not in the 2026-11-17 enumeration checklist — built as an extra: carrier one-key-login SDK domains
+DOMAIN-SUFFIX,auth.wo.cn
+DOMAIN-SUFFIX,auth.wosms.cn
+DOMAIN-SUFFIX,cmpassport.com
+DOMAIN-SUFFIX,enrichgw.10010.com
+DOMAIN-SUFFIX,hmrz.wo.cn
+DOMAIN-SUFFIX,id.mail.wo.cn
+DOMAIN-SUFFIX,id6.me
+DOMAIN-SUFFIX,mdn.open.wo.cn
+DOMAIN-SUFFIX,mob.com
+DOMAIN-SUFFIX,nishub1.10010.com
+DOMAIN-SUFFIX,open.e.189.cn
+DOMAIN-SUFFIX,opencloud.wostore.cn
+DOMAIN-SUFFIX,ye.dun.163yun.com

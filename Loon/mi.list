@@ -1,0 +1,9 @@
+# MI
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/MI.list — checked 2026-11-17
+DOMAIN-SUFFIX,duokan.com
+DOMAIN-SUFFIX,mi-img.com
+DOMAIN-SUFFIX,mi.com
+DOMAIN-SUFFIX,miui.com
+DOMAIN-SUFFIX,xiaomi.com
+DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,xiaomicp.com

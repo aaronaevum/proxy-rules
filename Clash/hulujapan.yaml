@@ -1,0 +1,9 @@
+# HuluJapan
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/HuluJapan.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,happyon.jp
+  - DOMAIN-SUFFIX,hjholdings.jp
+  - DOMAIN-SUFFIX,hulu.jp
+  - DOMAIN-SUFFIX,prod.hjholdings.tv
+  - DOMAIN-SUFFIX,streaks.jp
+  - DOMAIN-SUFFIX,yb.uncn.jp

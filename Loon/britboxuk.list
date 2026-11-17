@@ -1,0 +1,10 @@
+# BritboxUK
+# Source: blackmatrix7/ios_rule_script rule/Loon/BritboxUK/BritboxUK.list — checked 2026-11-17
+DOMAIN-SUFFIX,itvpnp.live.ott.irdeto.com
+DOMAIN-SUFFIX,itvpnp.stage.ott.irdeto.com
+DOMAIN-SUFFIX,bb-static.com
+DOMAIN-SUFFIX,bbc.co.uk
+DOMAIN-SUFFIX,britbox.co.uk
+DOMAIN-SUFFIX,britbox.com
+DOMAIN-SUFFIX,itv.com
+DOMAIN-SUFFIX,massive-itv.com

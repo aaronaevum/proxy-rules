@@ -1,0 +1,5 @@
+# Volcengine AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/volcengine-ai.list — checked 2026-11-17
+payload:
+  - DOMAIN,ark.cn-beijing.volces.com
+  - DOMAIN-SUFFIX,doubao.com

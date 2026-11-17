@@ -1,0 +1,3 @@
+# Stability AI
+# Source: VPSDance/ai-proxy-rules — rules/loon/stability-ai.list — checked 2026-11-17
+DOMAIN-SUFFIX,stability.ai

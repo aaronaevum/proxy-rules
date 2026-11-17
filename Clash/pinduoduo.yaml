@@ -1,0 +1,6 @@
+# Pinduoduo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Pinduoduo/Pinduoduo.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,pddpic.com
+  - DOMAIN-SUFFIX,pinduoduo.com
+  - DOMAIN-SUFFIX,yangkeduo.com

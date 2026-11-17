@@ -1,0 +1,15 @@
+# Disney+
+# Source: ACL4SSR/ACL4SSR master Clash/Ruleset/DisneyPlus.list — checked 2026-11-17
+# Core service domains only. Excluded from the same upstream file (analytics / ads /
+# tracking / consent, not needed for routing playback): adobedtm.com, bam.nr-data.net,
+# braze.com, cdn.optimizely.com, cws.conviva.com, d9.flashtalking.com,
+# disney-portal.my.onetrust.com, disney.demdex.net, disney.my.sentry.io,
+# disneyplus.com.ssl.sc.omtrdc.net, execute-api.us-east-1.amazonaws.com, js-agent.newrelic.com.
+# No IP lines in the upstream file, none added.
+DOMAIN-SUFFIX,bamgrid.com
+DOMAIN-SUFFIX,cdn.registerdisney.go.com
+DOMAIN-SUFFIX,disney-plus.net
+DOMAIN-SUFFIX,disneyplus.bn5x.net
+DOMAIN-SUFFIX,disneyplus.com
+DOMAIN-SUFFIX,disneystreaming.com
+DOMAIN-SUFFIX,dssott.com

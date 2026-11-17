@@ -1,0 +1,7 @@
+# Gog
+# Source: blackmatrix7/ios_rule_script rule/Loon/Gog/Gog.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,gog.salesmanago.com
+  - DOMAIN-SUFFIX,gog-statics.com
+  - DOMAIN-SUFFIX,gog.com
+  - DOMAIN-SUFFIX,gog.qtlglb.com

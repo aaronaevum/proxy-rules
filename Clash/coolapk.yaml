@@ -1,0 +1,6 @@
+# Coolapk
+# Source: blackmatrix7/ios_rule_script rule/Loon/Coolapk/Coolapk.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,coolapk.com
+  - DOMAIN-SUFFIX,coolapkmarket.com
+  - DOMAIN-SUFFIX,coolapkmarket.net

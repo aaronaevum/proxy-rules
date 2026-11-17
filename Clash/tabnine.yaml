@@ -1,0 +1,4 @@
+# Tabnine
+# Source: VPSDance/ai-proxy-rules — rules/loon/tabnine.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,tabnine.com

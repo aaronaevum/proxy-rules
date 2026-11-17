@@ -1,0 +1,7 @@
+# Apkpure
+# Source: blackmatrix7/ios_rule_script rule/Loon/Apkpure/Apkpure.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,apkpure.com
+  - DOMAIN-SUFFIX,cdnpure.com
+  - DOMAIN-SUFFIX,pureapk.com
+  - DOMAIN-SUFFIX,winudf.com

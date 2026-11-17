@@ -1,0 +1,5 @@
+# SlideShare
+# Source: blackmatrix7/ios_rule_script rule/Loon/SlideShare/SlideShare.list — checked 2026-11-17
+DOMAIN-SUFFIX,slideshare.com
+DOMAIN-SUFFIX,slideshare.net
+DOMAIN-SUFFIX,slidesharecdn.com

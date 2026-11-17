@@ -1,0 +1,4 @@
+# CrewAI
+# Source: VPSDance/ai-proxy-rules — rules/loon/crewai.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,crewai.com

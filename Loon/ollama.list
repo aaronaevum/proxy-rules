@@ -1,0 +1,3 @@
+# Ollama
+# Source: VPSDance/ai-proxy-rules — rules/loon/ollama.list — checked 2026-11-17
+DOMAIN-SUFFIX,ollama.com

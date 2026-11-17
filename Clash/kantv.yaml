@@ -1,0 +1,4 @@
+# Kantv
+# Source: blackmatrix7/ios_rule_script rule/Loon/Kantv/Kantv.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,imkan.tv

@@ -1,0 +1,4 @@
+# Ximalaya
+# Source: ACL4SSR/ACL4SSR Clash/Ruleset/Ximalaya.list — checked 2026-11-17
+DOMAIN-SUFFIX,ximalaya.com
+DOMAIN-SUFFIX,xmcdn.com

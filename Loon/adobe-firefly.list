@@ -1,0 +1,4 @@
+# Adobe Firefly
+# Source: VPSDance/ai-proxy-rules — rules/loon/adobe-firefly.list — checked 2026-11-17
+DOMAIN-SUFFIX,firefly.adobe.com
+DOMAIN-SUFFIX,firefly.adobe.io

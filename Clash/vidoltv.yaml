@@ -1,0 +1,4 @@
+# VidolTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/VidolTV/VidolTV.list — checked 2026-11-17
+payload:
+  - DOMAIN-SUFFIX,vidol.tv
