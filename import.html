@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一键导入 — proxy-rules</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#222;line-height:1.6}
+h1{font-size:20px;margin:0 0 4px}
+p{margin:8px 0}
+a{color:#0969da;text-decoration:none}
+a:hover{text-decoration:underline}
+code{background:#f6f8fa;padding:2px 6px;border-radius:4px;word-break:break-all;font-size:13px}
+button{cursor:pointer;border:1px solid #d0d7de;background:#f6f8fa;border-radius:6px;padding:4px 10px;font-size:13px;margin:2px}
+button:hover{background:#eaeef2}
+input{width:100%;box-sizing:border-box;padding:8px 10px;font-size:15px;border:1px solid #d0d7de;border-radius:6px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{border-bottom:1px solid #eee;padding:6px 4px;text-align:left;vertical-align:middle}
+td .app{white-space:nowrap}
+.note{color:#666;font-size:13px}
+#status{margin:12px 0}
+</style>
+</head>
+<body>
+<h1>proxy-rules 一键导入</h1>
+<div id="status"></div>
+<div id="main"></div>
+<p class="note"><a href="https://github.com/aaronaevum/proxy-rules#readme">← 返回仓库 README</a></p>
+<script>
+var FILES = ["115", "12306", "17173", "178", "2kgames", "360", "36kr", "3dm", "4399", "51job", "58", "6park", "9news", "9to5", "abc", "abematv", "accuweather", "acer", "acfun", "adblock", "adidas", "adobe", "adobe-firefly", "afdian", "afp", "ai", "aiqicha", "airchina", "akamai", "ali213", "alibaba", "alibaba-ai", "alipay", "aljazeera", "all4", "amazon", "amazon-q", "amd", "anaconda", "anandtech", "antutu", "apkcombo", "apkpure", "apple", "applenews", "appletv", "asahi", "atlassian", "augment-code", "bahamut", "baidu", "baidu-ai", "bbc", "bbciplayer", "bestbuy", "bestv", "bilibili", "bilibilihmt", "bilibiliintl", "binance", "bing", "black-forest-labs", "blizzard", "bloomberg", "blued", "bmw", "boc", "bocom", "bolt", "bootcss", "britboxuk", "bytedance", "bytedance-ai", "cabletv", "caixinchuanmei", "camera360", "canon", "cbs", "ccb", "cctv", "ceb", "cerebras", "cgb", "character-ai", "china", "chinamedia", "chinamobile", "chinanews", "chinaonekeylogin", "chinatelecom", "chinaunicom", "cht", "chutes", "cisco", "civitai", "claude", "claudeai", "cline", "clipdrop", "cloudflare", "cloudflare-ai", "clubhouse", "cmb", "CN-REGION", "cnet", "cnki", "cnn", "coderabbit", "cohere", "comfyui", "command-code", "continue", "coolapk", "copilot", "crewai", "crypto", "csdn", "cursor", "dailymail", "dailymotion", "dangdang", "dazn", "deepinfra", "deepseek", "deezer", "dell", "descript", "developer", "devin", "dia-browser", "didi", "dify", "digitalocean", "dingxiangyuan", "discord", "discoveryplus", "disneyplus", "disqus", "dmm", "docker", "douban", "douyin", "douyu", "dropbox", "dubox", "duck-ai", "duckduckgo", "duolingo", "duowan", "ea", "eastmoney", "ebay", "ehgallery", "eigent", "eleme", "elevenlabs", "emby", "emojipedia", "encoretvb", "epic", "espn", "f1", "facebook", "factory", "fanfou", "fenghuangwang", "figma", "fireworks-ai", "flipboard", "foxnow", "friday", "fubotv", "gamedownload", "gamma", "garena", "geely", "gemini", "genspark", "gettyimages", "gigabyte", "gitbook", "gitee", "github", "gitlab", "gog", "google", "googlecn", "googleearth", "googlefcm", "grammarly", "groq", "gucci", "h2o-ai", "hainanhangkong", "hamivideo", "hashicorp", "haveibeenpwned", "hbo", "hbo_go_hkg", "hermes-agent", "heroku", "heygen", "heytap", "hkbn", "hkgolden", "hkopentv", "hoyoverse", "hp", "huawei", "huffpost", "huggingface", "hulu", "hulujapan", "hunantv", "hupu", "huya", "hwtv", "ibm", "icbc", "ideogram", "ifanr", "iflytek", "ikea", "imdb", "imgur", "inflection", "instagram", "intel", "intercom", "iqiyi", "iqiyihmt", "iqiyiintl", "italkbb", "itv", "iwara", "japonx", "jasper", "jd", "jetbrains", "jetbrains-ai", "jfrog", "jianshu", "jinjiangwenxue", "joox", "jquery", "jsdelivr", "kakaotalk", "kantv", "keep", "kilo", "kingsoft", "kiro", "kkbox", "kktv", "kuaidi100", "kuaishou", "langchain", "lanzouyun", "lastfm", "lastpass", "lenovo", "leonardo-ai", "letv", "lg", "limelight", "line", "linetv", "linguee", "linkedin", "litv", "lmarena", "lmstudio", "logitech", "lovable", "lovart", "luma-ai", "mailru", "manus", "marketing", "mcdonalds", "mega", "meitu", "meituan", "meizu", "meta-ai", "mewatch", "mgtvtv", "mi", "microsoft", "midjourney", "migu", "minimax", "mistral-ai", "miuiprivacy", "modelscope", "mogujie", "mojitianqi", "momoshop", "moonshot-ai", "moov", "mozilla", "muse", "my5", "mytvsuper", "nasddns", "naver", "navertv", "nbc", "netease", "neteasemusic", "netflix", "nga", "niconico", "nike", "nikkei", "nintendo", "nivodtv", "notion", "novita-ai", "nowe", "npmjs", "nvidia", "nypost", "nytimes", "olevod", "ollama", "onedrive", "oneplus", "openai", "openart", "openclaw", "opencode", "openrouter", "opera", "oppo", "oracle", "origin", "otter-ai", "overcast", "pandora", "paramountplus", "patreon", "paypal", "pbs", "pccw", "pchome", "pdd", "peacock", "perplexity", "phind", "pika", "pikpak", "pinduoduo", "pingan", "pinterest", "pixiv", "playstation", "poe", "ppio", "pptv", "pptvpplive", "privatetracker", "protonmail", "psbc", "qingcloud", "qiniuyun", "qobuz", "qoder", "qualcomm", "rakuten", "razer", "recraft", "reddit", "replicate", "replit", "riot", "rockstar", "rthk", "runway", "salesforce", "samsung", "scholar", "sfexpress", "shopee", "shopify", "siliconflow", "sina", "skygo", "slack", "slideshare", "sling", "smartone", "snap", "sohu", "sohusogo", "sony", "soufang", "soundcloud", "sourceforge", "sourcegraph", "spark", "speedtest", "SpeedtestChina", "SpeedtestInternational", "spotify", "stability-ai", "stackexchange", "starbucks", "steam", "steamcn", "steamregioncheck", "stepfun", "stripe", "suning", "suno", "supercell", "synology", "synthesia", "tabnine", "taiwangood", "taptap", "tcl", "teamviewer", "telegram", "tencent", "tencent-ai", "tencentlolm", "tencentvideo", "terabox", "tesla", "thomsonreuters", "threads", "tidal", "tigerfintech", "tiktok", "tmdb", "together-ai", "tongcheng", "truthsocial", "tumblr", "tvb", "tver", "twitch", "twitter", "ubisoft", "uc", "ucloud", "udio", "unionpay", "unity", "upyun", "v0", "vancl", "vercel", "verizon", "vidoltv", "vikacg", "viki", "vimeo", "vip", "vipshop", "visa", "viutv", "vivo", "vk", "voa", "volcengine-ai", "wangsukeji", "wanmeishijie", "wechat", "weibo", "wenjuanxing", "westerndigital", "whatsapp", "wikipedia", "windsurf", "wix", "wordpress", "x-ai", "xbox", "xiaohongshu", "xiaomi", "xiaomi-ai", "xiecheng", "ximalaya", "xueersi", "xueqiu", "xunlei", "yandex", "you", "youku", "youmind", "youtube", "youtubemusic", "youzan", "yuanfudao", "yyets", "zalo", "zed", "zeetv", "zendesk", "zhangyue", "zhanqi", "zhihu", "zhipu-ai", "zhongxingtongxun", "zoho", "zoom"];
+var APPS = {
+  loon:  {label:"Loon",        client:"Loon",        ext:"list"},
+  clash: {label:"Clash",       client:"Clash",       ext:"yaml"},
+  surge: {label:"Surge",       client:"Surge",       ext:"list"},
+  qx:    {label:"Quantumult X",client:"QuantumultX", ext:"list"},
+  egern: {label:"Egern",       client:"Egern",       ext:"yaml"}
+};
+var RAW_BASE = "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/";
+
+function rawUrl(app, file){
+  var a = APPS[app];
+  return RAW_BASE + a.client + "/" + file + "." + a.ext;
+}
+function schemeUrl(app, file){
+  var raw = rawUrl(app, file);
+  if (app === "loon")  return "loon://import?rules=" + encodeURIComponent(raw);
+  if (app === "clash") return "clash://install-config?url=" + encodeURIComponent(raw);
+  if (app === "surge") return "surge:///install-config?url=" + encodeURIComponent(raw);
+  if (app === "qx")    return "quantumult-x:///add-resource?remote-resource=" +
+    encodeURIComponent(JSON.stringify({filter_remote:[raw + ", tag=" + file]}));
+  return null; // egern: no verified per-rule scheme
+}
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+function copyText(t, btn){
+  function done(){ if (btn) btn.textContent = "已复制"; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(t).then(done, function(){ fallbackCopy(t); done(); });
+  } else { fallbackCopy(t); done(); }
+}
+function fallbackCopy(t){
+  var ta = document.createElement("textarea");
+  ta.value = t; document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); } catch(e) {}
+  document.body.removeChild(ta);
+}
+
+function showRedirect(app, file){
+  var st = document.getElementById("status");
+  var main = document.getElementById("main");
+  if (!APPS[app]) {
+    st.innerHTML = "<p>未知的 App 参数：<code>" + esc(app || "") + "</code>，请从下面的列表重新选择。</p>";
+    showIndex(); return;
+  }
+  if (FILES.indexOf(file) === -1) {
+    st.innerHTML = "<p>找不到这个规则文件：<code>" + esc(file || "") + "</code>，请从下面的列表重新选择。</p>";
+    showIndex(); return;
+  }
+  var raw = rawUrl(app, file);
+  var label = APPS[app].label;
+  if (app === "egern") {
+    st.innerHTML = "<p><b>" + esc(file) + "</b> · Egern</p>" +
+      "<p>Egern 没有可用的单条规则一键导入协议，请复制下面的 Raw 链接，在 Egern 配置里以 rule_set 引用此链接。</p>";
+    main.innerHTML = "<p>Raw 链接：<br><code id='raw'>" + esc(raw) + "</code></p>" +
+      "<p><button id='copy'>复制 Raw 链接</button> " +
+      "<a href='" + esc(raw) + "'>在浏览器里打开 Raw 链接</a></p>";
+    document.getElementById("copy").onclick = function(){ copyText(raw, this); };
+    return;
+  }
+  var url = schemeUrl(app, file);
+  st.innerHTML = "<p>正在打开 <b>" + esc(label) + "</b> 导入 <b>" + esc(file) + "</b>…</p>" +
+    "<p class='note'>如果 App 没有自动打开，点下面的链接再试一次，或直接复制 Raw 链接手动导入。</p>";
+  main.innerHTML = "<p><a href='" + esc(url) + "'>点我重新打开 " + esc(label) + "</a></p>" +
+    "<p>Raw 链接：<br><code id='raw'>" + esc(raw) + "</code></p>" +
+    "<p><button id='copy'>复制 Raw 链接</button> " +
+    "<a href='" + esc(raw) + "'>在浏览器里打开 Raw 链接</a></p>";
+  document.getElementById("copy").onclick = function(){ copyText(raw, this); };
+  window.location.href = url;
+}
+
+function showIndex(){
+  var main = document.getElementById("main");
+  main.innerHTML = "<p>共 508 个规则文件，点 App 按钮一键导入（先在 GitHub Pages 打开本页，再跳到对应 App）。</p>" +
+    "<input id='q' type='search' placeholder='搜索文件名，如 telegram、speedtest…' autocomplete='off'>" +
+    "<table><thead><tr><th>文件</th><th>Loon</th><th>Clash</th><th>Surge</th><th>QX</th><th>Egern</th></tr></thead><tbody id='rows'></tbody></table>";
+  var rows = document.getElementById("rows");
+  function render(filter){
+    var f = (filter || "").toLowerCase();
+    var out = "";
+    for (var i = 0; i < FILES.length; i++) {
+      var name = FILES[i];
+      if (f && name.toLowerCase().indexOf(f) === -1) continue;
+      out += "<tr><td><code>" + esc(name) + "</code></td>";
+      ["loon","clash","surge","qx","egern"].forEach(function(app){
+        out += "<td class='app'><a href='?app=" + app + "&file=" + encodeURIComponent(name) + "'>" +
+          (app === "egern" ? "Raw" : "导入") + "</a></td>";
+      });
+      out += "</tr>";
+    }
+    rows.innerHTML = out || "<tr><td colspan='6'>没有匹配的文件。</td></tr>";
+  }
+  render("");
+  document.getElementById("q").addEventListener("input", function(){ render(this.value); });
+}
+
+var params = new URLSearchParams(window.location.search);
+var app = params.get("app"), file = params.get("file");
+if (app && file) showRedirect(app, file);
+else showIndex();
+</script>
+</body>
+</html>
