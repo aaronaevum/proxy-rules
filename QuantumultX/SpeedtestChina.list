@@ -1,0 +1,94 @@
+# SpeedtestChina — China Ookla Speedtest servers (cc=CN)
+# Intended policy: DIRECT (measure local broadband, not through a proxy)
+# Source: gist holotr/57f19258284da2376b902657c098b6ed (speedtestCN) — checked 2026-11-22
+# Filtered strictly by cc="CN" in the server tag: 83 servers in the gist, ALL included
+# (under the 250-host cap, so no truncation). 79 domain hosts as DOMAIN (exact host),
+# 4 bare-IP hosts as IP-CIDR /32. speedtest05.fpt.vn is kept: its gist tag is cc="CN"
+# even though its name is Hong Kong. DOMAIN-SUFFIX,speedtest.cn added: speedtest.cn is
+# 测速网, the China speed-test site (verified by web search 2026-11-22).
+# Sorted alphabetically. Hosts are exact DOMAIN, not suffix — these are specific servers.
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy is the track's intended policy (DIRECT); change it to your own policy group if needed.
+HOST-SUFFIX,speedtest.cn,DIRECT
+HOST,4g.xj169.com,DIRECT
+HOST,4glianyungang1.speedtest.jsinfo.net,DIRECT
+HOST,4gsuzhou1.speedtest.jsinfo.net,DIRECT
+HOST,5g.shunicomtest.com,DIRECT
+HOST,5g.unicomjnwy.com,DIRECT
+HOST,5ghenan.ha.chinamobile.com,DIRECT
+HOST,5gnanjing.speedtest.jsinfo.net,DIRECT
+HOST,5gtest.hl.chinamobile.com,DIRECT
+HOST,bj3.unicomtest.com,DIRECT
+HOST,changzhou.bestlink.com.cn,DIRECT
+HOST,cmnet-speed.com,DIRECT
+HOST,cmshqzst.com,DIRECT
+HOST,hz5gsp2.zj186.com,DIRECT
+HOST,lanzhouunicom.com,DIRECT
+HOST,ltetest1.139site.com,DIRECT
+HOST,ltetest3.139site.com,DIRECT
+HOST,mygod998.vicp.net,DIRECT
+HOST,nmgspeedtest1.ffcs.cn,DIRECT
+HOST,nxlt5g.icu,DIRECT
+HOST,owa.eastcom-sw.com,DIRECT
+HOST,speed.cqtelecom.com.cn,DIRECT
+HOST,speed4.gxmenjin.com,DIRECT
+HOST,speedtest-dku.oit.duke.edu,DIRECT
+HOST,speedtest.75510010.com,DIRECT
+HOST,speedtest.bajianjun.com,DIRECT
+HOST,speedtest.bmcc.com.cn,DIRECT
+HOST,speedtest.cqwin.com,DIRECT
+HOST,speedtest.nc.jx.chinamobile.com,DIRECT
+HOST,speedtest.nx.chinamobile.com,DIRECT
+HOST,speedtest.one-punch.win,DIRECT
+HOST,speedtest.open189.net,DIRECT
+HOST,speedtest.shunicomtest.com,DIRECT
+HOST,speedtest.zjmobile.com,DIRECT
+HOST,speedtest01.hn165.com,DIRECT
+HOST,speedtest02.hn165.com,DIRECT
+HOST,speedtest02.js165.com,DIRECT
+HOST,speedtest05.fpt.vn,DIRECT
+HOST,speedtest1.ah.chinamobile.com,DIRECT
+HOST,speedtest1.ah163.com,DIRECT
+HOST,speedtest1.cqccn.com,DIRECT
+HOST,speedtest1.fj.chinamobile.com,DIRECT
+HOST,speedtest1.gd.chinamobile.com,DIRECT
+HOST,speedtest1.gs.chinamobile.com,DIRECT
+HOST,speedtest1.gx.chinamobile.com,DIRECT
+HOST,speedtest1.gz.chinamobile.com,DIRECT
+HOST,speedtest1.gzuni.com,DIRECT
+HOST,speedtest1.he.chinamobile.com,DIRECT
+HOST,speedtest1.hi.chinamobile.com,DIRECT
+HOST,speedtest1.jlinfo.jl.cn,DIRECT
+HOST,speedtest1.ln.chinamobile.com,DIRECT
+HOST,speedtest1.nx.chinamobile.com,DIRECT
+HOST,speedtest1.online.sh.cn,DIRECT
+HOST,speedtest1.sc.189.cn,DIRECT
+HOST,speedtest1.sc.chinamobile.com,DIRECT
+HOST,speedtest1.sd.huawei.com,DIRECT
+HOST,speedtest1.sn.chinamobile.com,DIRECT
+HOST,speedtest1.tj.chinamobile.com,DIRECT
+HOST,speedtest1.wangjia.net,DIRECT
+HOST,speedtest1.xz.chinamobile.com,DIRECT
+HOST,speedtest1.yncuc.net,DIRECT
+HOST,speedtest2.ah.chinamobile.com,DIRECT
+HOST,speedtest2.cq.chinamobile.com,DIRECT
+HOST,speedtest2.hn.chinamobile.com,DIRECT
+HOST,speedtest2.sc.chinamobile.com,DIRECT
+HOST,speedtest2.sd.huawei.com,DIRECT
+HOST,speedtest3.gd.chinamobile.com,DIRECT
+HOST,speedtest3.nm.chinamobile.com,DIRECT
+HOST,speedtest3.online.tj.cn,DIRECT
+HOST,speedtest3.sd.huawei.com,DIRECT
+HOST,speedtest4.nm.chinamobile.com,DIRECT
+HOST,speedtest4.sh.chinamobile.com,DIRECT
+HOST,speedtest6.xj.chinamobile.com,DIRECT
+HOST,testsx.njgean.com,DIRECT
+HOST,upload1.testspeed.kaopuyun.com,DIRECT
+HOST,vipspeedtest1.wuhan.net.cn,DIRECT
+HOST,vipspeedtest8.wuhan.net.cn,DIRECT
+HOST,www.gdspeedtest.com,DIRECT
+HOST,www2.unicomtest.com,DIRECT
+HOST,xatest.wo-xa.com,DIRECT
+IP-CIDR,112.122.10.26/32,DIRECT
+IP-CIDR,113.57.249.2/32,DIRECT
+IP-CIDR,121.31.15.130/32,DIRECT
+IP-CIDR,122.229.136.10/32,DIRECT

@@ -1,0 +1,17 @@
+# SpeedtestInternational — international Ookla Speedtest platform
+# Intended policy: PROXY (international node)
+# Source: Loon/speedtest.list (blackmatrix7/ios_rule_script rule/Loon/Speedtest/Speedtest.list) — checked 2026-11-17
+# Dropped the broad DOMAIN-KEYWORD,speedtest from the source: it would also match
+# China servers, which belong in SpeedtestChina (DIRECT). Platform domains only:
+# fast.com, ooklaserver.net, speed.cloudflare.com, speed.dler.io, speedtest.co,
+# speedtest.net, speedtestcustom.com. Subdomains of speedtest.net (c./www./api./
+# cli./ipv6.) are already covered by DOMAIN-SUFFIX,speedtest.net — not listed separately.
+# Note: Egern format — rules: with policy = track's intended policy (PROXY); change it to your own policy group if needed.
+rules:
+  - DOMAIN-SUFFIX,fast.com,PROXY
+  - DOMAIN-SUFFIX,ooklaserver.net,PROXY
+  - DOMAIN-SUFFIX,speed.cloudflare.com,PROXY
+  - DOMAIN-SUFFIX,speed.dler.io,PROXY
+  - DOMAIN-SUFFIX,speedtest.co,PROXY
+  - DOMAIN-SUFFIX,speedtest.net,PROXY
+  - DOMAIN-SUFFIX,speedtestcustom.com,PROXY
