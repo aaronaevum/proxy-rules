@@ -1,0 +1,3901 @@
+# Aaron 的 Loon 配置 → Clash 懒人配置（2026-11-22）
+# 按 Aaron iPhone 上 Loon 配置的结构翻译：全球 + 14 个地区测速组 + 10 个服务组。
+# 订阅链接已替换为占位符，导入后把 https://YOUR-SUBSCRIPTION-URL-HERE 换成你自己的订阅链接。
+# 508 个规则文件全部接好（本仓库 raw 链接）；adblock → REJECT 是唯一与原配置不同的地方（原配置没有广告拦截组）。
+# LAN_SPLITTER 在本仓库无对应文件，局域网走下面的 skip 段直连。本地 emby 等规则保留在 rules 开头。
+# 策略组：全球 / 抖音 / 小红书 / AI / TikTok / Netflix / X / Telegram / WhatsApp / YouTube / Zalo / 14 个地区组。
+
+port: 7890
+socks-port: 7891
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: redir-host
+  nameserver: [223.5.5.5, 114.114.114.114, 8.8.8.8, 1.1.1.1]
+  fallback: [8.8.8.8, 1.1.1.1]
+proxies: []  # 节点来自下面的 proxy-providers 订阅
+proxy-providers:
+  "vip 自动更新.yaml":
+    type: http
+    url: "https://YOUR-SUBSCRIPTION-URL-HERE"
+    path: ./providers/provider-1.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 300
+  "43f75f13e5385308":
+    type: http
+    url: "https://YOUR-SUBSCRIPTION-URL-HERE"
+    path: ./providers/provider-2.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 300
+  # 以下订阅在 Aaron 的 Loon 里是停用的，需要时取消注释并填入订阅链接：1188588259d48904
+  # "1188588259d48904":
+  #   type: http
+  #   url: "https://YOUR-SUBSCRIPTION-URL-HERE"
+  #   path: ./providers/disabled.yaml
+  #   interval: 3600
+  # 以下订阅在 Aaron 的 Loon 里是停用的，需要时取消注释并填入订阅链接：edgetunnel
+  # "edgetunnel":
+  #   type: http
+  #   url: "https://YOUR-SUBSCRIPTION-URL-HERE"
+  #   path: ./providers/disabled.yaml
+  #   interval: 3600
+  # 以下订阅在 Aaron 的 Loon 里是停用的，需要时取消注释并填入订阅链接：良心云
+  # "良心云":
+  #   type: http
+  #   url: "https://YOUR-SUBSCRIPTION-URL-HERE"
+  #   path: ./providers/disabled.yaml
+  #   interval: 3600
+proxy-groups:
+  - name: 全球
+    type: select
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+  - name: 香港
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇭🇰|HK|HKG|Hong\s*Kong|香港|港)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 澳门
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇲🇴|MO|MAC|MFM|Macau|Macao|澳门|澳門)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 台湾
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇹🇼|TW|TWN|Taiwan|台北|Taipei|高雄|Kaohsiung|台湾|臺灣)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 韩国
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇰🇷|KR|KOR|Korea|South\s*Korea|韩国|韓國|首尔|Seoul)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 美国
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇺🇸|USA?|United\s*States|America|American|美(国|西)|洛杉矶|Los\s*Angeles|LA|硅谷|Silicon|西雅图|Seattle|纽约|New\s*York|NYC)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 越南
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇻🇳|VN|VNM|Vietnam|Viet\s*Nam|越南|河内|Hanoi|胡志明|Ho\s*Chi\s*Minh)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 英国
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇬🇧|UK|GB|GBR|United\s*Kingdom|Britain|England|英国|伦敦|London)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 法国
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇫🇷|FR|FRA|France|法国|巴黎|Paris)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 德国
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇩🇪|DE|GER|Germany|德国|法兰克福|Frankfurt|柏林|Berlin)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 日本
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇯🇵|JP|JPN|Japan|日本|东京|Tokyo|大阪|Osaka)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 新加坡
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇸🇬|SG|SGP|Singapore|新加坡)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 加拿大
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇨🇦|CA|CAN|Canada|加拿大|多伦多|Toronto|温哥华|Vancouver)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 马来西亚
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇲🇾|MY|MYS|Malaysia|马来西亚|吉隆坡|Kuala\s*Lumpur)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 印度尼西亚
+    type: url-test
+    use:
+      - "vip 自动更新.yaml"
+      - "43f75f13e5385308"
+    filter: '(?i)(🇮🇩|ID|IDN|Indonesia|印度尼西亚|印尼|雅加达|Jakarta|巴厘岛|Bali)'
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 20
+  - name: 抖音
+    type: select
+    proxies:
+      - "DIRECT"
+      - "香港"
+      - "澳门"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "英国"
+      - "越南"
+      - "法国"
+      - "德国"
+      - "日本"
+      - "新加坡"
+      - "加拿大"
+      - "马来西亚"
+      - "印度尼西亚"
+  - name: 小红书
+    type: select
+    proxies:
+      - "DIRECT"
+      - "香港"
+      - "澳门"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "越南"
+      - "英国"
+      - "法国"
+      - "德国"
+      - "日本"
+      - "新加坡"
+      - "加拿大"
+      - "马来西亚"
+      - "印度尼西亚"
+  - name: AI
+    type: select
+    proxies:
+      - "全球"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "越南"
+      - "新加坡"
+      - "马来西亚"
+      - "日本"
+  - name: TikTok
+    type: select
+    proxies:
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "越南"
+      - "英国"
+      - "法国"
+      - "德国"
+      - "日本"
+      - "新加坡"
+      - "加拿大"
+      - "马来西亚"
+      - "印度尼西亚"
+  - name: Netflix
+    type: select
+    proxies:
+      - "全球"
+      - "香港"
+      - "澳门"
+      - "台湾"
+      - "韩国"
+      - "新加坡"
+      - "日本"
+      - "越南"
+      - "马来西亚"
+      - "美国"
+  - name: X
+    type: select
+    proxies:
+      - "香港"
+      - "澳门"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "越南"
+      - "英国"
+      - "法国"
+      - "德国"
+      - "日本"
+      - "新加坡"
+      - "加拿大"
+      - "马来西亚"
+      - "印度尼西亚"
+  - name: Telegram
+    type: select
+    proxies:
+      - "香港"
+      - "澳门"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "越南"
+      - "英国"
+      - "法国"
+      - "德国"
+      - "新加坡"
+      - "日本"
+      - "加拿大"
+      - "马来西亚"
+      - "印度尼西亚"
+  - name: WhatsApp
+    type: select
+    proxies:
+      - "香港"
+      - "澳门"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "越南"
+      - "英国"
+      - "法国"
+      - "德国"
+      - "日本"
+      - "新加坡"
+      - "加拿大"
+      - "马来西亚"
+  - name: YouTube
+    type: select
+    proxies:
+      - "香港"
+      - "澳门"
+      - "台湾"
+      - "韩国"
+      - "越南"
+      - "美国"
+      - "英国"
+      - "法国"
+      - "德国"
+      - "日本"
+      - "马来西亚"
+      - "新加坡"
+      - "加拿大"
+      - "印度尼西亚"
+  - name: Zalo
+    type: select
+    proxies:
+      - "越南"
+rule-providers:
+  "115":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/115.yaml"
+    path: ./rules/115.yaml
+    interval: 86400
+  "12306":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/12306.yaml"
+    path: ./rules/12306.yaml
+    interval: 86400
+  "17173":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/17173.yaml"
+    path: ./rules/17173.yaml
+    interval: 86400
+  "178":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/178.yaml"
+    path: ./rules/178.yaml
+    interval: 86400
+  "2kgames":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/2kgames.yaml"
+    path: ./rules/2kgames.yaml
+    interval: 86400
+  "360":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/360.yaml"
+    path: ./rules/360.yaml
+    interval: 86400
+  "36kr":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/36kr.yaml"
+    path: ./rules/36kr.yaml
+    interval: 86400
+  "3dm":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/3dm.yaml"
+    path: ./rules/3dm.yaml
+    interval: 86400
+  "4399":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/4399.yaml"
+    path: ./rules/4399.yaml
+    interval: 86400
+  "51job":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/51job.yaml"
+    path: ./rules/51job.yaml
+    interval: 86400
+  "58":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/58.yaml"
+    path: ./rules/58.yaml
+    interval: 86400
+  "6park":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/6park.yaml"
+    path: ./rules/6park.yaml
+    interval: 86400
+  "9news":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/9news.yaml"
+    path: ./rules/9news.yaml
+    interval: 86400
+  "9to5":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/9to5.yaml"
+    path: ./rules/9to5.yaml
+    interval: 86400
+  "CN-REGION":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/CN-REGION.yaml"
+    path: ./rules/CN-REGION.yaml
+    interval: 86400
+  "SpeedtestChina":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/SpeedtestChina.yaml"
+    path: ./rules/SpeedtestChina.yaml
+    interval: 86400
+  "SpeedtestInternational":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/SpeedtestInternational.yaml"
+    path: ./rules/SpeedtestInternational.yaml
+    interval: 86400
+  "abc":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/abc.yaml"
+    path: ./rules/abc.yaml
+    interval: 86400
+  "abematv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/abematv.yaml"
+    path: ./rules/abematv.yaml
+    interval: 86400
+  "accuweather":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/accuweather.yaml"
+    path: ./rules/accuweather.yaml
+    interval: 86400
+  "acer":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/acer.yaml"
+    path: ./rules/acer.yaml
+    interval: 86400
+  "acfun":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/acfun.yaml"
+    path: ./rules/acfun.yaml
+    interval: 86400
+  "adblock":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/adblock.yaml"
+    path: ./rules/adblock.yaml
+    interval: 86400
+  "adidas":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/adidas.yaml"
+    path: ./rules/adidas.yaml
+    interval: 86400
+  "adobe":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/adobe.yaml"
+    path: ./rules/adobe.yaml
+    interval: 86400
+  "adobe-firefly":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/adobe-firefly.yaml"
+    path: ./rules/adobe-firefly.yaml
+    interval: 86400
+  "afdian":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/afdian.yaml"
+    path: ./rules/afdian.yaml
+    interval: 86400
+  "afp":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/afp.yaml"
+    path: ./rules/afp.yaml
+    interval: 86400
+  "ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ai.yaml"
+    path: ./rules/ai.yaml
+    interval: 86400
+  "aiqicha":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/aiqicha.yaml"
+    path: ./rules/aiqicha.yaml
+    interval: 86400
+  "airchina":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/airchina.yaml"
+    path: ./rules/airchina.yaml
+    interval: 86400
+  "akamai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/akamai.yaml"
+    path: ./rules/akamai.yaml
+    interval: 86400
+  "ali213":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ali213.yaml"
+    path: ./rules/ali213.yaml
+    interval: 86400
+  "alibaba":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/alibaba.yaml"
+    path: ./rules/alibaba.yaml
+    interval: 86400
+  "alibaba-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/alibaba-ai.yaml"
+    path: ./rules/alibaba-ai.yaml
+    interval: 86400
+  "alipay":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/alipay.yaml"
+    path: ./rules/alipay.yaml
+    interval: 86400
+  "aljazeera":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/aljazeera.yaml"
+    path: ./rules/aljazeera.yaml
+    interval: 86400
+  "all4":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/all4.yaml"
+    path: ./rules/all4.yaml
+    interval: 86400
+  "amazon":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/amazon.yaml"
+    path: ./rules/amazon.yaml
+    interval: 86400
+  "amazon-q":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/amazon-q.yaml"
+    path: ./rules/amazon-q.yaml
+    interval: 86400
+  "amd":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/amd.yaml"
+    path: ./rules/amd.yaml
+    interval: 86400
+  "anaconda":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/anaconda.yaml"
+    path: ./rules/anaconda.yaml
+    interval: 86400
+  "anandtech":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/anandtech.yaml"
+    path: ./rules/anandtech.yaml
+    interval: 86400
+  "antutu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/antutu.yaml"
+    path: ./rules/antutu.yaml
+    interval: 86400
+  "apkcombo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/apkcombo.yaml"
+    path: ./rules/apkcombo.yaml
+    interval: 86400
+  "apkpure":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/apkpure.yaml"
+    path: ./rules/apkpure.yaml
+    interval: 86400
+  "apple":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/apple.yaml"
+    path: ./rules/apple.yaml
+    interval: 86400
+  "applenews":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/applenews.yaml"
+    path: ./rules/applenews.yaml
+    interval: 86400
+  "appletv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/appletv.yaml"
+    path: ./rules/appletv.yaml
+    interval: 86400
+  "asahi":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/asahi.yaml"
+    path: ./rules/asahi.yaml
+    interval: 86400
+  "atlassian":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/atlassian.yaml"
+    path: ./rules/atlassian.yaml
+    interval: 86400
+  "augment-code":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/augment-code.yaml"
+    path: ./rules/augment-code.yaml
+    interval: 86400
+  "bahamut":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bahamut.yaml"
+    path: ./rules/bahamut.yaml
+    interval: 86400
+  "baidu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/baidu.yaml"
+    path: ./rules/baidu.yaml
+    interval: 86400
+  "baidu-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/baidu-ai.yaml"
+    path: ./rules/baidu-ai.yaml
+    interval: 86400
+  "bbc":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bbc.yaml"
+    path: ./rules/bbc.yaml
+    interval: 86400
+  "bbciplayer":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bbciplayer.yaml"
+    path: ./rules/bbciplayer.yaml
+    interval: 86400
+  "bestbuy":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bestbuy.yaml"
+    path: ./rules/bestbuy.yaml
+    interval: 86400
+  "bestv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bestv.yaml"
+    path: ./rules/bestv.yaml
+    interval: 86400
+  "bilibili":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bilibili.yaml"
+    path: ./rules/bilibili.yaml
+    interval: 86400
+  "bilibilihmt":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bilibilihmt.yaml"
+    path: ./rules/bilibilihmt.yaml
+    interval: 86400
+  "bilibiliintl":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bilibiliintl.yaml"
+    path: ./rules/bilibiliintl.yaml
+    interval: 86400
+  "binance":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/binance.yaml"
+    path: ./rules/binance.yaml
+    interval: 86400
+  "bing":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bing.yaml"
+    path: ./rules/bing.yaml
+    interval: 86400
+  "black-forest-labs":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/black-forest-labs.yaml"
+    path: ./rules/black-forest-labs.yaml
+    interval: 86400
+  "blizzard":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/blizzard.yaml"
+    path: ./rules/blizzard.yaml
+    interval: 86400
+  "bloomberg":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bloomberg.yaml"
+    path: ./rules/bloomberg.yaml
+    interval: 86400
+  "blued":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/blued.yaml"
+    path: ./rules/blued.yaml
+    interval: 86400
+  "bmw":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bmw.yaml"
+    path: ./rules/bmw.yaml
+    interval: 86400
+  "boc":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/boc.yaml"
+    path: ./rules/boc.yaml
+    interval: 86400
+  "bocom":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bocom.yaml"
+    path: ./rules/bocom.yaml
+    interval: 86400
+  "bolt":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bolt.yaml"
+    path: ./rules/bolt.yaml
+    interval: 86400
+  "bootcss":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bootcss.yaml"
+    path: ./rules/bootcss.yaml
+    interval: 86400
+  "britboxuk":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/britboxuk.yaml"
+    path: ./rules/britboxuk.yaml
+    interval: 86400
+  "bytedance":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bytedance.yaml"
+    path: ./rules/bytedance.yaml
+    interval: 86400
+  "bytedance-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/bytedance-ai.yaml"
+    path: ./rules/bytedance-ai.yaml
+    interval: 86400
+  "cabletv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cabletv.yaml"
+    path: ./rules/cabletv.yaml
+    interval: 86400
+  "caixinchuanmei":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/caixinchuanmei.yaml"
+    path: ./rules/caixinchuanmei.yaml
+    interval: 86400
+  "camera360":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/camera360.yaml"
+    path: ./rules/camera360.yaml
+    interval: 86400
+  "canon":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/canon.yaml"
+    path: ./rules/canon.yaml
+    interval: 86400
+  "cbs":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cbs.yaml"
+    path: ./rules/cbs.yaml
+    interval: 86400
+  "ccb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ccb.yaml"
+    path: ./rules/ccb.yaml
+    interval: 86400
+  "cctv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cctv.yaml"
+    path: ./rules/cctv.yaml
+    interval: 86400
+  "ceb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ceb.yaml"
+    path: ./rules/ceb.yaml
+    interval: 86400
+  "cerebras":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cerebras.yaml"
+    path: ./rules/cerebras.yaml
+    interval: 86400
+  "cgb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cgb.yaml"
+    path: ./rules/cgb.yaml
+    interval: 86400
+  "character-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/character-ai.yaml"
+    path: ./rules/character-ai.yaml
+    interval: 86400
+  "china":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/china.yaml"
+    path: ./rules/china.yaml
+    interval: 86400
+  "chinamedia":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/chinamedia.yaml"
+    path: ./rules/chinamedia.yaml
+    interval: 86400
+  "chinamobile":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/chinamobile.yaml"
+    path: ./rules/chinamobile.yaml
+    interval: 86400
+  "chinanews":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/chinanews.yaml"
+    path: ./rules/chinanews.yaml
+    interval: 86400
+  "chinaonekeylogin":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/chinaonekeylogin.yaml"
+    path: ./rules/chinaonekeylogin.yaml
+    interval: 86400
+  "chinatelecom":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/chinatelecom.yaml"
+    path: ./rules/chinatelecom.yaml
+    interval: 86400
+  "chinaunicom":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/chinaunicom.yaml"
+    path: ./rules/chinaunicom.yaml
+    interval: 86400
+  "cht":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cht.yaml"
+    path: ./rules/cht.yaml
+    interval: 86400
+  "chutes":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/chutes.yaml"
+    path: ./rules/chutes.yaml
+    interval: 86400
+  "cisco":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cisco.yaml"
+    path: ./rules/cisco.yaml
+    interval: 86400
+  "civitai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/civitai.yaml"
+    path: ./rules/civitai.yaml
+    interval: 86400
+  "claude":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/claude.yaml"
+    path: ./rules/claude.yaml
+    interval: 86400
+  "claudeai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/claudeai.yaml"
+    path: ./rules/claudeai.yaml
+    interval: 86400
+  "cline":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cline.yaml"
+    path: ./rules/cline.yaml
+    interval: 86400
+  "clipdrop":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/clipdrop.yaml"
+    path: ./rules/clipdrop.yaml
+    interval: 86400
+  "cloudflare":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cloudflare.yaml"
+    path: ./rules/cloudflare.yaml
+    interval: 86400
+  "cloudflare-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cloudflare-ai.yaml"
+    path: ./rules/cloudflare-ai.yaml
+    interval: 86400
+  "clubhouse":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/clubhouse.yaml"
+    path: ./rules/clubhouse.yaml
+    interval: 86400
+  "cmb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cmb.yaml"
+    path: ./rules/cmb.yaml
+    interval: 86400
+  "cnet":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cnet.yaml"
+    path: ./rules/cnet.yaml
+    interval: 86400
+  "cnki":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cnki.yaml"
+    path: ./rules/cnki.yaml
+    interval: 86400
+  "cnn":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cnn.yaml"
+    path: ./rules/cnn.yaml
+    interval: 86400
+  "coderabbit":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/coderabbit.yaml"
+    path: ./rules/coderabbit.yaml
+    interval: 86400
+  "cohere":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cohere.yaml"
+    path: ./rules/cohere.yaml
+    interval: 86400
+  "comfyui":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/comfyui.yaml"
+    path: ./rules/comfyui.yaml
+    interval: 86400
+  "command-code":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/command-code.yaml"
+    path: ./rules/command-code.yaml
+    interval: 86400
+  "continue":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/continue.yaml"
+    path: ./rules/continue.yaml
+    interval: 86400
+  "coolapk":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/coolapk.yaml"
+    path: ./rules/coolapk.yaml
+    interval: 86400
+  "copilot":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/copilot.yaml"
+    path: ./rules/copilot.yaml
+    interval: 86400
+  "crewai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/crewai.yaml"
+    path: ./rules/crewai.yaml
+    interval: 86400
+  "crypto":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/crypto.yaml"
+    path: ./rules/crypto.yaml
+    interval: 86400
+  "csdn":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/csdn.yaml"
+    path: ./rules/csdn.yaml
+    interval: 86400
+  "cursor":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/cursor.yaml"
+    path: ./rules/cursor.yaml
+    interval: 86400
+  "dailymail":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dailymail.yaml"
+    path: ./rules/dailymail.yaml
+    interval: 86400
+  "dailymotion":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dailymotion.yaml"
+    path: ./rules/dailymotion.yaml
+    interval: 86400
+  "dangdang":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dangdang.yaml"
+    path: ./rules/dangdang.yaml
+    interval: 86400
+  "dazn":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dazn.yaml"
+    path: ./rules/dazn.yaml
+    interval: 86400
+  "deepinfra":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/deepinfra.yaml"
+    path: ./rules/deepinfra.yaml
+    interval: 86400
+  "deepseek":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/deepseek.yaml"
+    path: ./rules/deepseek.yaml
+    interval: 86400
+  "deezer":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/deezer.yaml"
+    path: ./rules/deezer.yaml
+    interval: 86400
+  "dell":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dell.yaml"
+    path: ./rules/dell.yaml
+    interval: 86400
+  "descript":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/descript.yaml"
+    path: ./rules/descript.yaml
+    interval: 86400
+  "developer":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/developer.yaml"
+    path: ./rules/developer.yaml
+    interval: 86400
+  "devin":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/devin.yaml"
+    path: ./rules/devin.yaml
+    interval: 86400
+  "dia-browser":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dia-browser.yaml"
+    path: ./rules/dia-browser.yaml
+    interval: 86400
+  "didi":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/didi.yaml"
+    path: ./rules/didi.yaml
+    interval: 86400
+  "dify":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dify.yaml"
+    path: ./rules/dify.yaml
+    interval: 86400
+  "digitalocean":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/digitalocean.yaml"
+    path: ./rules/digitalocean.yaml
+    interval: 86400
+  "dingxiangyuan":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dingxiangyuan.yaml"
+    path: ./rules/dingxiangyuan.yaml
+    interval: 86400
+  "discord":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/discord.yaml"
+    path: ./rules/discord.yaml
+    interval: 86400
+  "discoveryplus":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/discoveryplus.yaml"
+    path: ./rules/discoveryplus.yaml
+    interval: 86400
+  "disneyplus":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/disneyplus.yaml"
+    path: ./rules/disneyplus.yaml
+    interval: 86400
+  "disqus":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/disqus.yaml"
+    path: ./rules/disqus.yaml
+    interval: 86400
+  "dmm":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dmm.yaml"
+    path: ./rules/dmm.yaml
+    interval: 86400
+  "docker":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/docker.yaml"
+    path: ./rules/docker.yaml
+    interval: 86400
+  "douban":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/douban.yaml"
+    path: ./rules/douban.yaml
+    interval: 86400
+  "douyin":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/douyin.yaml"
+    path: ./rules/douyin.yaml
+    interval: 86400
+  "douyu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/douyu.yaml"
+    path: ./rules/douyu.yaml
+    interval: 86400
+  "dropbox":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dropbox.yaml"
+    path: ./rules/dropbox.yaml
+    interval: 86400
+  "dubox":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/dubox.yaml"
+    path: ./rules/dubox.yaml
+    interval: 86400
+  "duck-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/duck-ai.yaml"
+    path: ./rules/duck-ai.yaml
+    interval: 86400
+  "duckduckgo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/duckduckgo.yaml"
+    path: ./rules/duckduckgo.yaml
+    interval: 86400
+  "duolingo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/duolingo.yaml"
+    path: ./rules/duolingo.yaml
+    interval: 86400
+  "duowan":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/duowan.yaml"
+    path: ./rules/duowan.yaml
+    interval: 86400
+  "ea":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ea.yaml"
+    path: ./rules/ea.yaml
+    interval: 86400
+  "eastmoney":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/eastmoney.yaml"
+    path: ./rules/eastmoney.yaml
+    interval: 86400
+  "ebay":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ebay.yaml"
+    path: ./rules/ebay.yaml
+    interval: 86400
+  "ehgallery":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ehgallery.yaml"
+    path: ./rules/ehgallery.yaml
+    interval: 86400
+  "eigent":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/eigent.yaml"
+    path: ./rules/eigent.yaml
+    interval: 86400
+  "eleme":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/eleme.yaml"
+    path: ./rules/eleme.yaml
+    interval: 86400
+  "elevenlabs":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/elevenlabs.yaml"
+    path: ./rules/elevenlabs.yaml
+    interval: 86400
+  "emby":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/emby.yaml"
+    path: ./rules/emby.yaml
+    interval: 86400
+  "emojipedia":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/emojipedia.yaml"
+    path: ./rules/emojipedia.yaml
+    interval: 86400
+  "encoretvb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/encoretvb.yaml"
+    path: ./rules/encoretvb.yaml
+    interval: 86400
+  "epic":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/epic.yaml"
+    path: ./rules/epic.yaml
+    interval: 86400
+  "espn":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/espn.yaml"
+    path: ./rules/espn.yaml
+    interval: 86400
+  "f1":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/f1.yaml"
+    path: ./rules/f1.yaml
+    interval: 86400
+  "facebook":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/facebook.yaml"
+    path: ./rules/facebook.yaml
+    interval: 86400
+  "factory":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/factory.yaml"
+    path: ./rules/factory.yaml
+    interval: 86400
+  "fanfou":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/fanfou.yaml"
+    path: ./rules/fanfou.yaml
+    interval: 86400
+  "fenghuangwang":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/fenghuangwang.yaml"
+    path: ./rules/fenghuangwang.yaml
+    interval: 86400
+  "figma":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/figma.yaml"
+    path: ./rules/figma.yaml
+    interval: 86400
+  "fireworks-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/fireworks-ai.yaml"
+    path: ./rules/fireworks-ai.yaml
+    interval: 86400
+  "flipboard":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/flipboard.yaml"
+    path: ./rules/flipboard.yaml
+    interval: 86400
+  "foxnow":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/foxnow.yaml"
+    path: ./rules/foxnow.yaml
+    interval: 86400
+  "friday":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/friday.yaml"
+    path: ./rules/friday.yaml
+    interval: 86400
+  "fubotv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/fubotv.yaml"
+    path: ./rules/fubotv.yaml
+    interval: 86400
+  "gamedownload":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gamedownload.yaml"
+    path: ./rules/gamedownload.yaml
+    interval: 86400
+  "gamma":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gamma.yaml"
+    path: ./rules/gamma.yaml
+    interval: 86400
+  "garena":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/garena.yaml"
+    path: ./rules/garena.yaml
+    interval: 86400
+  "geely":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/geely.yaml"
+    path: ./rules/geely.yaml
+    interval: 86400
+  "gemini":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gemini.yaml"
+    path: ./rules/gemini.yaml
+    interval: 86400
+  "genspark":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/genspark.yaml"
+    path: ./rules/genspark.yaml
+    interval: 86400
+  "gettyimages":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gettyimages.yaml"
+    path: ./rules/gettyimages.yaml
+    interval: 86400
+  "gigabyte":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gigabyte.yaml"
+    path: ./rules/gigabyte.yaml
+    interval: 86400
+  "gitbook":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gitbook.yaml"
+    path: ./rules/gitbook.yaml
+    interval: 86400
+  "gitee":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gitee.yaml"
+    path: ./rules/gitee.yaml
+    interval: 86400
+  "github":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/github.yaml"
+    path: ./rules/github.yaml
+    interval: 86400
+  "gitlab":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gitlab.yaml"
+    path: ./rules/gitlab.yaml
+    interval: 86400
+  "gog":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gog.yaml"
+    path: ./rules/gog.yaml
+    interval: 86400
+  "google":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/google.yaml"
+    path: ./rules/google.yaml
+    interval: 86400
+  "googlecn":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/googlecn.yaml"
+    path: ./rules/googlecn.yaml
+    interval: 86400
+  "googleearth":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/googleearth.yaml"
+    path: ./rules/googleearth.yaml
+    interval: 86400
+  "googlefcm":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/googlefcm.yaml"
+    path: ./rules/googlefcm.yaml
+    interval: 86400
+  "grammarly":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/grammarly.yaml"
+    path: ./rules/grammarly.yaml
+    interval: 86400
+  "groq":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/groq.yaml"
+    path: ./rules/groq.yaml
+    interval: 86400
+  "gucci":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/gucci.yaml"
+    path: ./rules/gucci.yaml
+    interval: 86400
+  "h2o-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/h2o-ai.yaml"
+    path: ./rules/h2o-ai.yaml
+    interval: 86400
+  "hainanhangkong":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hainanhangkong.yaml"
+    path: ./rules/hainanhangkong.yaml
+    interval: 86400
+  "hamivideo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hamivideo.yaml"
+    path: ./rules/hamivideo.yaml
+    interval: 86400
+  "hashicorp":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hashicorp.yaml"
+    path: ./rules/hashicorp.yaml
+    interval: 86400
+  "haveibeenpwned":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/haveibeenpwned.yaml"
+    path: ./rules/haveibeenpwned.yaml
+    interval: 86400
+  "hbo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hbo.yaml"
+    path: ./rules/hbo.yaml
+    interval: 86400
+  "hbo_go_hkg":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hbo_go_hkg.yaml"
+    path: ./rules/hbo_go_hkg.yaml
+    interval: 86400
+  "hermes-agent":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hermes-agent.yaml"
+    path: ./rules/hermes-agent.yaml
+    interval: 86400
+  "heroku":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/heroku.yaml"
+    path: ./rules/heroku.yaml
+    interval: 86400
+  "heygen":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/heygen.yaml"
+    path: ./rules/heygen.yaml
+    interval: 86400
+  "heytap":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/heytap.yaml"
+    path: ./rules/heytap.yaml
+    interval: 86400
+  "hkbn":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hkbn.yaml"
+    path: ./rules/hkbn.yaml
+    interval: 86400
+  "hkgolden":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hkgolden.yaml"
+    path: ./rules/hkgolden.yaml
+    interval: 86400
+  "hkopentv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hkopentv.yaml"
+    path: ./rules/hkopentv.yaml
+    interval: 86400
+  "hoyoverse":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hoyoverse.yaml"
+    path: ./rules/hoyoverse.yaml
+    interval: 86400
+  "hp":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hp.yaml"
+    path: ./rules/hp.yaml
+    interval: 86400
+  "huawei":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/huawei.yaml"
+    path: ./rules/huawei.yaml
+    interval: 86400
+  "huffpost":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/huffpost.yaml"
+    path: ./rules/huffpost.yaml
+    interval: 86400
+  "huggingface":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/huggingface.yaml"
+    path: ./rules/huggingface.yaml
+    interval: 86400
+  "hulu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hulu.yaml"
+    path: ./rules/hulu.yaml
+    interval: 86400
+  "hulujapan":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hulujapan.yaml"
+    path: ./rules/hulujapan.yaml
+    interval: 86400
+  "hunantv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hunantv.yaml"
+    path: ./rules/hunantv.yaml
+    interval: 86400
+  "hupu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hupu.yaml"
+    path: ./rules/hupu.yaml
+    interval: 86400
+  "huya":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/huya.yaml"
+    path: ./rules/huya.yaml
+    interval: 86400
+  "hwtv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/hwtv.yaml"
+    path: ./rules/hwtv.yaml
+    interval: 86400
+  "ibm":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ibm.yaml"
+    path: ./rules/ibm.yaml
+    interval: 86400
+  "icbc":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/icbc.yaml"
+    path: ./rules/icbc.yaml
+    interval: 86400
+  "ideogram":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ideogram.yaml"
+    path: ./rules/ideogram.yaml
+    interval: 86400
+  "ifanr":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ifanr.yaml"
+    path: ./rules/ifanr.yaml
+    interval: 86400
+  "iflytek":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/iflytek.yaml"
+    path: ./rules/iflytek.yaml
+    interval: 86400
+  "ikea":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ikea.yaml"
+    path: ./rules/ikea.yaml
+    interval: 86400
+  "imdb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/imdb.yaml"
+    path: ./rules/imdb.yaml
+    interval: 86400
+  "imgur":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/imgur.yaml"
+    path: ./rules/imgur.yaml
+    interval: 86400
+  "inflection":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/inflection.yaml"
+    path: ./rules/inflection.yaml
+    interval: 86400
+  "instagram":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/instagram.yaml"
+    path: ./rules/instagram.yaml
+    interval: 86400
+  "intel":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/intel.yaml"
+    path: ./rules/intel.yaml
+    interval: 86400
+  "intercom":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/intercom.yaml"
+    path: ./rules/intercom.yaml
+    interval: 86400
+  "iqiyi":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/iqiyi.yaml"
+    path: ./rules/iqiyi.yaml
+    interval: 86400
+  "iqiyihmt":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/iqiyihmt.yaml"
+    path: ./rules/iqiyihmt.yaml
+    interval: 86400
+  "iqiyiintl":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/iqiyiintl.yaml"
+    path: ./rules/iqiyiintl.yaml
+    interval: 86400
+  "italkbb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/italkbb.yaml"
+    path: ./rules/italkbb.yaml
+    interval: 86400
+  "itv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/itv.yaml"
+    path: ./rules/itv.yaml
+    interval: 86400
+  "iwara":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/iwara.yaml"
+    path: ./rules/iwara.yaml
+    interval: 86400
+  "japonx":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/japonx.yaml"
+    path: ./rules/japonx.yaml
+    interval: 86400
+  "jasper":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jasper.yaml"
+    path: ./rules/jasper.yaml
+    interval: 86400
+  "jd":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jd.yaml"
+    path: ./rules/jd.yaml
+    interval: 86400
+  "jetbrains":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jetbrains.yaml"
+    path: ./rules/jetbrains.yaml
+    interval: 86400
+  "jetbrains-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jetbrains-ai.yaml"
+    path: ./rules/jetbrains-ai.yaml
+    interval: 86400
+  "jfrog":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jfrog.yaml"
+    path: ./rules/jfrog.yaml
+    interval: 86400
+  "jianshu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jianshu.yaml"
+    path: ./rules/jianshu.yaml
+    interval: 86400
+  "jinjiangwenxue":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jinjiangwenxue.yaml"
+    path: ./rules/jinjiangwenxue.yaml
+    interval: 86400
+  "joox":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/joox.yaml"
+    path: ./rules/joox.yaml
+    interval: 86400
+  "jquery":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jquery.yaml"
+    path: ./rules/jquery.yaml
+    interval: 86400
+  "jsdelivr":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/jsdelivr.yaml"
+    path: ./rules/jsdelivr.yaml
+    interval: 86400
+  "kakaotalk":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kakaotalk.yaml"
+    path: ./rules/kakaotalk.yaml
+    interval: 86400
+  "kantv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kantv.yaml"
+    path: ./rules/kantv.yaml
+    interval: 86400
+  "keep":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/keep.yaml"
+    path: ./rules/keep.yaml
+    interval: 86400
+  "kilo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kilo.yaml"
+    path: ./rules/kilo.yaml
+    interval: 86400
+  "kingsoft":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kingsoft.yaml"
+    path: ./rules/kingsoft.yaml
+    interval: 86400
+  "kiro":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kiro.yaml"
+    path: ./rules/kiro.yaml
+    interval: 86400
+  "kkbox":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kkbox.yaml"
+    path: ./rules/kkbox.yaml
+    interval: 86400
+  "kktv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kktv.yaml"
+    path: ./rules/kktv.yaml
+    interval: 86400
+  "kuaidi100":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kuaidi100.yaml"
+    path: ./rules/kuaidi100.yaml
+    interval: 86400
+  "kuaishou":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/kuaishou.yaml"
+    path: ./rules/kuaishou.yaml
+    interval: 86400
+  "langchain":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/langchain.yaml"
+    path: ./rules/langchain.yaml
+    interval: 86400
+  "lanzouyun":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lanzouyun.yaml"
+    path: ./rules/lanzouyun.yaml
+    interval: 86400
+  "lastfm":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lastfm.yaml"
+    path: ./rules/lastfm.yaml
+    interval: 86400
+  "lastpass":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lastpass.yaml"
+    path: ./rules/lastpass.yaml
+    interval: 86400
+  "lenovo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lenovo.yaml"
+    path: ./rules/lenovo.yaml
+    interval: 86400
+  "leonardo-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/leonardo-ai.yaml"
+    path: ./rules/leonardo-ai.yaml
+    interval: 86400
+  "letv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/letv.yaml"
+    path: ./rules/letv.yaml
+    interval: 86400
+  "lg":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lg.yaml"
+    path: ./rules/lg.yaml
+    interval: 86400
+  "limelight":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/limelight.yaml"
+    path: ./rules/limelight.yaml
+    interval: 86400
+  "line":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/line.yaml"
+    path: ./rules/line.yaml
+    interval: 86400
+  "linetv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/linetv.yaml"
+    path: ./rules/linetv.yaml
+    interval: 86400
+  "linguee":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/linguee.yaml"
+    path: ./rules/linguee.yaml
+    interval: 86400
+  "linkedin":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/linkedin.yaml"
+    path: ./rules/linkedin.yaml
+    interval: 86400
+  "litv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/litv.yaml"
+    path: ./rules/litv.yaml
+    interval: 86400
+  "lmarena":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lmarena.yaml"
+    path: ./rules/lmarena.yaml
+    interval: 86400
+  "lmstudio":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lmstudio.yaml"
+    path: ./rules/lmstudio.yaml
+    interval: 86400
+  "logitech":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/logitech.yaml"
+    path: ./rules/logitech.yaml
+    interval: 86400
+  "lovable":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lovable.yaml"
+    path: ./rules/lovable.yaml
+    interval: 86400
+  "lovart":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/lovart.yaml"
+    path: ./rules/lovart.yaml
+    interval: 86400
+  "luma-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/luma-ai.yaml"
+    path: ./rules/luma-ai.yaml
+    interval: 86400
+  "mailru":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mailru.yaml"
+    path: ./rules/mailru.yaml
+    interval: 86400
+  "manus":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/manus.yaml"
+    path: ./rules/manus.yaml
+    interval: 86400
+  "marketing":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/marketing.yaml"
+    path: ./rules/marketing.yaml
+    interval: 86400
+  "mcdonalds":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mcdonalds.yaml"
+    path: ./rules/mcdonalds.yaml
+    interval: 86400
+  "mega":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mega.yaml"
+    path: ./rules/mega.yaml
+    interval: 86400
+  "meitu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/meitu.yaml"
+    path: ./rules/meitu.yaml
+    interval: 86400
+  "meituan":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/meituan.yaml"
+    path: ./rules/meituan.yaml
+    interval: 86400
+  "meizu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/meizu.yaml"
+    path: ./rules/meizu.yaml
+    interval: 86400
+  "meta-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/meta-ai.yaml"
+    path: ./rules/meta-ai.yaml
+    interval: 86400
+  "mewatch":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mewatch.yaml"
+    path: ./rules/mewatch.yaml
+    interval: 86400
+  "mgtvtv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mgtvtv.yaml"
+    path: ./rules/mgtvtv.yaml
+    interval: 86400
+  "mi":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mi.yaml"
+    path: ./rules/mi.yaml
+    interval: 86400
+  "microsoft":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/microsoft.yaml"
+    path: ./rules/microsoft.yaml
+    interval: 86400
+  "midjourney":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/midjourney.yaml"
+    path: ./rules/midjourney.yaml
+    interval: 86400
+  "migu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/migu.yaml"
+    path: ./rules/migu.yaml
+    interval: 86400
+  "minimax":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/minimax.yaml"
+    path: ./rules/minimax.yaml
+    interval: 86400
+  "mistral-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mistral-ai.yaml"
+    path: ./rules/mistral-ai.yaml
+    interval: 86400
+  "miuiprivacy":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/miuiprivacy.yaml"
+    path: ./rules/miuiprivacy.yaml
+    interval: 86400
+  "modelscope":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/modelscope.yaml"
+    path: ./rules/modelscope.yaml
+    interval: 86400
+  "mogujie":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mogujie.yaml"
+    path: ./rules/mogujie.yaml
+    interval: 86400
+  "mojitianqi":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mojitianqi.yaml"
+    path: ./rules/mojitianqi.yaml
+    interval: 86400
+  "momoshop":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/momoshop.yaml"
+    path: ./rules/momoshop.yaml
+    interval: 86400
+  "moonshot-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/moonshot-ai.yaml"
+    path: ./rules/moonshot-ai.yaml
+    interval: 86400
+  "moov":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/moov.yaml"
+    path: ./rules/moov.yaml
+    interval: 86400
+  "mozilla":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mozilla.yaml"
+    path: ./rules/mozilla.yaml
+    interval: 86400
+  "muse":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/muse.yaml"
+    path: ./rules/muse.yaml
+    interval: 86400
+  "my5":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/my5.yaml"
+    path: ./rules/my5.yaml
+    interval: 86400
+  "mytvsuper":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/mytvsuper.yaml"
+    path: ./rules/mytvsuper.yaml
+    interval: 86400
+  "nasddns":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nasddns.yaml"
+    path: ./rules/nasddns.yaml
+    interval: 86400
+  "naver":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/naver.yaml"
+    path: ./rules/naver.yaml
+    interval: 86400
+  "navertv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/navertv.yaml"
+    path: ./rules/navertv.yaml
+    interval: 86400
+  "nbc":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nbc.yaml"
+    path: ./rules/nbc.yaml
+    interval: 86400
+  "netease":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/netease.yaml"
+    path: ./rules/netease.yaml
+    interval: 86400
+  "neteasemusic":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/neteasemusic.yaml"
+    path: ./rules/neteasemusic.yaml
+    interval: 86400
+  "netflix":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/netflix.yaml"
+    path: ./rules/netflix.yaml
+    interval: 86400
+  "nga":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nga.yaml"
+    path: ./rules/nga.yaml
+    interval: 86400
+  "niconico":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/niconico.yaml"
+    path: ./rules/niconico.yaml
+    interval: 86400
+  "nike":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nike.yaml"
+    path: ./rules/nike.yaml
+    interval: 86400
+  "nikkei":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nikkei.yaml"
+    path: ./rules/nikkei.yaml
+    interval: 86400
+  "nintendo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nintendo.yaml"
+    path: ./rules/nintendo.yaml
+    interval: 86400
+  "nivodtv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nivodtv.yaml"
+    path: ./rules/nivodtv.yaml
+    interval: 86400
+  "notion":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/notion.yaml"
+    path: ./rules/notion.yaml
+    interval: 86400
+  "novita-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/novita-ai.yaml"
+    path: ./rules/novita-ai.yaml
+    interval: 86400
+  "nowe":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nowe.yaml"
+    path: ./rules/nowe.yaml
+    interval: 86400
+  "npmjs":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/npmjs.yaml"
+    path: ./rules/npmjs.yaml
+    interval: 86400
+  "nvidia":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nvidia.yaml"
+    path: ./rules/nvidia.yaml
+    interval: 86400
+  "nypost":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nypost.yaml"
+    path: ./rules/nypost.yaml
+    interval: 86400
+  "nytimes":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/nytimes.yaml"
+    path: ./rules/nytimes.yaml
+    interval: 86400
+  "olevod":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/olevod.yaml"
+    path: ./rules/olevod.yaml
+    interval: 86400
+  "ollama":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ollama.yaml"
+    path: ./rules/ollama.yaml
+    interval: 86400
+  "onedrive":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/onedrive.yaml"
+    path: ./rules/onedrive.yaml
+    interval: 86400
+  "oneplus":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/oneplus.yaml"
+    path: ./rules/oneplus.yaml
+    interval: 86400
+  "openai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/openai.yaml"
+    path: ./rules/openai.yaml
+    interval: 86400
+  "openart":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/openart.yaml"
+    path: ./rules/openart.yaml
+    interval: 86400
+  "openclaw":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/openclaw.yaml"
+    path: ./rules/openclaw.yaml
+    interval: 86400
+  "opencode":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/opencode.yaml"
+    path: ./rules/opencode.yaml
+    interval: 86400
+  "openrouter":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/openrouter.yaml"
+    path: ./rules/openrouter.yaml
+    interval: 86400
+  "opera":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/opera.yaml"
+    path: ./rules/opera.yaml
+    interval: 86400
+  "oppo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/oppo.yaml"
+    path: ./rules/oppo.yaml
+    interval: 86400
+  "oracle":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/oracle.yaml"
+    path: ./rules/oracle.yaml
+    interval: 86400
+  "origin":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/origin.yaml"
+    path: ./rules/origin.yaml
+    interval: 86400
+  "otter-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/otter-ai.yaml"
+    path: ./rules/otter-ai.yaml
+    interval: 86400
+  "overcast":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/overcast.yaml"
+    path: ./rules/overcast.yaml
+    interval: 86400
+  "pandora":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pandora.yaml"
+    path: ./rules/pandora.yaml
+    interval: 86400
+  "paramountplus":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/paramountplus.yaml"
+    path: ./rules/paramountplus.yaml
+    interval: 86400
+  "patreon":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/patreon.yaml"
+    path: ./rules/patreon.yaml
+    interval: 86400
+  "paypal":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/paypal.yaml"
+    path: ./rules/paypal.yaml
+    interval: 86400
+  "pbs":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pbs.yaml"
+    path: ./rules/pbs.yaml
+    interval: 86400
+  "pccw":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pccw.yaml"
+    path: ./rules/pccw.yaml
+    interval: 86400
+  "pchome":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pchome.yaml"
+    path: ./rules/pchome.yaml
+    interval: 86400
+  "pdd":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pdd.yaml"
+    path: ./rules/pdd.yaml
+    interval: 86400
+  "peacock":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/peacock.yaml"
+    path: ./rules/peacock.yaml
+    interval: 86400
+  "perplexity":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/perplexity.yaml"
+    path: ./rules/perplexity.yaml
+    interval: 86400
+  "phind":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/phind.yaml"
+    path: ./rules/phind.yaml
+    interval: 86400
+  "pika":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pika.yaml"
+    path: ./rules/pika.yaml
+    interval: 86400
+  "pikpak":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pikpak.yaml"
+    path: ./rules/pikpak.yaml
+    interval: 86400
+  "pinduoduo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pinduoduo.yaml"
+    path: ./rules/pinduoduo.yaml
+    interval: 86400
+  "pingan":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pingan.yaml"
+    path: ./rules/pingan.yaml
+    interval: 86400
+  "pinterest":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pinterest.yaml"
+    path: ./rules/pinterest.yaml
+    interval: 86400
+  "pixiv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pixiv.yaml"
+    path: ./rules/pixiv.yaml
+    interval: 86400
+  "playstation":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/playstation.yaml"
+    path: ./rules/playstation.yaml
+    interval: 86400
+  "poe":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/poe.yaml"
+    path: ./rules/poe.yaml
+    interval: 86400
+  "ppio":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ppio.yaml"
+    path: ./rules/ppio.yaml
+    interval: 86400
+  "pptv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pptv.yaml"
+    path: ./rules/pptv.yaml
+    interval: 86400
+  "pptvpplive":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/pptvpplive.yaml"
+    path: ./rules/pptvpplive.yaml
+    interval: 86400
+  "privatetracker":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/privatetracker.yaml"
+    path: ./rules/privatetracker.yaml
+    interval: 86400
+  "protonmail":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/protonmail.yaml"
+    path: ./rules/protonmail.yaml
+    interval: 86400
+  "psbc":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/psbc.yaml"
+    path: ./rules/psbc.yaml
+    interval: 86400
+  "qingcloud":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/qingcloud.yaml"
+    path: ./rules/qingcloud.yaml
+    interval: 86400
+  "qiniuyun":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/qiniuyun.yaml"
+    path: ./rules/qiniuyun.yaml
+    interval: 86400
+  "qobuz":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/qobuz.yaml"
+    path: ./rules/qobuz.yaml
+    interval: 86400
+  "qoder":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/qoder.yaml"
+    path: ./rules/qoder.yaml
+    interval: 86400
+  "qualcomm":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/qualcomm.yaml"
+    path: ./rules/qualcomm.yaml
+    interval: 86400
+  "rakuten":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/rakuten.yaml"
+    path: ./rules/rakuten.yaml
+    interval: 86400
+  "razer":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/razer.yaml"
+    path: ./rules/razer.yaml
+    interval: 86400
+  "recraft":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/recraft.yaml"
+    path: ./rules/recraft.yaml
+    interval: 86400
+  "reddit":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/reddit.yaml"
+    path: ./rules/reddit.yaml
+    interval: 86400
+  "replicate":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/replicate.yaml"
+    path: ./rules/replicate.yaml
+    interval: 86400
+  "replit":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/replit.yaml"
+    path: ./rules/replit.yaml
+    interval: 86400
+  "riot":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/riot.yaml"
+    path: ./rules/riot.yaml
+    interval: 86400
+  "rockstar":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/rockstar.yaml"
+    path: ./rules/rockstar.yaml
+    interval: 86400
+  "rthk":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/rthk.yaml"
+    path: ./rules/rthk.yaml
+    interval: 86400
+  "runway":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/runway.yaml"
+    path: ./rules/runway.yaml
+    interval: 86400
+  "salesforce":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/salesforce.yaml"
+    path: ./rules/salesforce.yaml
+    interval: 86400
+  "samsung":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/samsung.yaml"
+    path: ./rules/samsung.yaml
+    interval: 86400
+  "scholar":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/scholar.yaml"
+    path: ./rules/scholar.yaml
+    interval: 86400
+  "sfexpress":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/sfexpress.yaml"
+    path: ./rules/sfexpress.yaml
+    interval: 86400
+  "shopee":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/shopee.yaml"
+    path: ./rules/shopee.yaml
+    interval: 86400
+  "shopify":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/shopify.yaml"
+    path: ./rules/shopify.yaml
+    interval: 86400
+  "siliconflow":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/siliconflow.yaml"
+    path: ./rules/siliconflow.yaml
+    interval: 86400
+  "sina":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/sina.yaml"
+    path: ./rules/sina.yaml
+    interval: 86400
+  "skygo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/skygo.yaml"
+    path: ./rules/skygo.yaml
+    interval: 86400
+  "slack":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/slack.yaml"
+    path: ./rules/slack.yaml
+    interval: 86400
+  "slideshare":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/slideshare.yaml"
+    path: ./rules/slideshare.yaml
+    interval: 86400
+  "sling":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/sling.yaml"
+    path: ./rules/sling.yaml
+    interval: 86400
+  "smartone":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/smartone.yaml"
+    path: ./rules/smartone.yaml
+    interval: 86400
+  "snap":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/snap.yaml"
+    path: ./rules/snap.yaml
+    interval: 86400
+  "sohu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/sohu.yaml"
+    path: ./rules/sohu.yaml
+    interval: 86400
+  "sohusogo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/sohusogo.yaml"
+    path: ./rules/sohusogo.yaml
+    interval: 86400
+  "sony":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/sony.yaml"
+    path: ./rules/sony.yaml
+    interval: 86400
+  "soufang":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/soufang.yaml"
+    path: ./rules/soufang.yaml
+    interval: 86400
+  "soundcloud":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/soundcloud.yaml"
+    path: ./rules/soundcloud.yaml
+    interval: 86400
+  "sourceforge":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/sourceforge.yaml"
+    path: ./rules/sourceforge.yaml
+    interval: 86400
+  "sourcegraph":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/sourcegraph.yaml"
+    path: ./rules/sourcegraph.yaml
+    interval: 86400
+  "spark":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/spark.yaml"
+    path: ./rules/spark.yaml
+    interval: 86400
+  "speedtest":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/speedtest.yaml"
+    path: ./rules/speedtest.yaml
+    interval: 86400
+  "spotify":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/spotify.yaml"
+    path: ./rules/spotify.yaml
+    interval: 86400
+  "stability-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/stability-ai.yaml"
+    path: ./rules/stability-ai.yaml
+    interval: 86400
+  "stackexchange":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/stackexchange.yaml"
+    path: ./rules/stackexchange.yaml
+    interval: 86400
+  "starbucks":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/starbucks.yaml"
+    path: ./rules/starbucks.yaml
+    interval: 86400
+  "steam":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/steam.yaml"
+    path: ./rules/steam.yaml
+    interval: 86400
+  "steamcn":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/steamcn.yaml"
+    path: ./rules/steamcn.yaml
+    interval: 86400
+  "steamregioncheck":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/steamregioncheck.yaml"
+    path: ./rules/steamregioncheck.yaml
+    interval: 86400
+  "stepfun":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/stepfun.yaml"
+    path: ./rules/stepfun.yaml
+    interval: 86400
+  "stripe":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/stripe.yaml"
+    path: ./rules/stripe.yaml
+    interval: 86400
+  "suning":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/suning.yaml"
+    path: ./rules/suning.yaml
+    interval: 86400
+  "suno":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/suno.yaml"
+    path: ./rules/suno.yaml
+    interval: 86400
+  "supercell":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/supercell.yaml"
+    path: ./rules/supercell.yaml
+    interval: 86400
+  "synology":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/synology.yaml"
+    path: ./rules/synology.yaml
+    interval: 86400
+  "synthesia":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/synthesia.yaml"
+    path: ./rules/synthesia.yaml
+    interval: 86400
+  "tabnine":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tabnine.yaml"
+    path: ./rules/tabnine.yaml
+    interval: 86400
+  "taiwangood":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/taiwangood.yaml"
+    path: ./rules/taiwangood.yaml
+    interval: 86400
+  "taptap":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/taptap.yaml"
+    path: ./rules/taptap.yaml
+    interval: 86400
+  "tcl":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tcl.yaml"
+    path: ./rules/tcl.yaml
+    interval: 86400
+  "teamviewer":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/teamviewer.yaml"
+    path: ./rules/teamviewer.yaml
+    interval: 86400
+  "telegram":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/telegram.yaml"
+    path: ./rules/telegram.yaml
+    interval: 86400
+  "tencent":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tencent.yaml"
+    path: ./rules/tencent.yaml
+    interval: 86400
+  "tencent-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tencent-ai.yaml"
+    path: ./rules/tencent-ai.yaml
+    interval: 86400
+  "tencentlolm":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tencentlolm.yaml"
+    path: ./rules/tencentlolm.yaml
+    interval: 86400
+  "tencentvideo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tencentvideo.yaml"
+    path: ./rules/tencentvideo.yaml
+    interval: 86400
+  "terabox":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/terabox.yaml"
+    path: ./rules/terabox.yaml
+    interval: 86400
+  "tesla":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tesla.yaml"
+    path: ./rules/tesla.yaml
+    interval: 86400
+  "thomsonreuters":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/thomsonreuters.yaml"
+    path: ./rules/thomsonreuters.yaml
+    interval: 86400
+  "threads":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/threads.yaml"
+    path: ./rules/threads.yaml
+    interval: 86400
+  "tidal":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tidal.yaml"
+    path: ./rules/tidal.yaml
+    interval: 86400
+  "tigerfintech":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tigerfintech.yaml"
+    path: ./rules/tigerfintech.yaml
+    interval: 86400
+  "tiktok":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tiktok.yaml"
+    path: ./rules/tiktok.yaml
+    interval: 86400
+  "tmdb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tmdb.yaml"
+    path: ./rules/tmdb.yaml
+    interval: 86400
+  "together-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/together-ai.yaml"
+    path: ./rules/together-ai.yaml
+    interval: 86400
+  "tongcheng":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tongcheng.yaml"
+    path: ./rules/tongcheng.yaml
+    interval: 86400
+  "truthsocial":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/truthsocial.yaml"
+    path: ./rules/truthsocial.yaml
+    interval: 86400
+  "tumblr":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tumblr.yaml"
+    path: ./rules/tumblr.yaml
+    interval: 86400
+  "tvb":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tvb.yaml"
+    path: ./rules/tvb.yaml
+    interval: 86400
+  "tver":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/tver.yaml"
+    path: ./rules/tver.yaml
+    interval: 86400
+  "twitch":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/twitch.yaml"
+    path: ./rules/twitch.yaml
+    interval: 86400
+  "twitter":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/twitter.yaml"
+    path: ./rules/twitter.yaml
+    interval: 86400
+  "ubisoft":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ubisoft.yaml"
+    path: ./rules/ubisoft.yaml
+    interval: 86400
+  "uc":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/uc.yaml"
+    path: ./rules/uc.yaml
+    interval: 86400
+  "ucloud":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ucloud.yaml"
+    path: ./rules/ucloud.yaml
+    interval: 86400
+  "udio":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/udio.yaml"
+    path: ./rules/udio.yaml
+    interval: 86400
+  "unionpay":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/unionpay.yaml"
+    path: ./rules/unionpay.yaml
+    interval: 86400
+  "unity":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/unity.yaml"
+    path: ./rules/unity.yaml
+    interval: 86400
+  "upyun":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/upyun.yaml"
+    path: ./rules/upyun.yaml
+    interval: 86400
+  "v0":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/v0.yaml"
+    path: ./rules/v0.yaml
+    interval: 86400
+  "vancl":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vancl.yaml"
+    path: ./rules/vancl.yaml
+    interval: 86400
+  "vercel":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vercel.yaml"
+    path: ./rules/vercel.yaml
+    interval: 86400
+  "verizon":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/verizon.yaml"
+    path: ./rules/verizon.yaml
+    interval: 86400
+  "vidoltv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vidoltv.yaml"
+    path: ./rules/vidoltv.yaml
+    interval: 86400
+  "vikacg":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vikacg.yaml"
+    path: ./rules/vikacg.yaml
+    interval: 86400
+  "viki":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/viki.yaml"
+    path: ./rules/viki.yaml
+    interval: 86400
+  "vimeo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vimeo.yaml"
+    path: ./rules/vimeo.yaml
+    interval: 86400
+  "vip":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vip.yaml"
+    path: ./rules/vip.yaml
+    interval: 86400
+  "vipshop":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vipshop.yaml"
+    path: ./rules/vipshop.yaml
+    interval: 86400
+  "visa":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/visa.yaml"
+    path: ./rules/visa.yaml
+    interval: 86400
+  "viutv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/viutv.yaml"
+    path: ./rules/viutv.yaml
+    interval: 86400
+  "vivo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vivo.yaml"
+    path: ./rules/vivo.yaml
+    interval: 86400
+  "vk":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/vk.yaml"
+    path: ./rules/vk.yaml
+    interval: 86400
+  "voa":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/voa.yaml"
+    path: ./rules/voa.yaml
+    interval: 86400
+  "volcengine-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/volcengine-ai.yaml"
+    path: ./rules/volcengine-ai.yaml
+    interval: 86400
+  "wangsukeji":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/wangsukeji.yaml"
+    path: ./rules/wangsukeji.yaml
+    interval: 86400
+  "wanmeishijie":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/wanmeishijie.yaml"
+    path: ./rules/wanmeishijie.yaml
+    interval: 86400
+  "wechat":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/wechat.yaml"
+    path: ./rules/wechat.yaml
+    interval: 86400
+  "weibo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/weibo.yaml"
+    path: ./rules/weibo.yaml
+    interval: 86400
+  "wenjuanxing":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/wenjuanxing.yaml"
+    path: ./rules/wenjuanxing.yaml
+    interval: 86400
+  "westerndigital":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/westerndigital.yaml"
+    path: ./rules/westerndigital.yaml
+    interval: 86400
+  "whatsapp":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/whatsapp.yaml"
+    path: ./rules/whatsapp.yaml
+    interval: 86400
+  "wikipedia":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/wikipedia.yaml"
+    path: ./rules/wikipedia.yaml
+    interval: 86400
+  "windsurf":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/windsurf.yaml"
+    path: ./rules/windsurf.yaml
+    interval: 86400
+  "wix":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/wix.yaml"
+    path: ./rules/wix.yaml
+    interval: 86400
+  "wordpress":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/wordpress.yaml"
+    path: ./rules/wordpress.yaml
+    interval: 86400
+  "x-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/x-ai.yaml"
+    path: ./rules/x-ai.yaml
+    interval: 86400
+  "xbox":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/xbox.yaml"
+    path: ./rules/xbox.yaml
+    interval: 86400
+  "xiaohongshu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/xiaohongshu.yaml"
+    path: ./rules/xiaohongshu.yaml
+    interval: 86400
+  "xiaomi":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/xiaomi.yaml"
+    path: ./rules/xiaomi.yaml
+    interval: 86400
+  "xiaomi-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/xiaomi-ai.yaml"
+    path: ./rules/xiaomi-ai.yaml
+    interval: 86400
+  "xiecheng":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/xiecheng.yaml"
+    path: ./rules/xiecheng.yaml
+    interval: 86400
+  "ximalaya":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/ximalaya.yaml"
+    path: ./rules/ximalaya.yaml
+    interval: 86400
+  "xueersi":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/xueersi.yaml"
+    path: ./rules/xueersi.yaml
+    interval: 86400
+  "xueqiu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/xueqiu.yaml"
+    path: ./rules/xueqiu.yaml
+    interval: 86400
+  "xunlei":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/xunlei.yaml"
+    path: ./rules/xunlei.yaml
+    interval: 86400
+  "yandex":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/yandex.yaml"
+    path: ./rules/yandex.yaml
+    interval: 86400
+  "you":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/you.yaml"
+    path: ./rules/you.yaml
+    interval: 86400
+  "youku":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/youku.yaml"
+    path: ./rules/youku.yaml
+    interval: 86400
+  "youmind":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/youmind.yaml"
+    path: ./rules/youmind.yaml
+    interval: 86400
+  "youtube":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/youtube.yaml"
+    path: ./rules/youtube.yaml
+    interval: 86400
+  "youtubemusic":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/youtubemusic.yaml"
+    path: ./rules/youtubemusic.yaml
+    interval: 86400
+  "youzan":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/youzan.yaml"
+    path: ./rules/youzan.yaml
+    interval: 86400
+  "yuanfudao":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/yuanfudao.yaml"
+    path: ./rules/yuanfudao.yaml
+    interval: 86400
+  "yyets":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/yyets.yaml"
+    path: ./rules/yyets.yaml
+    interval: 86400
+  "zalo":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zalo.yaml"
+    path: ./rules/zalo.yaml
+    interval: 86400
+  "zed":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zed.yaml"
+    path: ./rules/zed.yaml
+    interval: 86400
+  "zeetv":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zeetv.yaml"
+    path: ./rules/zeetv.yaml
+    interval: 86400
+  "zendesk":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zendesk.yaml"
+    path: ./rules/zendesk.yaml
+    interval: 86400
+  "zhangyue":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zhangyue.yaml"
+    path: ./rules/zhangyue.yaml
+    interval: 86400
+  "zhanqi":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zhanqi.yaml"
+    path: ./rules/zhanqi.yaml
+    interval: 86400
+  "zhihu":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zhihu.yaml"
+    path: ./rules/zhihu.yaml
+    interval: 86400
+  "zhipu-ai":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zhipu-ai.yaml"
+    path: ./rules/zhipu-ai.yaml
+    interval: 86400
+  "zhongxingtongxun":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zhongxingtongxun.yaml"
+    path: ./rules/zhongxingtongxun.yaml
+    interval: 86400
+  "zoho":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zoho.yaml"
+    path: ./rules/zoho.yaml
+    interval: 86400
+  "zoom":
+    type: http
+    behavior: classical
+    url: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Clash/zoom.yaml"
+    path: ./rules/zoom.yaml
+    interval: 86400
+rules:
+  - DOMAIN-SUFFIX,emby.chapanda.site,DIRECT
+  - DOMAIN-SUFFIX,yuchu.yusen.cc.cd,全球
+  - DOMAIN-SUFFIX,emby.di0.uk,DIRECT
+  - DOMAIN-SUFFIX,cc.cd,全球
+  - DOMAIN-SUFFIX,cmecloud.cn,DIRECT
+  - DOMAIN-SUFFIX,guangyacdn.com,DIRECT
+  - DOMAIN-SUFFIX,emby.yusen.cc.cd,全球
+  - RULE-SET,"adblock",REJECT
+  - RULE-SET,"douyin",抖音
+  - RULE-SET,"xiaohongshu",小红书
+  - RULE-SET,"ai",AI
+  - RULE-SET,"alibaba-ai",AI
+  - RULE-SET,"baidu-ai",AI
+  - RULE-SET,"bytedance-ai",AI
+  - RULE-SET,"character-ai",AI
+  - RULE-SET,"civitai",AI
+  - RULE-SET,"claude",AI
+  - RULE-SET,"claudeai",AI
+  - RULE-SET,"cline",AI
+  - RULE-SET,"cloudflare-ai",AI
+  - RULE-SET,"cohere",AI
+  - RULE-SET,"copilot",AI
+  - RULE-SET,"crewai",AI
+  - RULE-SET,"cursor",AI
+  - RULE-SET,"deepseek",AI
+  - RULE-SET,"dify",AI
+  - RULE-SET,"duck-ai",AI
+  - RULE-SET,"fireworks-ai",AI
+  - RULE-SET,"gemini",AI
+  - RULE-SET,"groq",AI
+  - RULE-SET,"h2o-ai",AI
+  - RULE-SET,"jetbrains-ai",AI
+  - RULE-SET,"langchain",AI
+  - RULE-SET,"leonardo-ai",AI
+  - RULE-SET,"luma-ai",AI
+  - RULE-SET,"manus",AI
+  - RULE-SET,"meta-ai",AI
+  - RULE-SET,"minimax",AI
+  - RULE-SET,"mistral-ai",AI
+  - RULE-SET,"moonshot-ai",AI
+  - RULE-SET,"novita-ai",AI
+  - RULE-SET,"ollama",AI
+  - RULE-SET,"openai",AI
+  - RULE-SET,"otter-ai",AI
+  - RULE-SET,"perplexity",AI
+  - RULE-SET,"poe",AI
+  - RULE-SET,"stability-ai",AI
+  - RULE-SET,"tencent-ai",AI
+  - RULE-SET,"together-ai",AI
+  - RULE-SET,"volcengine-ai",AI
+  - RULE-SET,"x-ai",AI
+  - RULE-SET,"xiaomi-ai",AI
+  - RULE-SET,"zhipu-ai",AI
+  - RULE-SET,"tiktok",TikTok
+  - RULE-SET,"netflix",Netflix
+  - RULE-SET,"telegram",Telegram
+  - RULE-SET,"twitter",X
+  - RULE-SET,"whatsapp",WhatsApp
+  - RULE-SET,"youtube",YouTube
+  - RULE-SET,"zalo",Zalo
+  - RULE-SET,"SpeedtestInternational",全球
+  - RULE-SET,"apple",DIRECT
+  - RULE-SET,"microsoft",DIRECT
+  - RULE-SET,"SpeedtestChina",DIRECT
+  - RULE-SET,"CN-REGION",DIRECT
+  - RULE-SET,"china",DIRECT
+  - RULE-SET,"115",全球
+  - RULE-SET,"12306",全球
+  - RULE-SET,"17173",全球
+  - RULE-SET,"178",全球
+  - RULE-SET,"2kgames",全球
+  - RULE-SET,"360",全球
+  - RULE-SET,"36kr",全球
+  - RULE-SET,"3dm",全球
+  - RULE-SET,"4399",全球
+  - RULE-SET,"51job",全球
+  - RULE-SET,"58",全球
+  - RULE-SET,"6park",全球
+  - RULE-SET,"9news",全球
+  - RULE-SET,"9to5",全球
+  - RULE-SET,"abc",全球
+  - RULE-SET,"abematv",全球
+  - RULE-SET,"accuweather",全球
+  - RULE-SET,"acer",全球
+  - RULE-SET,"acfun",全球
+  - RULE-SET,"adidas",全球
+  - RULE-SET,"adobe",全球
+  - RULE-SET,"adobe-firefly",全球
+  - RULE-SET,"afdian",全球
+  - RULE-SET,"afp",全球
+  - RULE-SET,"aiqicha",全球
+  - RULE-SET,"airchina",全球
+  - RULE-SET,"akamai",全球
+  - RULE-SET,"ali213",全球
+  - RULE-SET,"alibaba",全球
+  - RULE-SET,"alipay",全球
+  - RULE-SET,"aljazeera",全球
+  - RULE-SET,"all4",全球
+  - RULE-SET,"amazon",全球
+  - RULE-SET,"amazon-q",全球
+  - RULE-SET,"amd",全球
+  - RULE-SET,"anaconda",全球
+  - RULE-SET,"anandtech",全球
+  - RULE-SET,"antutu",全球
+  - RULE-SET,"apkcombo",全球
+  - RULE-SET,"apkpure",全球
+  - RULE-SET,"applenews",全球
+  - RULE-SET,"appletv",全球
+  - RULE-SET,"asahi",全球
+  - RULE-SET,"atlassian",全球
+  - RULE-SET,"augment-code",全球
+  - RULE-SET,"bahamut",全球
+  - RULE-SET,"baidu",全球
+  - RULE-SET,"bbc",全球
+  - RULE-SET,"bbciplayer",全球
+  - RULE-SET,"bestbuy",全球
+  - RULE-SET,"bestv",全球
+  - RULE-SET,"bilibili",全球
+  - RULE-SET,"bilibilihmt",全球
+  - RULE-SET,"bilibiliintl",全球
+  - RULE-SET,"binance",全球
+  - RULE-SET,"bing",全球
+  - RULE-SET,"black-forest-labs",全球
+  - RULE-SET,"blizzard",全球
+  - RULE-SET,"bloomberg",全球
+  - RULE-SET,"blued",全球
+  - RULE-SET,"bmw",全球
+  - RULE-SET,"boc",全球
+  - RULE-SET,"bocom",全球
+  - RULE-SET,"bolt",全球
+  - RULE-SET,"bootcss",全球
+  - RULE-SET,"britboxuk",全球
+  - RULE-SET,"bytedance",全球
+  - RULE-SET,"cabletv",全球
+  - RULE-SET,"caixinchuanmei",全球
+  - RULE-SET,"camera360",全球
+  - RULE-SET,"canon",全球
+  - RULE-SET,"cbs",全球
+  - RULE-SET,"ccb",全球
+  - RULE-SET,"cctv",全球
+  - RULE-SET,"ceb",全球
+  - RULE-SET,"cerebras",全球
+  - RULE-SET,"cgb",全球
+  - RULE-SET,"chinamedia",全球
+  - RULE-SET,"chinamobile",全球
+  - RULE-SET,"chinanews",全球
+  - RULE-SET,"chinaonekeylogin",全球
+  - RULE-SET,"chinatelecom",全球
+  - RULE-SET,"chinaunicom",全球
+  - RULE-SET,"cht",全球
+  - RULE-SET,"chutes",全球
+  - RULE-SET,"cisco",全球
+  - RULE-SET,"clipdrop",全球
+  - RULE-SET,"cloudflare",全球
+  - RULE-SET,"clubhouse",全球
+  - RULE-SET,"cmb",全球
+  - RULE-SET,"cnet",全球
+  - RULE-SET,"cnki",全球
+  - RULE-SET,"cnn",全球
+  - RULE-SET,"coderabbit",全球
+  - RULE-SET,"comfyui",全球
+  - RULE-SET,"command-code",全球
+  - RULE-SET,"continue",全球
+  - RULE-SET,"coolapk",全球
+  - RULE-SET,"crypto",全球
+  - RULE-SET,"csdn",全球
+  - RULE-SET,"dailymail",全球
+  - RULE-SET,"dailymotion",全球
+  - RULE-SET,"dangdang",全球
+  - RULE-SET,"dazn",全球
+  - RULE-SET,"deepinfra",全球
+  - RULE-SET,"deezer",全球
+  - RULE-SET,"dell",全球
+  - RULE-SET,"descript",全球
+  - RULE-SET,"developer",全球
+  - RULE-SET,"devin",全球
+  - RULE-SET,"dia-browser",全球
+  - RULE-SET,"didi",全球
+  - RULE-SET,"digitalocean",全球
+  - RULE-SET,"dingxiangyuan",全球
+  - RULE-SET,"discord",全球
+  - RULE-SET,"discoveryplus",全球
+  - RULE-SET,"disneyplus",全球
+  - RULE-SET,"disqus",全球
+  - RULE-SET,"dmm",全球
+  - RULE-SET,"docker",全球
+  - RULE-SET,"douban",全球
+  - RULE-SET,"douyu",全球
+  - RULE-SET,"dropbox",全球
+  - RULE-SET,"dubox",全球
+  - RULE-SET,"duckduckgo",全球
+  - RULE-SET,"duolingo",全球
+  - RULE-SET,"duowan",全球
+  - RULE-SET,"ea",全球
+  - RULE-SET,"eastmoney",全球
+  - RULE-SET,"ebay",全球
+  - RULE-SET,"ehgallery",全球
+  - RULE-SET,"eigent",全球
+  - RULE-SET,"eleme",全球
+  - RULE-SET,"elevenlabs",全球
+  - RULE-SET,"emby",全球
+  - RULE-SET,"emojipedia",全球
+  - RULE-SET,"encoretvb",全球
+  - RULE-SET,"epic",全球
+  - RULE-SET,"espn",全球
+  - RULE-SET,"f1",全球
+  - RULE-SET,"facebook",全球
+  - RULE-SET,"factory",全球
+  - RULE-SET,"fanfou",全球
+  - RULE-SET,"fenghuangwang",全球
+  - RULE-SET,"figma",全球
+  - RULE-SET,"flipboard",全球
+  - RULE-SET,"foxnow",全球
+  - RULE-SET,"friday",全球
+  - RULE-SET,"fubotv",全球
+  - RULE-SET,"gamedownload",全球
+  - RULE-SET,"gamma",全球
+  - RULE-SET,"garena",全球
+  - RULE-SET,"geely",全球
+  - RULE-SET,"genspark",全球
+  - RULE-SET,"gettyimages",全球
+  - RULE-SET,"gigabyte",全球
+  - RULE-SET,"gitbook",全球
+  - RULE-SET,"gitee",全球
+  - RULE-SET,"github",全球
+  - RULE-SET,"gitlab",全球
+  - RULE-SET,"gog",全球
+  - RULE-SET,"google",全球
+  - RULE-SET,"googlecn",全球
+  - RULE-SET,"googleearth",全球
+  - RULE-SET,"googlefcm",全球
+  - RULE-SET,"grammarly",全球
+  - RULE-SET,"gucci",全球
+  - RULE-SET,"hainanhangkong",全球
+  - RULE-SET,"hamivideo",全球
+  - RULE-SET,"hashicorp",全球
+  - RULE-SET,"haveibeenpwned",全球
+  - RULE-SET,"hbo",全球
+  - RULE-SET,"hbo_go_hkg",全球
+  - RULE-SET,"hermes-agent",全球
+  - RULE-SET,"heroku",全球
+  - RULE-SET,"heygen",全球
+  - RULE-SET,"heytap",全球
+  - RULE-SET,"hkbn",全球
+  - RULE-SET,"hkgolden",全球
+  - RULE-SET,"hkopentv",全球
+  - RULE-SET,"hoyoverse",全球
+  - RULE-SET,"hp",全球
+  - RULE-SET,"huawei",全球
+  - RULE-SET,"huffpost",全球
+  - RULE-SET,"huggingface",全球
+  - RULE-SET,"hulu",全球
+  - RULE-SET,"hulujapan",全球
+  - RULE-SET,"hunantv",全球
+  - RULE-SET,"hupu",全球
+  - RULE-SET,"huya",全球
+  - RULE-SET,"hwtv",全球
+  - RULE-SET,"ibm",全球
+  - RULE-SET,"icbc",全球
+  - RULE-SET,"ideogram",全球
+  - RULE-SET,"ifanr",全球
+  - RULE-SET,"iflytek",全球
+  - RULE-SET,"ikea",全球
+  - RULE-SET,"imdb",全球
+  - RULE-SET,"imgur",全球
+  - RULE-SET,"inflection",全球
+  - RULE-SET,"instagram",全球
+  - RULE-SET,"intel",全球
+  - RULE-SET,"intercom",全球
+  - RULE-SET,"iqiyi",全球
+  - RULE-SET,"iqiyihmt",全球
+  - RULE-SET,"iqiyiintl",全球
+  - RULE-SET,"italkbb",全球
+  - RULE-SET,"itv",全球
+  - RULE-SET,"iwara",全球
+  - RULE-SET,"japonx",全球
+  - RULE-SET,"jasper",全球
+  - RULE-SET,"jd",全球
+  - RULE-SET,"jetbrains",全球
+  - RULE-SET,"jfrog",全球
+  - RULE-SET,"jianshu",全球
+  - RULE-SET,"jinjiangwenxue",全球
+  - RULE-SET,"joox",全球
+  - RULE-SET,"jquery",全球
+  - RULE-SET,"jsdelivr",全球
+  - RULE-SET,"kakaotalk",全球
+  - RULE-SET,"kantv",全球
+  - RULE-SET,"keep",全球
+  - RULE-SET,"kilo",全球
+  - RULE-SET,"kingsoft",全球
+  - RULE-SET,"kiro",全球
+  - RULE-SET,"kkbox",全球
+  - RULE-SET,"kktv",全球
+  - RULE-SET,"kuaidi100",全球
+  - RULE-SET,"kuaishou",全球
+  - RULE-SET,"lanzouyun",全球
+  - RULE-SET,"lastfm",全球
+  - RULE-SET,"lastpass",全球
+  - RULE-SET,"lenovo",全球
+  - RULE-SET,"letv",全球
+  - RULE-SET,"lg",全球
+  - RULE-SET,"limelight",全球
+  - RULE-SET,"line",全球
+  - RULE-SET,"linetv",全球
+  - RULE-SET,"linguee",全球
+  - RULE-SET,"linkedin",全球
+  - RULE-SET,"litv",全球
+  - RULE-SET,"lmarena",全球
+  - RULE-SET,"lmstudio",全球
+  - RULE-SET,"logitech",全球
+  - RULE-SET,"lovable",全球
+  - RULE-SET,"lovart",全球
+  - RULE-SET,"mailru",全球
+  - RULE-SET,"marketing",全球
+  - RULE-SET,"mcdonalds",全球
+  - RULE-SET,"mega",全球
+  - RULE-SET,"meitu",全球
+  - RULE-SET,"meituan",全球
+  - RULE-SET,"meizu",全球
+  - RULE-SET,"mewatch",全球
+  - RULE-SET,"mgtvtv",全球
+  - RULE-SET,"mi",全球
+  - RULE-SET,"midjourney",全球
+  - RULE-SET,"migu",全球
+  - RULE-SET,"miuiprivacy",全球
+  - RULE-SET,"modelscope",全球
+  - RULE-SET,"mogujie",全球
+  - RULE-SET,"mojitianqi",全球
+  - RULE-SET,"momoshop",全球
+  - RULE-SET,"moov",全球
+  - RULE-SET,"mozilla",全球
+  - RULE-SET,"muse",全球
+  - RULE-SET,"my5",全球
+  - RULE-SET,"mytvsuper",全球
+  - RULE-SET,"nasddns",全球
+  - RULE-SET,"naver",全球
+  - RULE-SET,"navertv",全球
+  - RULE-SET,"nbc",全球
+  - RULE-SET,"netease",全球
+  - RULE-SET,"neteasemusic",全球
+  - RULE-SET,"nga",全球
+  - RULE-SET,"niconico",全球
+  - RULE-SET,"nike",全球
+  - RULE-SET,"nikkei",全球
+  - RULE-SET,"nintendo",全球
+  - RULE-SET,"nivodtv",全球
+  - RULE-SET,"notion",全球
+  - RULE-SET,"nowe",全球
+  - RULE-SET,"npmjs",全球
+  - RULE-SET,"nvidia",全球
+  - RULE-SET,"nypost",全球
+  - RULE-SET,"nytimes",全球
+  - RULE-SET,"olevod",全球
+  - RULE-SET,"onedrive",全球
+  - RULE-SET,"oneplus",全球
+  - RULE-SET,"openart",全球
+  - RULE-SET,"openclaw",全球
+  - RULE-SET,"opencode",全球
+  - RULE-SET,"openrouter",全球
+  - RULE-SET,"opera",全球
+  - RULE-SET,"oppo",全球
+  - RULE-SET,"oracle",全球
+  - RULE-SET,"origin",全球
+  - RULE-SET,"overcast",全球
+  - RULE-SET,"pandora",全球
+  - RULE-SET,"paramountplus",全球
+  - RULE-SET,"patreon",全球
+  - RULE-SET,"paypal",全球
+  - RULE-SET,"pbs",全球
+  - RULE-SET,"pccw",全球
+  - RULE-SET,"pchome",全球
+  - RULE-SET,"pdd",全球
+  - RULE-SET,"peacock",全球
+  - RULE-SET,"phind",全球
+  - RULE-SET,"pika",全球
+  - RULE-SET,"pikpak",全球
+  - RULE-SET,"pinduoduo",全球
+  - RULE-SET,"pingan",全球
+  - RULE-SET,"pinterest",全球
+  - RULE-SET,"pixiv",全球
+  - RULE-SET,"playstation",全球
+  - RULE-SET,"ppio",全球
+  - RULE-SET,"pptv",全球
+  - RULE-SET,"pptvpplive",全球
+  - RULE-SET,"privatetracker",全球
+  - RULE-SET,"protonmail",全球
+  - RULE-SET,"psbc",全球
+  - RULE-SET,"qingcloud",全球
+  - RULE-SET,"qiniuyun",全球
+  - RULE-SET,"qobuz",全球
+  - RULE-SET,"qoder",全球
+  - RULE-SET,"qualcomm",全球
+  - RULE-SET,"rakuten",全球
+  - RULE-SET,"razer",全球
+  - RULE-SET,"recraft",全球
+  - RULE-SET,"reddit",全球
+  - RULE-SET,"replicate",全球
+  - RULE-SET,"replit",全球
+  - RULE-SET,"riot",全球
+  - RULE-SET,"rockstar",全球
+  - RULE-SET,"rthk",全球
+  - RULE-SET,"runway",全球
+  - RULE-SET,"salesforce",全球
+  - RULE-SET,"samsung",全球
+  - RULE-SET,"scholar",全球
+  - RULE-SET,"sfexpress",全球
+  - RULE-SET,"shopee",全球
+  - RULE-SET,"shopify",全球
+  - RULE-SET,"siliconflow",全球
+  - RULE-SET,"sina",全球
+  - RULE-SET,"skygo",全球
+  - RULE-SET,"slack",全球
+  - RULE-SET,"slideshare",全球
+  - RULE-SET,"sling",全球
+  - RULE-SET,"smartone",全球
+  - RULE-SET,"snap",全球
+  - RULE-SET,"sohu",全球
+  - RULE-SET,"sohusogo",全球
+  - RULE-SET,"sony",全球
+  - RULE-SET,"soufang",全球
+  - RULE-SET,"soundcloud",全球
+  - RULE-SET,"sourceforge",全球
+  - RULE-SET,"sourcegraph",全球
+  - RULE-SET,"spark",全球
+  - RULE-SET,"speedtest",全球
+  - RULE-SET,"spotify",全球
+  - RULE-SET,"stackexchange",全球
+  - RULE-SET,"starbucks",全球
+  - RULE-SET,"steam",全球
+  - RULE-SET,"steamcn",全球
+  - RULE-SET,"steamregioncheck",全球
+  - RULE-SET,"stepfun",全球
+  - RULE-SET,"stripe",全球
+  - RULE-SET,"suning",全球
+  - RULE-SET,"suno",全球
+  - RULE-SET,"supercell",全球
+  - RULE-SET,"synology",全球
+  - RULE-SET,"synthesia",全球
+  - RULE-SET,"tabnine",全球
+  - RULE-SET,"taiwangood",全球
+  - RULE-SET,"taptap",全球
+  - RULE-SET,"tcl",全球
+  - RULE-SET,"teamviewer",全球
+  - RULE-SET,"tencent",全球
+  - RULE-SET,"tencentlolm",全球
+  - RULE-SET,"tencentvideo",全球
+  - RULE-SET,"terabox",全球
+  - RULE-SET,"tesla",全球
+  - RULE-SET,"thomsonreuters",全球
+  - RULE-SET,"threads",全球
+  - RULE-SET,"tidal",全球
+  - RULE-SET,"tigerfintech",全球
+  - RULE-SET,"tmdb",全球
+  - RULE-SET,"tongcheng",全球
+  - RULE-SET,"truthsocial",全球
+  - RULE-SET,"tumblr",全球
+  - RULE-SET,"tvb",全球
+  - RULE-SET,"tver",全球
+  - RULE-SET,"twitch",全球
+  - RULE-SET,"ubisoft",全球
+  - RULE-SET,"uc",全球
+  - RULE-SET,"ucloud",全球
+  - RULE-SET,"udio",全球
+  - RULE-SET,"unionpay",全球
+  - RULE-SET,"unity",全球
+  - RULE-SET,"upyun",全球
+  - RULE-SET,"v0",全球
+  - RULE-SET,"vancl",全球
+  - RULE-SET,"vercel",全球
+  - RULE-SET,"verizon",全球
+  - RULE-SET,"vidoltv",全球
+  - RULE-SET,"vikacg",全球
+  - RULE-SET,"viki",全球
+  - RULE-SET,"vimeo",全球
+  - RULE-SET,"vip",全球
+  - RULE-SET,"vipshop",全球
+  - RULE-SET,"visa",全球
+  - RULE-SET,"viutv",全球
+  - RULE-SET,"vivo",全球
+  - RULE-SET,"vk",全球
+  - RULE-SET,"voa",全球
+  - RULE-SET,"wangsukeji",全球
+  - RULE-SET,"wanmeishijie",全球
+  - RULE-SET,"wechat",全球
+  - RULE-SET,"weibo",全球
+  - RULE-SET,"wenjuanxing",全球
+  - RULE-SET,"westerndigital",全球
+  - RULE-SET,"wikipedia",全球
+  - RULE-SET,"windsurf",全球
+  - RULE-SET,"wix",全球
+  - RULE-SET,"wordpress",全球
+  - RULE-SET,"xbox",全球
+  - RULE-SET,"xiaomi",全球
+  - RULE-SET,"xiecheng",全球
+  - RULE-SET,"ximalaya",全球
+  - RULE-SET,"xueersi",全球
+  - RULE-SET,"xueqiu",全球
+  - RULE-SET,"xunlei",全球
+  - RULE-SET,"yandex",全球
+  - RULE-SET,"you",全球
+  - RULE-SET,"youku",全球
+  - RULE-SET,"youmind",全球
+  - RULE-SET,"youtubemusic",全球
+  - RULE-SET,"youzan",全球
+  - RULE-SET,"yuanfudao",全球
+  - RULE-SET,"yyets",全球
+  - RULE-SET,"zed",全球
+  - RULE-SET,"zeetv",全球
+  - RULE-SET,"zendesk",全球
+  - RULE-SET,"zhangyue",全球
+  - RULE-SET,"zhanqi",全球
+  - RULE-SET,"zhihu",全球
+  - RULE-SET,"zhongxingtongxun",全球
+  - RULE-SET,"zoho",全球
+  - RULE-SET,"zoom",全球
+  - MATCH,全球

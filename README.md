@@ -19,6 +19,22 @@ Proxy rules by client — **Loon + Clash + Surge + Quantumult X + Egern**, maint
 
 共 505 个服务 + 3 个分轨文件，每种客户端 508 个文件；服务规则 9,500 条（Loon 原版；其余四种因格式原因各少 1 条，见下），分轨规则另计。
 
+## 懒人配置 / Lazy configs
+
+**这五个配置是按 Aaron 自己 iPhone 上的 Loon 配置做的**——策略组、地区过滤、订阅、本地规则都按原配置来；公开版已把 5 个订阅链接换成占位符，Loon 配置里的 MITM 证书私钥已删除。**导入后先把订阅链接换成你自己的节点订阅，否则只有直连规则能用。**
+
+结构：全球 + 14 个地区测速组（香港 / 澳门 / 台湾 / 韩国 / 美国 / 越南 / 英国 / 法国 / 德国 / 日本 / 新加坡 / 加拿大 / 马来西亚 / 印度尼西亚）+ 10 个服务组（抖音 / 小红书 / AI / TikTok / Netflix / X / Telegram / WhatsApp / YouTube / Zalo），508 个规则文件全部接好。AI 组含 43 个文件（openai、claude、gemini、deepseek、moonshot-ai、minimax 等）。本地 emby、cc.cd 等规则保留在各配置开头。
+
+与原配置不同的两处：adblock → REJECT（原配置没有广告拦截组）；LAN_SPLITTER 在本仓库无对应文件，局域网走各软件的 skip-proxy / 直连设置。
+
+| App | 配置文件 | 一键导入 | 说明 |
+| --- | --- | --- | --- |
+| Loon | [Configs/Loon.conf](Configs/Loon.conf) | [导入 Loon 配置](https://aaronaevum.github.io/proxy-rules/import.html?app=loon&config=Loon) | Aaron 自己的 Loon 配置，脱敏公开版（订阅占位 + MITM 已删），插件、远程规则原样保留 |
+| Clash | [Configs/Clash.yaml](Configs/Clash.yaml) | [导入 Clash 配置](https://aaronaevum.github.io/proxy-rules/import.html?app=clash&config=Clash) | 按 Aaron 的 Loon 配置翻译：同名策略组 + 508 个 rule-provider |
+| Surge | [Configs/Surge.conf](Configs/Surge.conf) | [导入 Surge 配置](https://aaronaevum.github.io/proxy-rules/import.html?app=surge&config=Surge) | 按 Aaron 的 Loon 配置翻译：同名策略组 + 508 条 RULE-SET |
+| Quantumult X | [Configs/QuantumultX.conf](Configs/QuantumultX.conf) | [导入 QX 配置](https://aaronaevum.github.io/proxy-rules/import.html?app=qx&config=QuantumultX) | 按 Aaron 的 Loon 配置翻译；QX 没有整份配置的一键导入协议，点开后在 QX 设置 → 配置文件 → 下载，粘贴链接 |
+| Egern | [Configs/Egern.yaml](Configs/Egern.yaml) | [导入 Egern 配置](https://aaronaevum.github.io/proxy-rules/import.html?app=egern&config=Egern) | 按 Aaron 的 Loon 配置翻译：以配置文件（profile）方式导入 |
+
 ## 分轨规则 / Split-track rules
 
 三个新增文件，按测速 / 地区分轨，**不要混着用**：

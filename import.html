@@ -36,6 +36,51 @@ var APPS = {
   egern: {label:"Egern",       client:"Egern",       ext:"yaml"}
 };
 var RAW_BASE = "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/";
+var CONFIGS = {
+  Loon:        {app:"loon",  file:"Loon.conf"},
+  Clash:       {app:"clash", file:"Clash.yaml"},
+  Surge:       {app:"surge", file:"Surge.conf"},
+  QuantumultX: {app:"qx",    file:"QuantumultX.conf"},
+  Egern:       {app:"egern", file:"Egern.yaml"}
+};
+function configRaw(name){ return RAW_BASE + "Configs/" + CONFIGS[name].file; }
+function configSchemeUrl(app, name){
+  var raw = configRaw(name);
+  if (app === "loon")  return "loon://import?sub=" + encodeURIComponent(raw);
+  if (app === "clash") return "clash://install-config?url=" + encodeURIComponent(raw);
+  if (app === "surge") return "surge:///install-config?url=" + encodeURIComponent(raw);
+  if (app === "egern") return "egern:/profiles/new?name=proxy-rules&url=" + encodeURIComponent(raw);
+  return null; // qx: no URL scheme for a full .conf
+}
+function showConfig(app, name){
+  var st = document.getElementById("status");
+  var main = document.getElementById("main");
+  if (!CONFIGS[name] || CONFIGS[name].app !== app) {
+    st.innerHTML = "<p>未知的懒人配置：<code>" + esc(name || "") + "</code>，请从下面的列表重新选择。</p>";
+    showIndex(); return;
+  }
+  var raw = configRaw(name);
+  var label = APPS[app].label;
+  if (app === "qx") {
+    st.innerHTML = "<p><b>" + esc(CONFIGS[name].file) + "</b> · Quantumult X 懒人配置</p>" +
+      "<p>QX 没有整份配置的一键导入协议，请在 QX 设置 → 配置文件 → 下载，粘贴此链接。</p>" +
+      "<p class='note'>导入后先把订阅链接换成你自己的，否则只有直连规则能用。</p>";
+    main.innerHTML = "<p>Raw 链接：<br><code id='raw'>" + esc(raw) + "</code></p>" +
+      "<p><button id='copy'>复制 Raw 链接</button> " +
+      "<a href='" + esc(raw) + "'>在浏览器里打开 Raw 链接</a></p>";
+    document.getElementById("copy").onclick = function(){ copyText(raw, this); };
+    return;
+  }
+  var url = configSchemeUrl(app, name);
+  st.innerHTML = "<p>正在打开 <b>" + esc(label) + "</b> 导入懒人配置 <b>" + esc(CONFIGS[name].file) + "</b>…</p>" +
+    "<p class='note'>导入后先把订阅链接换成你自己的，否则只有直连规则能用。如果 App 没有自动打开，点下面的链接再试一次，或直接复制 Raw 链接手动导入。</p>";
+  main.innerHTML = "<p><a href='" + esc(url) + "'>点我重新打开 " + esc(label) + "</a></p>" +
+    "<p>Raw 链接：<br><code id='raw'>" + esc(raw) + "</code></p>" +
+    "<p><button id='copy'>复制 Raw 链接</button> " +
+    "<a href='" + esc(raw) + "'>在浏览器里打开 Raw 链接</a></p>";
+  document.getElementById("copy").onclick = function(){ copyText(raw, this); };
+  window.location.href = url;
+}
 
 function rawUrl(app, file){
   var a = APPS[app];
@@ -100,7 +145,14 @@ function showRedirect(app, file){
 
 function showIndex(){
   var main = document.getElementById("main");
-  main.innerHTML = "<p>共 508 个规则文件，点 App 按钮一键导入（先在 GitHub Pages 打开本页，再跳到对应 App）。</p>" +
+  main.innerHTML = "<h2>懒人配置</h2>" +
+    "<p>按 Aaron 自己的 Loon 配置做的懒人配置：全球 + 14 个地区组 + 10 个服务组，508 个规则文件全接好。Loon 那个是他本人配置的脱敏公开版（订阅链接换成占位符，MITM 证书已删）；导入后把订阅链接换成你自己的就能用。</p>" +
+    "<p><a href='?app=loon&config=Loon'><button>Loon</button></a> " +
+    "<a href='?app=clash&config=Clash'><button>Clash</button></a> " +
+    "<a href='?app=surge&config=Surge'><button>Surge</button></a> " +
+    "<a href='?app=qx&config=QuantumultX'><button>Quantumult X</button></a> " +
+    "<a href='?app=egern&config=Egern'><button>Egern</button></a></p>" +
+    "<p>共 508 个规则文件，点 App 按钮一键导入（先在 GitHub Pages 打开本页，再跳到对应 App）。</p>" +
     "<input id='q' type='search' placeholder='搜索文件名，如 telegram、speedtest…' autocomplete='off'>" +
     "<table><thead><tr><th>文件</th><th>Loon</th><th>Clash</th><th>Surge</th><th>QX</th><th>Egern</th></tr></thead><tbody id='rows'></tbody></table>";
   var rows = document.getElementById("rows");
@@ -124,8 +176,9 @@ function showIndex(){
 }
 
 var params = new URLSearchParams(window.location.search);
-var app = params.get("app"), file = params.get("file");
-if (app && file) showRedirect(app, file);
+var app = params.get("app"), file = params.get("file"), config = params.get("config");
+if (app && config) showConfig(app, config);
+else if (app && file) showRedirect(app, file);
 else showIndex();
 </script>
 </body>
