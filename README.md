@@ -575,12 +575,12 @@ GitHub 会过滤各 App 的自定义导入协议，README 里直接写点不了�
 ## 来源上游
 
 - [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)
-- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)（GPL-2.0，转载保留许可证和署名）
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)（GPL-2.0，转载保留许可证和署名）⚠️ 已归档（2026-10-27 后不再更新；raw 链接仍可访问，本仓库现有规则文件不受影响）
 - [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) / [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)
 - [VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules)
 - [SukkaW/Surge](https://github.com/SukkaW/Surge)
-- [luestr/ShuntRules](https://github.com/luestr/ShuntRules)、[Peng-YM/Loon-Gallery](https://github.com/Peng-YM/Loon-Gallery) 等，见各文件头
+- [Peng-YM/Loon-Gallery](https://github.com/Peng-YM/Loon-Gallery) ⚠️ 已归档（2024-12-03 后无更新）
 
 ## 监工
 
-Muse 每月检查：上游是否还在更新、raw 链接是否还通、规则是否有大变，失效的去掉或标注；有变化才汇报，无变化不打扰。
+Muse 每月检查：上游是否还在更新、raw 链接是否还通、规则是否有大变，失效的去掉或标注；有变化才汇报，无变化不打扰。最近检查：2026-12-01——blackmatrix7/ios_rule_script 与 Peng-YM/Loon-Gallery 已归档（已标注）；luestr/ShuntRules 仓库已清空、无规则文件（已从上游列表移除）。
