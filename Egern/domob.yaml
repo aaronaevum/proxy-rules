@@ -1,0 +1,29 @@
+# Domob
+# Source: blackmatrix7/ios_rule_script rule/Loon/Domob/Domob.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,dmaow.com,PROXY
+  - DOMAIN-SUFFIX,dmrta.com,PROXY
+  - DOMAIN-SUFFIX,dmrtb.cn,PROXY
+  - DOMAIN-SUFFIX,dmrtb.com,PROXY
+  - DOMAIN-SUFFIX,dmvideo.cn,PROXY
+  - DOMAIN-SUFFIX,dmvideo.mobi,PROXY
+  - DOMAIN-SUFFIX,dmvideo.net,PROXY
+  - DOMAIN-SUFFIX,dmvideo.org,PROXY
+  - DOMAIN-SUFFIX,dmyouxi.com,PROXY
+  - DOMAIN-SUFFIX,domob-inc.cn,PROXY
+  - DOMAIN-SUFFIX,domob-inc.com,PROXY
+  - DOMAIN-SUFFIX,domob.cn,PROXY
+  - DOMAIN-SUFFIX,domob.com.cn,PROXY
+  - DOMAIN-SUFFIX,domob.org,PROXY
+  - DOMAIN-SUFFIX,domobcdn.cn,PROXY
+  - DOMAIN-SUFFIX,domobcdn.com,PROXY
+  - DOMAIN-SUFFIX,domobnetwork.com,PROXY
+  - DOMAIN-SUFFIX,duomeng.cn,PROXY
+  - DOMAIN-SUFFIX,duomeng.net,PROXY
+  - DOMAIN-SUFFIX,duomeng.org,PROXY
+  - DOMAIN-SUFFIX,modh.cn,PROXY
+  - DOMAIN-SUFFIX,modh.com.cn,PROXY
+  - DOMAIN-SUFFIX,moxz.cn,PROXY
+  - DOMAIN-SUFFIX,moxz.net,PROXY
+  - DOMAIN-SUFFIX,ugdesk.cn,PROXY
+  - DOMAIN-SUFFIX,ugdesk.com,PROXY

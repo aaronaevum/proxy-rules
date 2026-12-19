@@ -1,0 +1,22 @@
+# 6JianFang
+# Source: blackmatrix7/ios_rule_script rule/Loon/6JianFang/6JianFang.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,6.cn,PROXY
+  - DOMAIN-SUFFIX,6.com.cn,PROXY
+  - DOMAIN-SUFFIX,6imgcss.cn,PROXY
+  - DOMAIN-SUFFIX,6resource.cn,PROXY
+  - DOMAIN-SUFFIX,6rooms.com,PROXY
+  - DOMAIN-SUFFIX,6static.cn,PROXY
+  - DOMAIN-SUFFIX,6staticcdn.cn,PROXY
+  - DOMAIN-SUFFIX,6webimg.cn,PROXY
+  - DOMAIN-SUFFIX,ccpod.com,PROXY
+  - DOMAIN-SUFFIX,faceroom.cn,PROXY
+  - DOMAIN-SUFFIX,footbig.com,PROXY
+  - DOMAIN-SUFFIX,huanpeng.com,PROXY
+  - DOMAIN-SUFFIX,imgjs6.cn,PROXY
+  - DOMAIN-SUFFIX,luyanhui.com,PROXY
+  - DOMAIN-SUFFIX,sixresource.cn,PROXY
+  - DOMAIN-SUFFIX,sixstatic.cn,PROXY
+  - DOMAIN-SUFFIX,webimgs.cn,PROXY
+  - DOMAIN-SUFFIX,wwwstatic.cn,PROXY
+  - DOMAIN-SUFFIX,xiu123.cn,PROXY

@@ -1,0 +1,7 @@
+# SMG
+# Source: blackmatrix7/ios_rule_script rule/Loon/SMG/SMG.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,cptn.tv
+DOMAIN-SUFFIX,sava.sh.cn
+DOMAIN-SUFFIX,smg.cn
+DOMAIN-SUFFIX,smg.sh.cn

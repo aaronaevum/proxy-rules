@@ -1,0 +1,11 @@
+# ZhiYunZhong
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhiYunZhong/ZhiYunZhong.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,2taobao2jd.com,PROXY
+  - DOMAIN-SUFFIX,appgrub.com,PROXY
+  - DOMAIN-SUFFIX,cloudau.cn,PROXY
+  - DOMAIN-SUFFIX,iappad.com,PROXY
+  - DOMAIN-SUFFIX,iapprank.com,PROXY
+  - DOMAIN-SUFFIX,igo52.com,PROXY
+  - DOMAIN-SUFFIX,optaim.cn,PROXY
+  - DOMAIN-SUFFIX,optaim.com,PROXY

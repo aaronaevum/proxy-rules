@@ -1,0 +1,9 @@
+# LvMiLianChuang
+# Source: blackmatrix7/ios_rule_script rule/Loon/LvMiLianChuang/LvMiLianChuang.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,aqara.cn,PROXY
+  - DOMAIN-SUFFIX,aqara.com,PROXY
+  - DOMAIN-SUFFIX,aqara.com.cn,PROXY
+  - DOMAIN-SUFFIX,lumiunited.cn,PROXY
+  - DOMAIN-SUFFIX,lumiunited.com,PROXY
+  - DOMAIN-SUFFIX,lumiunited.com.cn,PROXY

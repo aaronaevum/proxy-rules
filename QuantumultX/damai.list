@@ -1,0 +1,14 @@
+# DaMai
+# Source: blackmatrix7/ios_rule_script rule/Loon/DaMai/DaMai.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,baotoo.com,PROXY
+HOST-SUFFIX,damai.cn,PROXY
+HOST-SUFFIX,damaicdn.cn,PROXY
+HOST-SUFFIX,dmcdn.cn,PROXY
+HOST-SUFFIX,jtwsm.cn,PROXY
+HOST-SUFFIX,maikr.com,PROXY
+HOST-SUFFIX,maitix.com,PROXY
+HOST-SUFFIX,maitix.net,PROXY
+HOST-SUFFIX,piao.com.cn,PROXY
+HOST-SUFFIX,piaogroup.com,PROXY
+HOST-SUFFIX,yanchupiaojia.com,PROXY

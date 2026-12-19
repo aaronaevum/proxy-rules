@@ -1,0 +1,17 @@
+# YiXiaKeJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/YiXiaKeJi/YiXiaKeJi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,huangka.com,PROXY
+  - DOMAIN-SUFFIX,iyuezhang.net,PROXY
+  - DOMAIN-SUFFIX,miaokan.com,PROXY
+  - DOMAIN-SUFFIX,miaopai.com,PROXY
+  - DOMAIN-SUFFIX,vbbobo.com,PROXY
+  - DOMAIN-SUFFIX,vitamio.net,PROXY
+  - DOMAIN-SUFFIX,vitamio.org,PROXY
+  - DOMAIN-SUFFIX,vitamio.tv,PROXY
+  - DOMAIN-SUFFIX,vplayer.net,PROXY
+  - DOMAIN-SUFFIX,weishipin.com,PROXY
+  - DOMAIN-SUFFIX,xiaoka.tv,PROXY
+  - DOMAIN-SUFFIX,xiaokaxiu.com,PROXY
+  - DOMAIN-SUFFIX,yixia.com,PROXY
+  - DOMAIN-SUFFIX,yixiatong.com,PROXY

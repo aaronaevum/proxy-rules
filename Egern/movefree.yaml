@@ -1,0 +1,10 @@
+# Movefree
+# Source: blackmatrix7/ios_rule_script rule/Loon/Movefree/Movefree.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,keepmovingwithmovefree.com,PROXY
+  - DOMAIN-SUFFIX,move-free.net,PROXY
+  - DOMAIN-SUFFIX,movefree.cn,PROXY
+  - DOMAIN-SUFFIX,movefreeoffers.com,PROXY
+  - DOMAIN-SUFFIX,movefreerewards.com,PROXY
+  - DOMAIN-SUFFIX,movefrees.com,PROXY
+  - DOMAIN-SUFFIX,schiffvitamins.com,PROXY

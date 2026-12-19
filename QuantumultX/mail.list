@@ -1,0 +1,15 @@
+# Mail
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mail/Mail.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,apple.imap.mail.yahoo.com,PROXY
+HOST,apple.smtp.mail.yahoo.com,PROXY
+HOST,imap-mail.outlook.com,PROXY
+HOST,imap.gmail.com,PROXY
+HOST,outlook.office365.com,PROXY
+HOST,pop.gmail.com,PROXY
+HOST,smtp-mail.outlook.com,PROXY
+HOST,smtp.gmail.com,PROXY
+HOST,smtp.office365.com,PROXY
+HOST-SUFFIX,imap.yandex.com,PROXY
+HOST-SUFFIX,m.hotmail.com,PROXY
+HOST-SUFFIX,smtp.yandex.com,PROXY

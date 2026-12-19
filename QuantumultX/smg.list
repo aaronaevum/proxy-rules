@@ -1,0 +1,7 @@
+# SMG
+# Source: blackmatrix7/ios_rule_script rule/Loon/SMG/SMG.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cptn.tv,PROXY
+HOST-SUFFIX,sava.sh.cn,PROXY
+HOST-SUFFIX,smg.cn,PROXY
+HOST-SUFFIX,smg.sh.cn,PROXY

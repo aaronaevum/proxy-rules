@@ -1,0 +1,12 @@
+# TaiheMusic
+# Source: blackmatrix7/ios_rule_script rule/Loon/TaiheMusic/TaiheMusic.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,91q.com,PROXY
+HOST-SUFFIX,dmhmusic.com,PROXY
+HOST-SUFFIX,qianqian.com,PROXY
+HOST-SUFFIX,submusic.cn,PROXY
+HOST-SUFFIX,taihe.com,PROXY
+HOST-SUFFIX,ttplayer.com,PROXY
+HOST-SUFFIX,youyou.com,PROXY
+HOST-SUFFIX,youyou001.com,PROXY
+# Dropped (QX remote rule has no USER-AGENT rule): USER-AGENT,baiduyinyue

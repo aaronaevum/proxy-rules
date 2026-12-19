@@ -1,0 +1,12 @@
+# WeTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/WeTV/WeTV.list — checked 2026-11-27
+# Note: upstream also ships a _Resolve variant with the identical rules (resolution enabled); not merged — it is an alternative, not additional rules.
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,wetv.qq.com,PROXY
+HOST-SUFFIX,iflix-images.akamaized.net,PROXY
+HOST-SUFFIX,iflix.com,PROXY
+HOST-SUFFIX,vv.video.qq.com,PROXY
+HOST-SUFFIX,wetv.vip,PROXY
+HOST-SUFFIX,wetvinfo.com,PROXY
+# Dropped (QX remote rule has no USER-AGENT rule): USER-AGENT,WeTV*
+IP-CIDR,150.109.28.51/32,PROXY

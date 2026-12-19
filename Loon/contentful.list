@@ -1,0 +1,4 @@
+# Contentful
+# Source: blackmatrix7/ios_rule_script rule/Loon/Contentful/Contentful.list — checked 2026-11-27
+DOMAIN-SUFFIX,contentful.com
+DOMAIN-SUFFIX,ctfassets.net

@@ -1,0 +1,6 @@
+# Addthis
+# Source: blackmatrix7/ios_rule_script rule/Loon/Addthis/Addthis.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,addthis.com,PROXY
+  - DOMAIN-SUFFIX,addthiscdn.com,PROXY
+  - DOMAIN-SUFFIX,addthisedge.com,PROXY

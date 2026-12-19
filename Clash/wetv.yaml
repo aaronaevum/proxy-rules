@@ -1,0 +1,12 @@
+# WeTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/WeTV/WeTV.list — checked 2026-11-27
+# Note: upstream also ships a _Resolve variant with the identical rules (resolution enabled); not merged — it is an alternative, not additional rules.
+payload:
+  - DOMAIN,wetv.qq.com
+  - DOMAIN-SUFFIX,iflix-images.akamaized.net
+  - DOMAIN-SUFFIX,iflix.com
+  - DOMAIN-SUFFIX,vv.video.qq.com
+  - DOMAIN-SUFFIX,wetv.vip
+  - DOMAIN-SUFFIX,wetvinfo.com
+# Dropped (Clash has no USER-AGENT rule in a rule-provider): USER-AGENT,WeTV*
+  - IP-CIDR,150.109.28.51/32,no-resolve

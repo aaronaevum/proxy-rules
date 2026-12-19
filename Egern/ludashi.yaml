@@ -1,0 +1,20 @@
+# LuDaShi
+# Source: blackmatrix7/ios_rule_script rule/Loon/LuDaShi/LuDaShi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,birdpaper.cn,PROXY
+  - DOMAIN-SUFFIX,dualspace.com,PROXY
+  - DOMAIN-SUFFIX,dualspacetech.com,PROXY
+  - DOMAIN-SUFFIX,easyclean.fun,PROXY
+  - DOMAIN-SUFFIX,kejids.cn,PROXY
+  - DOMAIN-SUFFIX,kejids.com,PROXY
+  - DOMAIN-SUFFIX,ludan.cn,PROXY
+  - DOMAIN-SUFFIX,ludashi.cn,PROXY
+  - DOMAIN-SUFFIX,ludashi.com,PROXY
+  - DOMAIN-SUFFIX,monidashi.cn,PROXY
+  - DOMAIN-SUFFIX,monidashi.com.cn,PROXY
+  - DOMAIN-SUFFIX,superlitetech.com,PROXY
+  - DOMAIN-SUFFIX,taojike.cn,PROXY
+  - DOMAIN-SUFFIX,xiaoluerhuo.com,PROXY
+  - DOMAIN-SUFFIX,xiaoluhaohuo.com,PROXY
+  - DOMAIN-SUFFIX,xiaoluyouxuan.com,PROXY
+  - DOMAIN-SUFFIX,youhua.com,PROXY

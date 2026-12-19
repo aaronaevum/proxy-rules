@@ -1,0 +1,6 @@
+# Identrust
+# Source: blackmatrix7/ios_rule_script rule/Loon/Identrust/Identrust.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,identrust.co.uk,PROXY
+  - DOMAIN-SUFFIX,identrust.com,PROXY
+  - DOMAIN-SUFFIX,identrust.net,PROXY

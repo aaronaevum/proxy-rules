@@ -1,0 +1,23 @@
+# FeiZhu
+# Source: blackmatrix7/ios_rule_script rule/Loon/FeiZhu/FeiZhu.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,alitrip.com,PROXY
+  - DOMAIN-SUFFIX,asczwa.com,PROXY
+  - DOMAIN-SUFFIX,asczxcefsv.com,PROXY
+  - DOMAIN-SUFFIX,bcvbw.com,PROXY
+  - DOMAIN-SUFFIX,dfkhgj.com,PROXY
+  - DOMAIN-SUFFIX,edcdfg.com,PROXY
+  - DOMAIN-SUFFIX,ereuiib.com,PROXY
+  - DOMAIN-SUFFIX,fdfgdf.cn,PROXY
+  - DOMAIN-SUFFIX,feizhu.cn,PROXY
+  - DOMAIN-SUFFIX,feizhu.com,PROXY
+  - DOMAIN-SUFFIX,fliggy.com,PROXY
+  - DOMAIN-SUFFIX,fliggy.hk,PROXY
+  - DOMAIN-SUFFIX,iuynfg.com,PROXY
+  - DOMAIN-SUFFIX,jhgtgb.com,PROXY
+  - DOMAIN-SUFFIX,mnbvbqw.com,PROXY
+  - DOMAIN-SUFFIX,ujmjk.com,PROXY
+  - DOMAIN-SUFFIX,vfvdf.com,PROXY
+  - DOMAIN-SUFFIX,xcvvs.com,PROXY
+  - DOMAIN-SUFFIX,zxczw.com,PROXY
+  - DOMAIN-SUFFIX,zzxca.com,PROXY

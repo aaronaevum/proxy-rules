@@ -1,0 +1,46 @@
+# CAS
+# Source: blackmatrix7/ios_rule_script rule/Loon/CAS/CAS.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,acas.ac.cn,PROXY
+HOST-SUFFIX,agklab.cn,PROXY
+HOST-SUFFIX,berlin8.org,PROXY
+HOST-SUFFIX,biotech.ac.cn,PROXY
+HOST-SUFFIX,chinaxiv.cn,PROXY
+HOST-SUFFIX,chinaxiv.com,PROXY
+HOST-SUFFIX,chinaxiv.net,PROXY
+HOST-SUFFIX,chinaxiv.org,PROXY
+HOST-SUFFIX,cjstp.cn,PROXY
+HOST-SUFFIX,cnegov.com,PROXY
+HOST-SUFFIX,cnegov.org,PROXY
+HOST-SUFFIX,cscd.ac.cn,PROXY
+HOST-SUFFIX,csci.ac.cn,PROXY
+HOST-SUFFIX,csci.net.cn,PROXY
+HOST-SUFFIX,csdl.ac.cn,PROXY
+HOST-SUFFIX,csdl.net.cn,PROXY
+HOST-SUFFIX,csdl.org.cn,PROXY
+HOST-SUFFIX,dataintelligence.ac.cn,PROXY
+HOST-SUFFIX,grc-oa.org.cn,PROXY
+HOST-SUFFIX,hitech.ac.cn,PROXY
+HOST-SUFFIX,iauthor.ac.cn,PROXY
+HOST-SUFFIX,iauthor.cn,PROXY
+HOST-SUFFIX,infotech.ac.cn,PROXY
+HOST-SUFFIX,ipres2020.cn,PROXY
+HOST-SUFFIX,jdis.org,PROXY
+HOST-SUFFIX,las.ac.cn,PROXY
+HOST-SUFFIX,lis.ac.cn,PROXY
+HOST-SUFFIX,lndx.ac.cn,PROXY
+HOST-SUFFIX,modernization.ac.cn,PROXY
+HOST-SUFFIX,museum.ac.cn,PROXY
+HOST-SUFFIX,ndpp.ac.cn,PROXY
+HOST-SUFFIX,nsl.ac.cn,PROXY
+HOST-SUFFIX,open-search.org,PROXY
+HOST-SUFFIX,openinnovation.cn,PROXY
+HOST-SUFFIX,openinnoviation.cn,PROXY
+HOST-SUFFIX,progchem.ac.cn,PROXY
+HOST-SUFFIX,sciencechina.ac.cn,PROXY
+HOST-SUFFIX,sciencechina.cn,PROXY
+HOST-SUFFIX,sciencechina.net.cn,PROXY
+HOST-SUFFIX,sciencechina.org.cn,PROXY
+HOST-SUFFIX,sciencefocus.ac.cn,PROXY
+HOST-SUFFIX,stmjsociety.com,PROXY
+HOST-SUFFIX,stpaper.cn,PROXY

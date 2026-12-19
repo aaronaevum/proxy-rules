@@ -1,0 +1,4 @@
+# TrustWave
+# Source: blackmatrix7/ios_rule_script rule/Loon/TrustWave/TrustWave.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,trustwave.com,PROXY

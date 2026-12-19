@@ -1,0 +1,6 @@
+# 4chan
+# Source: blackmatrix7/ios_rule_script rule/Loon/4chan/4chan.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,4cdn.org,PROXY
+HOST-SUFFIX,4chan.org,PROXY
+HOST-SUFFIX,4channel.org,PROXY

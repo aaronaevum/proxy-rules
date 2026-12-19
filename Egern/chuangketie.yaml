@@ -1,0 +1,8 @@
+# ChuangKeTie
+# Source: blackmatrix7/ios_rule_script rule/Loon/ChuangKeTie/ChuangKeTie.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,byfan.cn,PROXY
+  - DOMAIN-SUFFIX,chuangkit.com,PROXY
+  - DOMAIN-SUFFIX,ckt.cn,PROXY
+  - DOMAIN-SUFFIX,huoziyin.cn,PROXY
+  - DOMAIN-SUFFIX,huoziyin.com,PROXY

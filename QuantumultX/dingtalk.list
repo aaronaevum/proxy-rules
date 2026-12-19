@@ -1,0 +1,14 @@
+# DingTalk
+# Source: blackmatrix7/ios_rule_script rule/Loon/DingTalk/DingTalk.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ddurl.to,PROXY
+HOST-SUFFIX,dg-work.cn,PROXY
+HOST-SUFFIX,dingding.xin,PROXY
+HOST-SUFFIX,dingtalk.cn,PROXY
+HOST-SUFFIX,dingtalk.com,PROXY
+HOST-SUFFIX,dingtalk.com.cn,PROXY
+HOST-SUFFIX,dingtalk.net,PROXY
+HOST-SUFFIX,dingtalkapps.com,PROXY
+HOST-SUFFIX,laiwang.com,PROXY
+HOST-SUFFIX,lwurl.to,PROXY
+HOST-SUFFIX,realapp.xin,PROXY

@@ -1,0 +1,14 @@
+# Majsoul
+# Source: blackmatrix7/ios_rule_script rule/Loon/Majsoul/Majsoul.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,game.maj-soul.com,PROXY
+HOST-SUFFIX,gateway-cdn.maj-soul.com,PROXY
+HOST-SUFFIX,gateway-hw.maj-soul.com,PROXY
+HOST-SUFFIX,gateway-sy.catmjstudio.com,PROXY
+HOST-SUFFIX,gateway-sy.maj-soul.com,PROXY
+HOST-SUFFIX,gateway-v2.maj-soul.com,PROXY
+HOST-SUFFIX,lb-cdn.maj-soul.com,PROXY
+HOST-SUFFIX,lb-hw.maj-soul.com,PROXY
+HOST-SUFFIX,lb-sy.maj-soul.com,PROXY
+HOST-SUFFIX,lb-v2.maj-soul.com,PROXY
+HOST-SUFFIX,majsoul-hk-client.cn-hongkong.log.aliyuncs.com,PROXY

@@ -1,0 +1,13 @@
+# 56
+# Source: blackmatrix7/ios_rule_script rule/Loon/56/56.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,56.com,PROXY
+HOST-SUFFIX,56img.com,PROXY
+HOST-SUFFIX,56imgs.com,PROXY
+HOST-SUFFIX,icaneasy.com,PROXY
+HOST-SUFFIX,icanvideo.com,PROXY
+HOST-SUFFIX,qf.com.cn,PROXY
+HOST-SUFFIX,qianfan.tv,PROXY
+HOST-SUFFIX,somama.com,PROXY
+HOST-SUFFIX,v-56.com,PROXY
+HOST-SUFFIX,vicovico.com,PROXY

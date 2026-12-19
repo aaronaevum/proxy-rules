@@ -1,0 +1,12 @@
+# CaiNiao
+# Source: blackmatrix7/ios_rule_script rule/Loon/CaiNiao/CaiNiao.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,56che.com,PROXY
+  - DOMAIN-SUFFIX,cainiao-inc.cn,PROXY
+  - DOMAIN-SUFFIX,cainiao-inc.com,PROXY
+  - DOMAIN-SUFFIX,cainiao-inc.net,PROXY
+  - DOMAIN-SUFFIX,cainiao.com,PROXY
+  - DOMAIN-SUFFIX,cainiao.com.cn,PROXY
+  - DOMAIN-SUFFIX,cainiaoyizhan.com,PROXY
+  - DOMAIN-SUFFIX,guoguo-app.com,PROXY
+  - DOMAIN-SUFFIX,xiaog.xyz,PROXY

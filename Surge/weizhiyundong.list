@@ -1,0 +1,7 @@
+# WeiZhiYunDong
+# Source: blackmatrix7/ios_rule_script rule/Loon/WeiZhiYunDong/WeiZhiYunDong.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,dicom365.com
+DOMAIN-SUFFIX,dycom365.com
+DOMAIN-SUFFIX,wedcm.com
+DOMAIN-SUFFIX,weiyunyingxiang.com

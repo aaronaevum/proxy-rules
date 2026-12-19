@@ -1,0 +1,16 @@
+# Trust
+# Source: Repcz/Tool Egern/Rules/Trust.yaml — checked 2026-11-27
+rules:
+  - DOMAIN,api.avax.network,PROXY
+  - DOMAIN-SUFFIX,ankr.com,PROXY
+  - DOMAIN-SUFFIX,coinpedia.org,PROXY
+  - DOMAIN-SUFFIX,crypto.news,PROXY
+  - DOMAIN-SUFFIX,cryptonews.com,PROXY
+  - DOMAIN-SUFFIX,kodif.io,PROXY
+  - DOMAIN-SUFFIX,nariox.org,PROXY
+  - DOMAIN-SUFFIX,ninerealms.com,PROXY
+  - DOMAIN-SUFFIX,thebittimes.com,PROXY
+  - DOMAIN-SUFFIX,trongrid.io,PROXY
+  - DOMAIN-SUFFIX,trustwallet.com,PROXY
+  - DOMAIN-SUFFIX,twnodes.com,PROXY
+  - DOMAIN-SUFFIX,walletconnect.com,PROXY

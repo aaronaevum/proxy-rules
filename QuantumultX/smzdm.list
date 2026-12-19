@@ -1,0 +1,12 @@
+# SMZDM
+# Source: blackmatrix7/ios_rule_script rule/Loon/SMZDM/SMZDM.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,faxianpindao.com,PROXY
+HOST-SUFFIX,quaolai.com,PROXY
+HOST-SUFFIX,smzdm.com,PROXY
+HOST-SUFFIX,smzdmimg.com,PROXY
+HOST-SUFFIX,valueq-sea.com,PROXY
+HOST-SUFFIX,wanwuzhinan.com,PROXY
+HOST-SUFFIX,zdm.net,PROXY
+HOST-SUFFIX,zdmimg.com,PROXY
+HOST-SUFFIX,zhidemai.com,PROXY

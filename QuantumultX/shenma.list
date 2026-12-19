@@ -1,0 +1,16 @@
+# ShenMa
+# Source: blackmatrix7/ios_rule_script rule/Loon/ShenMa/ShenMa.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,shenma-inc.com,PROXY
+HOST-SUFFIX,sm.cn,PROXY
+HOST-SUFFIX,smapi.cn,PROXY
+HOST-SUFFIX,uczzd.cn,PROXY
+HOST-SUFFIX,uczzd.com,PROXY
+HOST-SUFFIX,uczzd.com.cn,PROXY
+HOST-SUFFIX,uczzd.net,PROXY
+HOST-SUFFIX,xiaoshuo1-sm.com,PROXY
+HOST-SUFFIX,xiaoshuo2-sm.com,PROXY
+HOST-SUFFIX,xiaoshuo3-sm.com,PROXY
+HOST-SUFFIX,xiaoshuo4-sm.com,PROXY
+HOST-SUFFIX,xiaoshuo5-sm.com,PROXY
+HOST-SUFFIX,yisou.com,PROXY

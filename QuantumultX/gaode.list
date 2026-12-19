@@ -1,0 +1,12 @@
+# GaoDe
+# Source: blackmatrix7/ios_rule_script rule/Loon/GaoDe/GaoDe.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,a-map.cn,PROXY
+HOST-SUFFIX,a-map.co,PROXY
+HOST-SUFFIX,a-map.link,PROXY
+HOST-SUFFIX,a-map.vip,PROXY
+HOST-SUFFIX,amap.com,PROXY
+HOST-SUFFIX,amapauto.com,PROXY
+HOST-SUFFIX,anav.com,PROXY
+HOST-SUFFIX,autonavi.com,PROXY
+HOST-SUFFIX,gaode.com,PROXY

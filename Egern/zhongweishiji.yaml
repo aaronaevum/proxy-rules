@@ -1,0 +1,20 @@
+# ZhongWeiShiJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhongWeiShiJi/ZhongWeiShiJi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,afdvr.cc,PROXY
+  - DOMAIN-SUFFIX,aiwei365.com.cn,PROXY
+  - DOMAIN-SUFFIX,aiwei365.net.cn,PROXY
+  - DOMAIN-SUFFIX,cloudsee.com,PROXY
+  - DOMAIN-SUFFIX,cloudsee.net,PROXY
+  - DOMAIN-SUFFIX,cloudseetech.com,PROXY
+  - DOMAIN-SUFFIX,jovcloud.com,PROXY
+  - DOMAIN-SUFFIX,jovetech.cn,PROXY
+  - DOMAIN-SUFFIX,jovetech.com,PROXY
+  - DOMAIN-SUFFIX,jovision.cn,PROXY
+  - DOMAIN-SUFFIX,jovision.com,PROXY
+  - DOMAIN-SUFFIX,jovisionai.com,PROXY
+  - DOMAIN-SUFFIX,jovmall.com,PROXY
+  - DOMAIN-SUFFIX,nvsip.com,PROXY
+  - DOMAIN-SUFFIX,soovvi.com,PROXY
+  - DOMAIN-SUFFIX,sunywo.com,PROXY
+  - DOMAIN-SUFFIX,xunvision.com,PROXY

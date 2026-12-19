@@ -1,0 +1,22 @@
+# XingKongWuXian
+# Source: blackmatrix7/ios_rule_script rule/Loon/XingKongWuXian/XingKongWuXian.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,avstar01.me,PROXY
+HOST-SUFFIX,avstar02.me,PROXY
+HOST-SUFFIX,avstar03.me,PROXY
+HOST-SUFFIX,avstar04.com,PROXY
+HOST-SUFFIX,avstar04.me,PROXY
+HOST-SUFFIX,avstar05.me,PROXY
+HOST-SUFFIX,avstar06.me,PROXY
+HOST-SUFFIX,avstar07.com,PROXY
+HOST-SUFFIX,avstar07.me,PROXY
+HOST-SUFFIX,avstar09.com,PROXY
+HOST-SUFFIX,avstar09.me,PROXY
+HOST-SUFFIX,avstar1.com,PROXY
+HOST-SUFFIX,avstar2.com,PROXY
+HOST-SUFFIX,avstar3.com,PROXY
+HOST-SUFFIX,avstar4.com,PROXY
+HOST-SUFFIX,avstar5.com,PROXY
+HOST-SUFFIX,avstar6.com,PROXY
+HOST-SUFFIX,avstar8.com,PROXY
+HOST-SUFFIX,avstar9.com,PROXY

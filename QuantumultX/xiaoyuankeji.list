@@ -1,0 +1,8 @@
+# XiaoYuanKeJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/XiaoYuanKeJi/XiaoYuanKeJi.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,10010mx.com,PROXY
+HOST-SUFFIX,5gimos.com,PROXY
+HOST-SUFFIX,bizport.cn,PROXY
+HOST-SUFFIX,mfexcel.com,PROXY
+HOST-SUFFIX,microfountain.com,PROXY

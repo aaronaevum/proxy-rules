@@ -1,0 +1,32 @@
+# NGAA
+# Source: blackmatrix7/ios_rule_script rule/Loon/NGAA/NGAA.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,chinagslb.cn,PROXY
+  - DOMAIN-SUFFIX,chinagslb.com,PROXY
+  - DOMAIN-SUFFIX,chinagslb.net,PROXY
+  - DOMAIN-SUFFIX,cngslb.cn,PROXY
+  - DOMAIN-SUFFIX,cngslb.com,PROXY
+  - DOMAIN-SUFFIX,cngslb.net,PROXY
+  - DOMAIN-SUFFIX,ispcache.cn,PROXY
+  - DOMAIN-SUFFIX,ispcache.net,PROXY
+  - DOMAIN-SUFFIX,kuaifan.shop,PROXY
+  - DOMAIN-SUFFIX,ngaa.cn,PROXY
+  - DOMAIN-SUFFIX,ngaa.com.cn,PROXY
+  - DOMAIN-SUFFIX,ngaa.info,PROXY
+  - DOMAIN-SUFFIX,ngaa.net.cn,PROXY
+  - DOMAIN-SUFFIX,ngaa.org.cn,PROXY
+  - DOMAIN-SUFFIX,ngaa.shop,PROXY
+  - DOMAIN-SUFFIX,ngaa.top,PROXY
+  - DOMAIN-SUFFIX,ngaacdn.cn,PROXY
+  - DOMAIN-SUFFIX,ngaacdn.com,PROXY
+  - DOMAIN-SUFFIX,ngaacdn.net,PROXY
+  - DOMAIN-SUFFIX,ngaagslb.cn,PROXY
+  - DOMAIN-SUFFIX,ngaagslb.com,PROXY
+  - DOMAIN-SUFFIX,ngaagslb.net,PROXY
+  - DOMAIN-SUFFIX,sinocache.cn,PROXY
+  - DOMAIN-SUFFIX,sinocache.com.cn,PROXY
+  - DOMAIN-SUFFIX,sinocache.net,PROXY
+  - DOMAIN-SUFFIX,sinogslb.cn,PROXY
+  - DOMAIN-SUFFIX,sinogslb.com,PROXY
+  - DOMAIN-SUFFIX,sinogslb.net,PROXY
+  - DOMAIN-SUFFIX,speedin.shop,PROXY

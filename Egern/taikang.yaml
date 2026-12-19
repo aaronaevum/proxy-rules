@@ -1,0 +1,41 @@
+# TaiKang
+# Source: blackmatrix7/ios_rule_script rule/Loon/TaiKang/TaiKang.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,12333tc.com,PROXY
+  - DOMAIN-SUFFIX,95522.cn,PROXY
+  - DOMAIN-SUFFIX,95522.com.cn,PROXY
+  - DOMAIN-SUFFIX,95522.net.cn,PROXY
+  - DOMAIN-SUFFIX,bjsjsch12333.com,PROXY
+  - DOMAIN-SUFFIX,changhu12333.com,PROXY
+  - DOMAIN-SUFFIX,eagent.cn,PROXY
+  - DOMAIN-SUFFIX,gzch12333.com,PROXY
+  - DOMAIN-SUFFIX,jmch12333.com,PROXY
+  - DOMAIN-SUFFIX,jxch12333.com,PROXY
+  - DOMAIN-SUFFIX,qqhrch12333.com,PROXY
+  - DOMAIN-SUFFIX,sdhz12333.com,PROXY
+  - DOMAIN-SUFFIX,sdrz12333.com,PROXY
+  - DOMAIN-SUFFIX,shzch12333.com,PROXY
+  - DOMAIN-SUFFIX,srch12333.cn,PROXY
+  - DOMAIN-SUFFIX,taihealthcare.com,PROXY
+  - DOMAIN-SUFFIX,taikang.com,PROXY
+  - DOMAIN-SUFFIX,taikang.net.cn,PROXY
+  - DOMAIN-SUFFIX,taikangfoundation.org.cn,PROXY
+  - DOMAIN-SUFFIX,taikanginv.com,PROXY
+  - DOMAIN-SUFFIX,taikanglife.cn,PROXY
+  - DOMAIN-SUFFIX,taikanglife.com,PROXY
+  - DOMAIN-SUFFIX,taikanglife.com.cn,PROXY
+  - DOMAIN-SUFFIX,taikanglife.net,PROXY
+  - DOMAIN-SUFFIX,taikanglife.net.cn,PROXY
+  - DOMAIN-SUFFIX,taikangonline.cn,PROXY
+  - DOMAIN-SUFFIX,taikangonline.com,PROXY
+  - DOMAIN-SUFFIX,taikangonline.net,PROXY
+  - DOMAIN-SUFFIX,taikangonline.net.cn,PROXY
+  - DOMAIN-SUFFIX,taikangph.com,PROXY
+  - DOMAIN-SUFFIX,taikangzhijia.com,PROXY
+  - DOMAIN-SUFFIX,tanxingfuli.cn,PROXY
+  - DOMAIN-SUFFIX,tanxingfuli.com,PROXY
+  - DOMAIN-SUFFIX,tanxingfuli.com.cn,PROXY
+  - DOMAIN-SUFFIX,tk-life.com,PROXY
+  - DOMAIN-SUFFIX,tk.cn,PROXY
+  - DOMAIN-SUFFIX,tkhealthcare.com,PROXY
+  - DOMAIN-SUFFIX,tkmedicare.com,PROXY

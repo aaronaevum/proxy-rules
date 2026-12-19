@@ -1,0 +1,5 @@
+# Agora
+# Source: blackmatrix7/ios_rule_script rule/Loon/Agora/Agora.list — checked 2026-11-27
+DOMAIN-SUFFIX,agora.io
+DOMAIN-SUFFIX,agoraio.cn
+DOMAIN-SUFFIX,agoralab.co

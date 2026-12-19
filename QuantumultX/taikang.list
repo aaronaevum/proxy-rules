@@ -1,0 +1,41 @@
+# TaiKang
+# Source: blackmatrix7/ios_rule_script rule/Loon/TaiKang/TaiKang.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,12333tc.com,PROXY
+HOST-SUFFIX,95522.cn,PROXY
+HOST-SUFFIX,95522.com.cn,PROXY
+HOST-SUFFIX,95522.net.cn,PROXY
+HOST-SUFFIX,bjsjsch12333.com,PROXY
+HOST-SUFFIX,changhu12333.com,PROXY
+HOST-SUFFIX,eagent.cn,PROXY
+HOST-SUFFIX,gzch12333.com,PROXY
+HOST-SUFFIX,jmch12333.com,PROXY
+HOST-SUFFIX,jxch12333.com,PROXY
+HOST-SUFFIX,qqhrch12333.com,PROXY
+HOST-SUFFIX,sdhz12333.com,PROXY
+HOST-SUFFIX,sdrz12333.com,PROXY
+HOST-SUFFIX,shzch12333.com,PROXY
+HOST-SUFFIX,srch12333.cn,PROXY
+HOST-SUFFIX,taihealthcare.com,PROXY
+HOST-SUFFIX,taikang.com,PROXY
+HOST-SUFFIX,taikang.net.cn,PROXY
+HOST-SUFFIX,taikangfoundation.org.cn,PROXY
+HOST-SUFFIX,taikanginv.com,PROXY
+HOST-SUFFIX,taikanglife.cn,PROXY
+HOST-SUFFIX,taikanglife.com,PROXY
+HOST-SUFFIX,taikanglife.com.cn,PROXY
+HOST-SUFFIX,taikanglife.net,PROXY
+HOST-SUFFIX,taikanglife.net.cn,PROXY
+HOST-SUFFIX,taikangonline.cn,PROXY
+HOST-SUFFIX,taikangonline.com,PROXY
+HOST-SUFFIX,taikangonline.net,PROXY
+HOST-SUFFIX,taikangonline.net.cn,PROXY
+HOST-SUFFIX,taikangph.com,PROXY
+HOST-SUFFIX,taikangzhijia.com,PROXY
+HOST-SUFFIX,tanxingfuli.cn,PROXY
+HOST-SUFFIX,tanxingfuli.com,PROXY
+HOST-SUFFIX,tanxingfuli.com.cn,PROXY
+HOST-SUFFIX,tk-life.com,PROXY
+HOST-SUFFIX,tk.cn,PROXY
+HOST-SUFFIX,tkhealthcare.com,PROXY
+HOST-SUFFIX,tkmedicare.com,PROXY

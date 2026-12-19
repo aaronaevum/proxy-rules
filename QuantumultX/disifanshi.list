@@ -1,0 +1,7 @@
+# DiSiFanShi
+# Source: blackmatrix7/ios_rule_script rule/Loon/DiSiFanShi/DiSiFanShi.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,4paradigm.com,PROXY
+HOST-SUFFIX,aihero100.com,PROXY
+HOST-SUFFIX,tuijianxitong.cn,PROXY
+HOST-SUFFIX,v1zhushou.com,PROXY

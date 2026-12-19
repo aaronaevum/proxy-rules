@@ -1,0 +1,8 @@
+# XiaoYuanKeJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/XiaoYuanKeJi/XiaoYuanKeJi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,10010mx.com,PROXY
+  - DOMAIN-SUFFIX,5gimos.com,PROXY
+  - DOMAIN-SUFFIX,bizport.cn,PROXY
+  - DOMAIN-SUFFIX,mfexcel.com,PROXY
+  - DOMAIN-SUFFIX,microfountain.com,PROXY

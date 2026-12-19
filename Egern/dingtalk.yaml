@@ -1,0 +1,14 @@
+# DingTalk
+# Source: blackmatrix7/ios_rule_script rule/Loon/DingTalk/DingTalk.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,ddurl.to,PROXY
+  - DOMAIN-SUFFIX,dg-work.cn,PROXY
+  - DOMAIN-SUFFIX,dingding.xin,PROXY
+  - DOMAIN-SUFFIX,dingtalk.cn,PROXY
+  - DOMAIN-SUFFIX,dingtalk.com,PROXY
+  - DOMAIN-SUFFIX,dingtalk.com.cn,PROXY
+  - DOMAIN-SUFFIX,dingtalk.net,PROXY
+  - DOMAIN-SUFFIX,dingtalkapps.com,PROXY
+  - DOMAIN-SUFFIX,laiwang.com,PROXY
+  - DOMAIN-SUFFIX,lwurl.to,PROXY
+  - DOMAIN-SUFFIX,realapp.xin,PROXY

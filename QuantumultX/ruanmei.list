@@ -1,0 +1,25 @@
+# RuanMei
+# Source: blackmatrix7/ios_rule_script rule/Loon/RuanMei/RuanMei.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,6655.com,PROXY
+HOST-SUFFIX,cike.cn,PROXY
+HOST-SUFFIX,cooldock.com,PROXY
+HOST-SUFFIX,dnsnut.com,PROXY
+HOST-SUFFIX,fengkeji.com,PROXY
+HOST-SUFFIX,henku.com,PROXY
+HOST-SUFFIX,ithome.com,PROXY
+HOST-SUFFIX,ithome.net,PROXY
+HOST-SUFFIX,jimeng.com,PROXY
+HOST-SUFFIX,lapin365.com,PROXY
+HOST-SUFFIX,loogoo.com,PROXY
+HOST-SUFFIX,ruanmei.cn,PROXY
+HOST-SUFFIX,ruanmei.com,PROXY
+HOST-SUFFIX,saayaa.com,PROXY
+HOST-SUFFIX,souxia.com,PROXY
+HOST-SUFFIX,tweakcube.com,PROXY
+HOST-SUFFIX,vista123.com,PROXY
+HOST-SUFFIX,wanhongbao.com,PROXY
+HOST-SUFFIX,win7china.com,PROXY
+HOST-SUFFIX,win8china.com,PROXY
+HOST-SUFFIX,yaodu365.com,PROXY
+HOST-SUFFIX,zuihuimai.com,PROXY

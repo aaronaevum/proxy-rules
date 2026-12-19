@@ -1,0 +1,6 @@
+# CETV
+# Source: blackmatrix7/ios_rule_script rule/Loon/CETV/CETV.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,centv.cn,PROXY
+  - DOMAIN-SUFFIX,centv.net.cn,PROXY
+  - DOMAIN-SUFFIX,cetv.cn,PROXY

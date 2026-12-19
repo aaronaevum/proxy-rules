@@ -1,0 +1,7 @@
+# AOL
+# Source: blackmatrix7/ios_rule_script rule/Loon/AOL/AOL.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,aol.ca,PROXY
+HOST-SUFFIX,aol.co.uk,PROXY
+HOST-SUFFIX,aol.com,PROXY
+HOST-SUFFIX,aolnews.com,PROXY

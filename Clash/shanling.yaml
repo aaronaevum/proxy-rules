@@ -1,0 +1,5 @@
+# Shanling
+# Source: blackmatrix7/ios_rule_script rule/Loon/Shanling/Shanling.list — checked 2026-11-27
+payload:
+  - DOMAIN-SUFFIX,onixhiend.com
+  - DOMAIN-SUFFIX,shanling.com

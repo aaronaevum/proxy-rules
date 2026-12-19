@@ -1,0 +1,7 @@
+# Collabora
+# Source: blackmatrix7/ios_rule_script rule/Loon/Collabora/Collabora.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,collabora.co.uk,PROXY
+  - DOMAIN-SUFFIX,collabora.com,PROXY
+  - DOMAIN-SUFFIX,collabora.org,PROXY
+  - DOMAIN-SUFFIX,collaboraoffice.com,PROXY

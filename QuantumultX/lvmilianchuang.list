@@ -1,0 +1,9 @@
+# LvMiLianChuang
+# Source: blackmatrix7/ios_rule_script rule/Loon/LvMiLianChuang/LvMiLianChuang.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,aqara.cn,PROXY
+HOST-SUFFIX,aqara.com,PROXY
+HOST-SUFFIX,aqara.com.cn,PROXY
+HOST-SUFFIX,lumiunited.cn,PROXY
+HOST-SUFFIX,lumiunited.com,PROXY
+HOST-SUFFIX,lumiunited.com.cn,PROXY

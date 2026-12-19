@@ -1,0 +1,6 @@
+# Purikonejp
+# Source: blackmatrix7/ios_rule_script rule/Loon/Purikonejp/Purikonejp.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,api-priconne-redive.cygames.jp,PROXY
+  - DOMAIN-SUFFIX,omotenashi.cygames.jp,PROXY
+  - DOMAIN-SUFFIX,prd-priconne-redive.akamaized.net,PROXY

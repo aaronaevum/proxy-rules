@@ -1,0 +1,7 @@
+# SMG
+# Source: blackmatrix7/ios_rule_script rule/Loon/SMG/SMG.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,cptn.tv,PROXY
+  - DOMAIN-SUFFIX,sava.sh.cn,PROXY
+  - DOMAIN-SUFFIX,smg.cn,PROXY
+  - DOMAIN-SUFFIX,smg.sh.cn,PROXY

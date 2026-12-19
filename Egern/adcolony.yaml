@@ -1,0 +1,4 @@
+# AdColony
+# Source: blackmatrix7/ios_rule_script rule/Loon/AdColony/AdColony.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,adcolony.com,PROXY

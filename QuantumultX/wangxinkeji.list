@@ -1,0 +1,29 @@
+# WangXinKeJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/WangXinKeJi/WangXinKeJi.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,0101cdn.com,PROXY
+HOST-SUFFIX,hiveshared.com,PROXY
+HOST-SUFFIX,ionecloud.cn,PROXY
+HOST-SUFFIX,kuiniuca.com,PROXY
+HOST-SUFFIX,miuapp.com.cn,PROXY
+HOST-SUFFIX,onething.net,PROXY
+HOST-SUFFIX,onethingc.com,PROXY
+HOST-SUFFIX,onethingcloud.cn,PROXY
+HOST-SUFFIX,onethingcloud.com,PROXY
+HOST-SUFFIX,onethingd.com,PROXY
+HOST-SUFFIX,onethingn.com,PROXY
+HOST-SUFFIX,onethingpcs.com,PROXY
+HOST-SUFFIX,onethingtech.com.cn,PROXY
+HOST-SUFFIX,onethingtech.net,PROXY
+HOST-SUFFIX,peiluyou.com,PROXY
+HOST-SUFFIX,seekr.com.cn,PROXY
+HOST-SUFFIX,uhabo.com,PROXY
+HOST-SUFFIX,walk-live.com,PROXY
+HOST-SUFFIX,wezhibo.net,PROXY
+HOST-SUFFIX,wezhibo.tv,PROXY
+HOST-SUFFIX,wzhibo.net,PROXY
+HOST-SUFFIX,wzhibo.tv,PROXY
+HOST-SUFFIX,xunleioa.com,PROXY
+HOST-SUFFIX,xycdn.com,PROXY
+HOST-SUFFIX,xycloud.com,PROXY
+HOST-SUFFIX,xylive.tv,PROXY

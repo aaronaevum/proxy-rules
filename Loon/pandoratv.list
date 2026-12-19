@@ -1,0 +1,4 @@
+# PandoraTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/PandoraTV/PandoraTV.list — checked 2026-11-27
+DOMAIN-SUFFIX,kmplayer.com
+DOMAIN-SUFFIX,pandora.tv

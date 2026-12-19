@@ -1,0 +1,11 @@
+# DynDNS
+# Source: blackmatrix7/ios_rule_script rule/Loon/DynDNS/DynDNS.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,blogdns.org
+DOMAIN-SUFFIX,dyn.com
+DOMAIN-SUFFIX,dyndns-ip.com
+DOMAIN-SUFFIX,dyndns-pics.com
+DOMAIN-SUFFIX,dyndns.org
+DOMAIN-SUFFIX,from-pr.com
+DOMAIN-SUFFIX,from-sd.com
+DOMAIN-SUFFIX,is-a-hunter.com

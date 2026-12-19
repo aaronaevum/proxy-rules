@@ -1,0 +1,14 @@
+# GuiGuDongLi
+# Source: blackmatrix7/ios_rule_script rule/Loon/GuiGuDongLi/GuiGuDongLi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,ciweekforum.com,PROXY
+  - DOMAIN-SUFFIX,enet.com.cn,PROXY
+  - DOMAIN-SUFFIX,enet16.cn,PROXY
+  - DOMAIN-SUFFIX,enet16.com,PROXY
+  - DOMAIN-SUFFIX,enet16.com.cn,PROXY
+  - DOMAIN-SUFFIX,enet16.net,PROXY
+  - DOMAIN-SUFFIX,enet369.com,PROXY
+  - DOMAIN-SUFFIX,ezhu.cn,PROXY
+  - DOMAIN-SUFFIX,ezhu.com,PROXY
+  - DOMAIN-SUFFIX,mydor.com,PROXY
+  - DOMAIN-SUFFIX,xingzhiheyi.com,PROXY

@@ -1,0 +1,11 @@
+# FengXiaWangLuo
+# Source: blackmatrix7/ios_rule_script rule/Loon/FengXiaWangLuo/FengXiaWangLuo.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,158c.com,PROXY
+HOST-SUFFIX,ali213.net,PROXY
+HOST-SUFFIX,fengyx.com,PROXY
+HOST-SUFFIX,fhyx.com,PROXY
+HOST-SUFFIX,iyouxia.com,PROXY
+HOST-SUFFIX,qu2345.com,PROXY
+HOST-SUFFIX,wy213.com,PROXY
+HOST-SUFFIX,wy213.net,PROXY

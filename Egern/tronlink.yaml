@@ -1,0 +1,9 @@
+# TronLink
+# Source: Repcz/Tool Egern/Rules/TronLink.yaml — checked 2026-11-27
+rules:
+  - DOMAIN,tronlink-images.s3.us-east-2.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,justswap.link,PROXY
+  - DOMAIN-SUFFIX,tronlink.org,PROXY
+  - IP-CIDR,18.206.50.220/32,PROXY,no-resolve
+  - IP-CIDR,3.136.94.196/32,PROXY,no-resolve
+  - IP-CIDR,44.205.88.94/32,PROXY,no-resolve

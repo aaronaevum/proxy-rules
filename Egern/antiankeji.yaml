@@ -1,0 +1,14 @@
+# AnTianKeJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/AnTianKeJi/AnTianKeJi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,antiy.cn,PROXY
+  - DOMAIN-SUFFIX,antiy.com,PROXY
+  - DOMAIN-SUFFIX,antiy.net.cn,PROXY
+  - DOMAIN-SUFFIX,antiycloud.com,PROXY
+  - DOMAIN-SUFFIX,avlinsight.com,PROXY
+  - DOMAIN-SUFFIX,avlsec.com,PROXY
+  - DOMAIN-SUFFIX,avlyun.cn,PROXY
+  - DOMAIN-SUFFIX,avlyun.com,PROXY
+  - DOMAIN-SUFFIX,avlyun.net,PROXY
+  - DOMAIN-SUFFIX,avlyun.org,PROXY
+  - DOMAIN-SUFFIX,cloud-backup.com.cn,PROXY

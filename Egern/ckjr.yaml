@@ -1,0 +1,16 @@
+# CKJR
+# Source: blackmatrix7/ios_rule_script rule/Loon/CKJR/CKJR.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,51ckjr.com,PROXY
+  - DOMAIN-SUFFIX,ckjr001.cn,PROXY
+  - DOMAIN-SUFFIX,ckjr001.com,PROXY
+  - DOMAIN-SUFFIX,ckjryy.com,PROXY
+  - DOMAIN-SUFFIX,meituo.shop,PROXY
+  - DOMAIN-SUFFIX,myckjr.cn,PROXY
+  - DOMAIN-SUFFIX,myckjr.com,PROXY
+  - DOMAIN-SUFFIX,qxckjr.com,PROXY
+  - DOMAIN-SUFFIX,sxyckjr.com,PROXY
+  - DOMAIN-SUFFIX,tengkackjr.com,PROXY
+  - DOMAIN-SUFFIX,tengkaxx.com,PROXY
+  - DOMAIN-SUFFIX,tjckjr.com,PROXY
+  - DOMAIN-SUFFIX,tkckjr.com,PROXY

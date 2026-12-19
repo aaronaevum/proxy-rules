@@ -1,0 +1,15 @@
+# HeMa
+# Source: blackmatrix7/ios_rule_script rule/Loon/HeMa/HeMa.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,freshhema.com,PROXY
+  - DOMAIN-SUFFIX,hemaapi.cn,PROXY
+  - DOMAIN-SUFFIX,hemamax.com,PROXY
+  - DOMAIN-SUFFIX,hemaopen.cn,PROXY
+  - DOMAIN-SUFFIX,hemaos.com,PROXY
+  - DOMAIN-SUFFIX,hemashare.cn,PROXY
+  - DOMAIN-SUFFIX,marioall.com,PROXY
+  - DOMAIN-SUFFIX,marioin.com,PROXY
+  - DOMAIN-SUFFIX,mariowap.com,PROXY
+  - DOMAIN-SUFFIX,rexpos.cn,PROXY
+  - DOMAIN-SUFFIX,rextech.cn,PROXY
+  - DOMAIN-SUFFIX,shyhhema.com,PROXY

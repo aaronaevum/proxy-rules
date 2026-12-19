@@ -1,0 +1,7 @@
+# AOL
+# Source: blackmatrix7/ios_rule_script rule/Loon/AOL/AOL.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,aol.ca
+DOMAIN-SUFFIX,aol.co.uk
+DOMAIN-SUFFIX,aol.com
+DOMAIN-SUFFIX,aolnews.com

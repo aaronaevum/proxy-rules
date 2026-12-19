@@ -1,0 +1,17 @@
+# Talkatone
+# Source: Aethersailor/Custom_OpenClash_Rules rule/Talkatone.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,mobilefuse.com,PROXY
+HOST-SUFFIX,inmobi.com,PROXY
+HOST-SUFFIX,crashlytics.com,PROXY
+HOST-SUFFIX,talkatone.com,PROXY
+HOST-SUFFIX,kochava.com,PROXY
+HOST-SUFFIX,tktn.be,PROXY
+HOST-SUFFIX,cohere.com,PROXY
+HOST-SUFFIX,ip-api.com,PROXY
+HOST-SUFFIX,agkn.com,PROXY
+HOST-SUFFIX,tktn.at,PROXY
+IP-CIDR,50.117.27.0/24,PROXY
+IP-CIDR,69.46.75.0/24,PROXY
+IP-CIDR,205.164.56.0/24,PROXY
+IP-CIDR,63.251.124.0/24,PROXY

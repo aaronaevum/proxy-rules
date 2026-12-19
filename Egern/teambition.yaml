@@ -1,0 +1,13 @@
+# Teambition
+# Source: blackmatrix7/ios_rule_script rule/Loon/Teambition/Teambition.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,jianliao.com,PROXY
+  - DOMAIN-SUFFIX,project.ai,PROXY
+  - DOMAIN-SUFFIX,talk.ai,PROXY
+  - DOMAIN-SUFFIX,tbapp.com,PROXY
+  - DOMAIN-SUFFIX,tburl.in,PROXY
+  - DOMAIN-SUFFIX,teambition.com,PROXY
+  - DOMAIN-SUFFIX,teambition.io,PROXY
+  - DOMAIN-SUFFIX,teambition.net,PROXY
+  - DOMAIN-SUFFIX,teambitionapis.com,PROXY
+  - DOMAIN-SUFFIX,today.ai,PROXY

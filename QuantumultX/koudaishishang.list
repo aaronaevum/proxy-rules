@@ -1,0 +1,25 @@
+# KouDaiShiShang
+# Source: blackmatrix7/ios_rule_script rule/Loon/KouDaiShiShang/KouDaiShiShang.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,91ruyu.com,PROXY
+HOST-SUFFIX,bibikan.cn,PROXY
+HOST-SUFFIX,fang.xin,PROXY
+HOST-SUFFIX,fangxin.com,PROXY
+HOST-SUFFIX,geili.cn,PROXY
+HOST-SUFFIX,geilicdn.com,PROXY
+HOST-SUFFIX,kou6ai.cn,PROXY
+HOST-SUFFIX,koudai.cn,PROXY
+HOST-SUFFIX,koudai.com,PROXY
+HOST-SUFFIX,v5.cc,PROXY
+HOST-SUFFIX,vdian.com,PROXY
+HOST-SUFFIX,wdfangyi.com,PROXY
+HOST-SUFFIX,weidian-inc.com,PROXY
+HOST-SUFFIX,weidian.cc,PROXY
+HOST-SUFFIX,weidian.cn,PROXY
+HOST-SUFFIX,weidian.com,PROXY
+HOST-SUFFIX,weidianfans.com,PROXY
+HOST-SUFFIX,xihuan.com.cn,PROXY
+HOST-SUFFIX,youshop01.com,PROXY
+HOST-SUFFIX,youshop02.com,PROXY
+HOST-SUFFIX,youshop03.com,PROXY
+HOST-SUFFIX,youshop04.com,PROXY

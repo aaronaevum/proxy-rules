@@ -1,0 +1,11 @@
+# Dedao
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dedao/Dedao.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,biji.com,PROXY
+HOST-SUFFIX,ddmogo.com,PROXY
+HOST-SUFFIX,igetget.cn,PROXY
+HOST-SUFFIX,igetget.com,PROXY
+HOST-SUFFIX,luojilab.com,PROXY
+HOST-SUFFIX,mogoo.com,PROXY
+HOST-SUFFIX,sao.cn,PROXY
+HOST-SUFFIX,saolife.com,PROXY

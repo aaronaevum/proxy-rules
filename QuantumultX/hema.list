@@ -1,0 +1,15 @@
+# HeMa
+# Source: blackmatrix7/ios_rule_script rule/Loon/HeMa/HeMa.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,freshhema.com,PROXY
+HOST-SUFFIX,hemaapi.cn,PROXY
+HOST-SUFFIX,hemamax.com,PROXY
+HOST-SUFFIX,hemaopen.cn,PROXY
+HOST-SUFFIX,hemaos.com,PROXY
+HOST-SUFFIX,hemashare.cn,PROXY
+HOST-SUFFIX,marioall.com,PROXY
+HOST-SUFFIX,marioin.com,PROXY
+HOST-SUFFIX,mariowap.com,PROXY
+HOST-SUFFIX,rexpos.cn,PROXY
+HOST-SUFFIX,rextech.cn,PROXY
+HOST-SUFFIX,shyhhema.com,PROXY

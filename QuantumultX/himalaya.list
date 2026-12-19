@@ -1,0 +1,21 @@
+# Himalaya
+# Source: blackmatrix7/ios_rule_script rule/Loon/Himalaya/Himalaya.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,9nali.com,PROXY
+HOST-SUFFIX,conchdate.com,PROXY
+HOST-SUFFIX,himalaya.com,PROXY
+HOST-SUFFIX,himalaya.cool,PROXY
+HOST-SUFFIX,qingxuetang.com,PROXY
+HOST-SUFFIX,soundconch.com,PROXY
+HOST-SUFFIX,tableauxmly.com,PROXY
+HOST-SUFFIX,xima.tv,PROXY
+HOST-SUFFIX,ximalaya.com,PROXY
+HOST-SUFFIX,ximalaya.fm,PROXY
+HOST-SUFFIX,ximalaya.tv,PROXY
+HOST-SUFFIX,ximalayadata.com,PROXY
+HOST-SUFFIX,xmcdn.com,PROXY
+HOST-SUFFIX,zhishif.com,PROXY
+HOST-SUFFIX,zhishinn.com,PROXY
+HOST-SUFFIX,zhishiu.com,PROXY
+HOST-SUFFIX,zhishiv.com,PROXY
+# Dropped (QX remote rule has no USER-AGENT rule): USER-AGENT,Himalaya*

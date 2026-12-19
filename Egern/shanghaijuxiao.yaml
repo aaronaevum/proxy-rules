@@ -1,0 +1,8 @@
+# ShangHaiJuXiao
+# Source: blackmatrix7/ios_rule_script rule/Loon/ShangHaiJuXiao/ShangHaiJuXiao.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,bubuying.net,PROXY
+  - DOMAIN-SUFFIX,kuaishuru.net,PROXY
+  - DOMAIN-SUFFIX,mdvdns.com,PROXY
+  - DOMAIN-SUFFIX,mediav.com,PROXY
+  - DOMAIN-SUFFIX,mvad.com,PROXY

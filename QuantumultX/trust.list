@@ -1,0 +1,16 @@
+# Trust
+# Source: Repcz/Tool Egern/Rules/Trust.yaml — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,api.avax.network,PROXY
+HOST-SUFFIX,ankr.com,PROXY
+HOST-SUFFIX,coinpedia.org,PROXY
+HOST-SUFFIX,crypto.news,PROXY
+HOST-SUFFIX,cryptonews.com,PROXY
+HOST-SUFFIX,kodif.io,PROXY
+HOST-SUFFIX,nariox.org,PROXY
+HOST-SUFFIX,ninerealms.com,PROXY
+HOST-SUFFIX,thebittimes.com,PROXY
+HOST-SUFFIX,trongrid.io,PROXY
+HOST-SUFFIX,trustwallet.com,PROXY
+HOST-SUFFIX,twnodes.com,PROXY
+HOST-SUFFIX,walletconnect.com,PROXY

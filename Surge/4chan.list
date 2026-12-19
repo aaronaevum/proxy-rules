@@ -1,0 +1,6 @@
+# 4chan
+# Source: blackmatrix7/ios_rule_script rule/Loon/4chan/4chan.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,4cdn.org
+DOMAIN-SUFFIX,4chan.org
+DOMAIN-SUFFIX,4channel.org

@@ -1,0 +1,5 @@
+# Wanfang
+# Source: blackmatrix7/ios_rule_script rule/Loon/Wanfang/Wanfang.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,wanfangdata.com.cn,PROXY
+  - DOMAIN-SUFFIX,wf.pub,PROXY

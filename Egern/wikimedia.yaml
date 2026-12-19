@@ -1,0 +1,23 @@
+# Wikimedia
+# Source: blackmatrix7/ios_rule_script rule/Loon/Wikimedia/Wikimedia.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,mediawiki.org,PROXY
+  - DOMAIN-SUFFIX,toolforge.org,PROXY
+  - DOMAIN-SUFFIX,w.wiki,PROXY
+  - DOMAIN-SUFFIX,wikibooks.org,PROXY
+  - DOMAIN-SUFFIX,wikidata.org,PROXY
+  - DOMAIN-SUFFIX,wikileaks.org,PROXY
+  - DOMAIN-SUFFIX,wikimedia.org,PROXY
+  - DOMAIN-SUFFIX,wikimediacloud.org,PROXY
+  - DOMAIN-SUFFIX,wikimediafoundation.org,PROXY
+  - DOMAIN-SUFFIX,wikinews.org,PROXY
+  - DOMAIN-SUFFIX,wikipedia.com,PROXY
+  - DOMAIN-SUFFIX,wikipedia.org,PROXY
+  - DOMAIN-SUFFIX,wikiquote.org,PROXY
+  - DOMAIN-SUFFIX,wikisource.org,PROXY
+  - DOMAIN-SUFFIX,wikiversity.org,PROXY
+  - DOMAIN-SUFFIX,wikivoyage.org,PROXY
+  - DOMAIN-SUFFIX,wiktionary.org,PROXY
+  - DOMAIN-SUFFIX,wmcloud.org,PROXY
+  - DOMAIN-SUFFIX,wmflabs.org,PROXY
+  - DOMAIN-SUFFIX,wmfusercontent.org,PROXY

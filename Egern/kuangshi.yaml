@@ -1,0 +1,29 @@
+# KuangShi
+# Source: blackmatrix7/ios_rule_script rule/Loon/KuangShi/KuangShi.list — checked 2026-11-27
+# Note: upstream also ships a _Resolve variant with the identical rules (resolution enabled); not merged — it is an alternative, not additional rules.
+rules:
+  - DOMAIN-SUFFIX,brainplusplus.com.cn,PROXY
+  - DOMAIN-SUFFIX,brainpp.cn,PROXY
+  - DOMAIN-SUFFIX,datafun.vip,PROXY
+  - DOMAIN-SUFFIX,face-plus-plus.com,PROXY
+  - DOMAIN-SUFFIX,faceid.com,PROXY
+  - DOMAIN-SUFFIX,faceplusplus.com,PROXY
+  - DOMAIN-SUFFIX,faceplusplus.com.cn,PROXY
+  - DOMAIN-SUFFIX,imageplusplus.cn,PROXY
+  - DOMAIN-SUFFIX,imageplusplus.com,PROXY
+  - DOMAIN-SUFFIX,imageplusplus.com.cn,PROXY
+  - DOMAIN-SUFFIX,imageplusplus.net,PROXY
+  - DOMAIN-SUFFIX,kaolacam.net,PROXY
+  - DOMAIN-SUFFIX,koalacam.net,PROXY
+  - DOMAIN-SUFFIX,kuangshitech.com,PROXY
+  - DOMAIN-SUFFIX,megcup.com,PROXY
+  - DOMAIN-SUFFIX,megvii-inc.com,PROXY
+  - DOMAIN-SUFFIX,megvii.com,PROXY
+  - DOMAIN-SUFFIX,visionhacker.com,PROXY
+  - DOMAIN-SUFFIX,xcyuntech.cn,PROXY
+  - DOMAIN-SUFFIX,xiaodaijl.com,PROXY
+  - DOMAIN-SUFFIX,xlsdn.cn,PROXY
+  - DOMAIN-SUFFIX,xlsdn.com,PROXY
+  - DOMAIN-SUFFIX,yuesuoping.com,PROXY
+  - IP-CIDR,114.98.177.194/31,PROXY,no-resolve
+  - IP-CIDR,114.98.177.196/32,PROXY,no-resolve

@@ -1,0 +1,10 @@
+# Cake
+# Source: blackmatrix7/ios_rule_script rule/Loon/Cake/Cake.list — checked 2026-11-27
+rules:
+  - DOMAIN,d1koerlbtsmkf8.cloudfront.net,PROXY
+  - DOMAIN,d31wl6mro6753i.cloudfront.net,PROXY
+  - DOMAIN,static-mycake.pstatic.net,PROXY
+  - DOMAIN,vstatic-mycake.pstatic.net,PROXY
+  - DOMAIN-SUFFIX,cake.day,PROXY
+  - DOMAIN-SUFFIX,cakeapp.me,PROXY
+  - DOMAIN-SUFFIX,mycake.me,PROXY

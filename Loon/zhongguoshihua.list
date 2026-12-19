@@ -1,0 +1,7 @@
+# ZhongGuoShiHua
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhongGuoShiHua/ZhongGuoShiHua.list — checked 2026-11-27
+DOMAIN-SUFFIX,sinopec-usa.com
+DOMAIN-SUFFIX,sinopec.com
+DOMAIN-SUFFIX,sinopecgroup.com
+DOMAIN-SUFFIX,sinopecnews.com.cn
+DOMAIN-SUFFIX,sinopecsales.com

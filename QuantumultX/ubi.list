@@ -1,0 +1,8 @@
+# UBI
+# Source: blackmatrix7/ios_rule_script rule/Loon/UBI/UBI.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ubi.com,PROXY
+HOST-SUFFIX,ubisoft-orbit-savegames.s3.amazonaws.com,PROXY
+HOST-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com,PROXY
+HOST-SUFFIX,ubisoft.com,PROXY
+HOST-SUFFIX,uplay.com,PROXY

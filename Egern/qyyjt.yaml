@@ -1,0 +1,4 @@
+# Qyyjt
+# Source: blackmatrix7/ios_rule_script rule/Loon/Qyyjt/Qyyjt.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,qyyjt.cn,PROXY

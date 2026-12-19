@@ -1,0 +1,5 @@
+# BoXun
+# Source: blackmatrix7/ios_rule_script rule/Loon/BoXun/BoXun.list — checked 2026-11-27
+payload:
+  - DOMAIN-SUFFIX,bowenpress.com
+  - DOMAIN-SUFFIX,boxun.com

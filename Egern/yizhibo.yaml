@@ -1,0 +1,8 @@
+# YiZhiBo
+# Source: blackmatrix7/ios_rule_script rule/Loon/YiZhiBo/YiZhiBo.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,hifengli.com,PROXY
+  - DOMAIN-SUFFIX,liexiulive.com,PROXY
+  - DOMAIN-SUFFIX,sndks.com,PROXY
+  - DOMAIN-SUFFIX,yizhibo.com,PROXY
+  - DOMAIN-SUFFIX,yzbo.tv,PROXY

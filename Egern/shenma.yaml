@@ -1,0 +1,16 @@
+# ShenMa
+# Source: blackmatrix7/ios_rule_script rule/Loon/ShenMa/ShenMa.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,shenma-inc.com,PROXY
+  - DOMAIN-SUFFIX,sm.cn,PROXY
+  - DOMAIN-SUFFIX,smapi.cn,PROXY
+  - DOMAIN-SUFFIX,uczzd.cn,PROXY
+  - DOMAIN-SUFFIX,uczzd.com,PROXY
+  - DOMAIN-SUFFIX,uczzd.com.cn,PROXY
+  - DOMAIN-SUFFIX,uczzd.net,PROXY
+  - DOMAIN-SUFFIX,xiaoshuo1-sm.com,PROXY
+  - DOMAIN-SUFFIX,xiaoshuo2-sm.com,PROXY
+  - DOMAIN-SUFFIX,xiaoshuo3-sm.com,PROXY
+  - DOMAIN-SUFFIX,xiaoshuo4-sm.com,PROXY
+  - DOMAIN-SUFFIX,xiaoshuo5-sm.com,PROXY
+  - DOMAIN-SUFFIX,yisou.com,PROXY

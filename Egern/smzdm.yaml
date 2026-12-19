@@ -1,0 +1,12 @@
+# SMZDM
+# Source: blackmatrix7/ios_rule_script rule/Loon/SMZDM/SMZDM.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,faxianpindao.com,PROXY
+  - DOMAIN-SUFFIX,quaolai.com,PROXY
+  - DOMAIN-SUFFIX,smzdm.com,PROXY
+  - DOMAIN-SUFFIX,smzdmimg.com,PROXY
+  - DOMAIN-SUFFIX,valueq-sea.com,PROXY
+  - DOMAIN-SUFFIX,wanwuzhinan.com,PROXY
+  - DOMAIN-SUFFIX,zdm.net,PROXY
+  - DOMAIN-SUFFIX,zdmimg.com,PROXY
+  - DOMAIN-SUFFIX,zhidemai.com,PROXY

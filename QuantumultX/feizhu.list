@@ -1,0 +1,23 @@
+# FeiZhu
+# Source: blackmatrix7/ios_rule_script rule/Loon/FeiZhu/FeiZhu.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,alitrip.com,PROXY
+HOST-SUFFIX,asczwa.com,PROXY
+HOST-SUFFIX,asczxcefsv.com,PROXY
+HOST-SUFFIX,bcvbw.com,PROXY
+HOST-SUFFIX,dfkhgj.com,PROXY
+HOST-SUFFIX,edcdfg.com,PROXY
+HOST-SUFFIX,ereuiib.com,PROXY
+HOST-SUFFIX,fdfgdf.cn,PROXY
+HOST-SUFFIX,feizhu.cn,PROXY
+HOST-SUFFIX,feizhu.com,PROXY
+HOST-SUFFIX,fliggy.com,PROXY
+HOST-SUFFIX,fliggy.hk,PROXY
+HOST-SUFFIX,iuynfg.com,PROXY
+HOST-SUFFIX,jhgtgb.com,PROXY
+HOST-SUFFIX,mnbvbqw.com,PROXY
+HOST-SUFFIX,ujmjk.com,PROXY
+HOST-SUFFIX,vfvdf.com,PROXY
+HOST-SUFFIX,xcvvs.com,PROXY
+HOST-SUFFIX,zxczw.com,PROXY
+HOST-SUFFIX,zzxca.com,PROXY

@@ -1,0 +1,10 @@
+# Anjuke
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anjuke/Anjuke.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,aifang.com,PROXY
+  - DOMAIN-SUFFIX,aifcdn.com,PROXY
+  - DOMAIN-SUFFIX,ajkinclude.com,PROXY
+  - DOMAIN-SUFFIX,anjuke.cn,PROXY
+  - DOMAIN-SUFFIX,anjuke.com,PROXY
+  - DOMAIN-SUFFIX,anjukestatic.com,PROXY
+  - DOMAIN-SUFFIX,jikejia.cn,PROXY

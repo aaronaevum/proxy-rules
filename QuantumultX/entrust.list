@@ -1,0 +1,10 @@
+# Entrust
+# Source: blackmatrix7/ios_rule_script rule/Loon/Entrust/Entrust.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,affirmtrust.com,PROXY
+HOST-SUFFIX,atos.net,PROXY
+HOST-SUFFIX,certificat2.com,PROXY
+HOST-SUFFIX,entrust.net,PROXY
+HOST-SUFFIX,entrustdatacard.com,PROXY
+HOST-SUFFIX,myatos.net,PROXY
+HOST-SUFFIX,trendmicro.com,PROXY

@@ -1,0 +1,22 @@
+# 6JianFang
+# Source: blackmatrix7/ios_rule_script rule/Loon/6JianFang/6JianFang.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,6.cn,PROXY
+HOST-SUFFIX,6.com.cn,PROXY
+HOST-SUFFIX,6imgcss.cn,PROXY
+HOST-SUFFIX,6resource.cn,PROXY
+HOST-SUFFIX,6rooms.com,PROXY
+HOST-SUFFIX,6static.cn,PROXY
+HOST-SUFFIX,6staticcdn.cn,PROXY
+HOST-SUFFIX,6webimg.cn,PROXY
+HOST-SUFFIX,ccpod.com,PROXY
+HOST-SUFFIX,faceroom.cn,PROXY
+HOST-SUFFIX,footbig.com,PROXY
+HOST-SUFFIX,huanpeng.com,PROXY
+HOST-SUFFIX,imgjs6.cn,PROXY
+HOST-SUFFIX,luyanhui.com,PROXY
+HOST-SUFFIX,sixresource.cn,PROXY
+HOST-SUFFIX,sixstatic.cn,PROXY
+HOST-SUFFIX,webimgs.cn,PROXY
+HOST-SUFFIX,wwwstatic.cn,PROXY
+HOST-SUFFIX,xiu123.cn,PROXY

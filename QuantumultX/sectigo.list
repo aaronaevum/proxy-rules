@@ -1,0 +1,10 @@
+# Sectigo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Sectigo/Sectigo.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,enterprisessl.com,PROXY
+HOST-SUFFIX,hackerguardian.com,PROXY
+HOST-SUFFIX,instantssl.com,PROXY
+HOST-SUFFIX,optimumssl.com,PROXY
+HOST-SUFFIX,positivessl.com,PROXY
+HOST-SUFFIX,sectigo.com,PROXY
+HOST-SUFFIX,usertrust.com,PROXY

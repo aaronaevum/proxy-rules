@@ -1,0 +1,20 @@
+# ZhiYinManKe
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhiYinManKe/ZhiYinManKe.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,51kanmanhua.com,PROXY
+  - DOMAIN-SUFFIX,mkdata.top,PROXY
+  - DOMAIN-SUFFIX,mkpush.com,PROXY
+  - DOMAIN-SUFFIX,mkzcdn.com,PROXY
+  - DOMAIN-SUFFIX,mkzhan.cn,PROXY
+  - DOMAIN-SUFFIX,mkzhan.com,PROXY
+  - DOMAIN-SUFFIX,mkzhan.com.cn,PROXY
+  - DOMAIN-SUFFIX,mkzhan.net,PROXY
+  - DOMAIN-SUFFIX,xiaomingtaiji.cc,PROXY
+  - DOMAIN-SUFFIX,xiaomingtaiji.cn,PROXY
+  - DOMAIN-SUFFIX,xiaomingtaiji.com,PROXY
+  - DOMAIN-SUFFIX,xiaomingtaiji.com.cn,PROXY
+  - DOMAIN-SUFFIX,xiaomingtaiji.net,PROXY
+  - DOMAIN-SUFFIX,xiaoshuohui.com.cn,PROXY
+  - DOMAIN-SUFFIX,xiaoshuohui.net,PROXY
+  - DOMAIN-SUFFIX,zymk.cn,PROXY
+  - DOMAIN-SUFFIX,zymkcdn.com,PROXY

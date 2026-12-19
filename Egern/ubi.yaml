@@ -1,0 +1,8 @@
+# UBI
+# Source: blackmatrix7/ios_rule_script rule/Loon/UBI/UBI.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,ubi.com,PROXY
+  - DOMAIN-SUFFIX,ubisoft-orbit-savegames.s3.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com,PROXY
+  - DOMAIN-SUFFIX,ubisoft.com,PROXY
+  - DOMAIN-SUFFIX,uplay.com,PROXY

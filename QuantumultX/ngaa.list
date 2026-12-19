@@ -1,0 +1,32 @@
+# NGAA
+# Source: blackmatrix7/ios_rule_script rule/Loon/NGAA/NGAA.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,chinagslb.cn,PROXY
+HOST-SUFFIX,chinagslb.com,PROXY
+HOST-SUFFIX,chinagslb.net,PROXY
+HOST-SUFFIX,cngslb.cn,PROXY
+HOST-SUFFIX,cngslb.com,PROXY
+HOST-SUFFIX,cngslb.net,PROXY
+HOST-SUFFIX,ispcache.cn,PROXY
+HOST-SUFFIX,ispcache.net,PROXY
+HOST-SUFFIX,kuaifan.shop,PROXY
+HOST-SUFFIX,ngaa.cn,PROXY
+HOST-SUFFIX,ngaa.com.cn,PROXY
+HOST-SUFFIX,ngaa.info,PROXY
+HOST-SUFFIX,ngaa.net.cn,PROXY
+HOST-SUFFIX,ngaa.org.cn,PROXY
+HOST-SUFFIX,ngaa.shop,PROXY
+HOST-SUFFIX,ngaa.top,PROXY
+HOST-SUFFIX,ngaacdn.cn,PROXY
+HOST-SUFFIX,ngaacdn.com,PROXY
+HOST-SUFFIX,ngaacdn.net,PROXY
+HOST-SUFFIX,ngaagslb.cn,PROXY
+HOST-SUFFIX,ngaagslb.com,PROXY
+HOST-SUFFIX,ngaagslb.net,PROXY
+HOST-SUFFIX,sinocache.cn,PROXY
+HOST-SUFFIX,sinocache.com.cn,PROXY
+HOST-SUFFIX,sinocache.net,PROXY
+HOST-SUFFIX,sinogslb.cn,PROXY
+HOST-SUFFIX,sinogslb.com,PROXY
+HOST-SUFFIX,sinogslb.net,PROXY
+HOST-SUFFIX,speedin.shop,PROXY

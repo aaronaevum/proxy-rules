@@ -1,0 +1,16 @@
+# Anime
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anime/Anime.list — checked 2026-11-27
+payload:
+  - DOMAIN-SUFFIX,9anime.cz
+  - DOMAIN-SUFFIX,9anime.id
+  - DOMAIN-SUFFIX,9anime.to
+  - DOMAIN-SUFFIX,9anime.ws
+  - DOMAIN-SUFFIX,animedao-tv.com
+  - DOMAIN-SUFFIX,crunchyroll.com
+  - DOMAIN-SUFFIX,funimation.com
+  - DOMAIN-SUFFIX,gogo-load.com
+  - DOMAIN-SUFFIX,gogoanime.vc
+  - DOMAIN-SUFFIX,gogoanime.wiki
+  - DOMAIN-SUFFIX,gogocdn.net
+  - DOMAIN-SUFFIX,hidive.com
+  - DOMAIN-SUFFIX,vrv.co

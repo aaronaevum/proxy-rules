@@ -1,0 +1,6 @@
+# HibyMusic
+# Source: blackmatrix7/ios_rule_script rule/Loon/HibyMusic/HibyMusic.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,hiby.cd,PROXY
+  - DOMAIN-SUFFIX,hiby.com,PROXY
+  - DOMAIN-SUFFIX,hibymusic.com,PROXY

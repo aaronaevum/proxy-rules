@@ -1,0 +1,21 @@
+# JiGuangTuiSong
+# Source: blackmatrix7/ios_rule_script rule/Loon/JiGuangTuiSong/JiGuangTuiSong.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,42r.cn,PROXY
+HOST-SUFFIX,5566ua.com,PROXY
+HOST-SUFFIX,aurorapush.cn,PROXY
+HOST-SUFFIX,e0n.cn,PROXY
+HOST-SUFFIX,easytomessage.com,PROXY
+HOST-SUFFIX,japps.cn,PROXY
+HOST-SUFFIX,jchat.io,PROXY
+HOST-SUFFIX,jiguang.cn,PROXY
+HOST-SUFFIX,jmlk.co,PROXY
+HOST-SUFFIX,jpush.cn,PROXY
+HOST-SUFFIX,jpush.io,PROXY
+HOST-SUFFIX,jpushoa.com,PROXY
+HOST-SUFFIX,jsurvey.cn,PROXY
+HOST-SUFFIX,jvoice.cn,PROXY
+HOST-SUFFIX,kc9.cn,PROXY
+HOST-SUFFIX,n0q.cn,PROXY
+HOST-SUFFIX,pushcfg.com,PROXY
+HOST-SUFFIX,s0n.cn,PROXY

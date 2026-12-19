@@ -1,0 +1,6 @@
+# BeStore
+# Source: blackmatrix7/ios_rule_script rule/Loon/BeStore/BeStore.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,517lppz.com,PROXY
+  - DOMAIN-SUFFIX,lppz.com,PROXY
+  - DOMAIN-SUFFIX,lppzimg.com,PROXY

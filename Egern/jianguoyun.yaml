@@ -1,0 +1,8 @@
+# JianGuoYun
+# Source: blackmatrix7/ios_rule_script rule/Loon/JianGuoYun/JianGuoYun.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,gdfgq.club,PROXY
+  - DOMAIN-SUFFIX,jianguopuzi.com,PROXY
+  - DOMAIN-SUFFIX,jianguoyun.com,PROXY
+  - DOMAIN-SUFFIX,nutstore.net,PROXY
+  - DOMAIN-SUFFIX,nutstorehq.com,PROXY

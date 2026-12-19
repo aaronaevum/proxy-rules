@@ -1,0 +1,10 @@
+# DanDanZan
+# Source: blackmatrix7/ios_rule_script rule/Loon/DanDanZan/DanDanZan.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,343480.com,PROXY
+HOST-SUFFIX,baduziyuan.com,PROXY
+HOST-SUFFIX,com-hs-hkdy.com,PROXY
+HOST-SUFFIX,czybjz.com,PROXY
+HOST-SUFFIX,dandanzan.com,PROXY
+HOST-SUFFIX,fjhps.com,PROXY
+HOST-SUFFIX,kuyunbo.club,PROXY

@@ -1,0 +1,6 @@
+# ShiNongZhiKe
+# Source: blackmatrix7/ios_rule_script rule/Loon/ShiNongZhiKe/ShiNongZhiKe.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,senseagro.cn
+DOMAIN-SUFFIX,senseagro.com
+DOMAIN-SUFFIX,senseagro.com.cn

@@ -1,0 +1,9 @@
+# QuickConnect
+# Source: blackmatrix7/ios_rule_script rule/Loon/QuickConnect/QuickConnect.list — checked 2026-11-27
+rules:
+  - DOMAIN,account.synology.com,PROXY
+  - DOMAIN,global.quickconnect.cn,PROXY
+  - DOMAIN,sns.synology.com,PROXY
+  - DOMAIN-SUFFIX,download.synology.com,PROXY
+  - DOMAIN-SUFFIX,quickconnect.com,PROXY
+  - DOMAIN-SUFFIX,quickconnect.to,PROXY

@@ -1,0 +1,6 @@
+# Dynu
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dynu/Dynu.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,dynu.com,PROXY
+  - DOMAIN-SUFFIX,dynu.net,PROXY
+  - DOMAIN-SUFFIX,freeddns.org,PROXY

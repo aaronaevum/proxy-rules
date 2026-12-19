@@ -1,0 +1,16 @@
+# TianYaForum
+# Source: blackmatrix7/ios_rule_script rule/Loon/TianYaForum/TianYaForum.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,gz12301.com,PROXY
+HOST-SUFFIX,hainan.com,PROXY
+HOST-SUFFIX,hainan.net,PROXY
+HOST-SUFFIX,hi114.cn,PROXY
+HOST-SUFFIX,hibusiness.com,PROXY
+HOST-SUFFIX,hifortune.net,PROXY
+HOST-SUFFIX,laibafile.cn,PROXY
+HOST-SUFFIX,tianya.cn,PROXY
+HOST-SUFFIX,tianya.com.cn,PROXY
+HOST-SUFFIX,tianyablog.com,PROXY
+HOST-SUFFIX,tianyaclub.com,PROXY
+HOST-SUFFIX,tianyaui.com,PROXY
+HOST-SUFFIX,tysurl.com,PROXY

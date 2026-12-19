@@ -1,0 +1,5 @@
+# Anonv
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anonv/Anonv.list — checked 2026-11-27
+payload:
+  - DOMAIN-SUFFIX,anon-v.com
+  - DOMAIN-SUFFIX,anon-v.lol

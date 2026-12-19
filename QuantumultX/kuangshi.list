@@ -1,0 +1,29 @@
+# KuangShi
+# Source: blackmatrix7/ios_rule_script rule/Loon/KuangShi/KuangShi.list — checked 2026-11-27
+# Note: upstream also ships a _Resolve variant with the identical rules (resolution enabled); not merged — it is an alternative, not additional rules.
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,brainplusplus.com.cn,PROXY
+HOST-SUFFIX,brainpp.cn,PROXY
+HOST-SUFFIX,datafun.vip,PROXY
+HOST-SUFFIX,face-plus-plus.com,PROXY
+HOST-SUFFIX,faceid.com,PROXY
+HOST-SUFFIX,faceplusplus.com,PROXY
+HOST-SUFFIX,faceplusplus.com.cn,PROXY
+HOST-SUFFIX,imageplusplus.cn,PROXY
+HOST-SUFFIX,imageplusplus.com,PROXY
+HOST-SUFFIX,imageplusplus.com.cn,PROXY
+HOST-SUFFIX,imageplusplus.net,PROXY
+HOST-SUFFIX,kaolacam.net,PROXY
+HOST-SUFFIX,koalacam.net,PROXY
+HOST-SUFFIX,kuangshitech.com,PROXY
+HOST-SUFFIX,megcup.com,PROXY
+HOST-SUFFIX,megvii-inc.com,PROXY
+HOST-SUFFIX,megvii.com,PROXY
+HOST-SUFFIX,visionhacker.com,PROXY
+HOST-SUFFIX,xcyuntech.cn,PROXY
+HOST-SUFFIX,xiaodaijl.com,PROXY
+HOST-SUFFIX,xlsdn.cn,PROXY
+HOST-SUFFIX,xlsdn.com,PROXY
+HOST-SUFFIX,yuesuoping.com,PROXY
+IP-CIDR,114.98.177.194/31,PROXY
+IP-CIDR,114.98.177.196/32,PROXY

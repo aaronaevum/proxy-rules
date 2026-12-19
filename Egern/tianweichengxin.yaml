@@ -1,0 +1,26 @@
+# TianWeiChengXin
+# Source: blackmatrix7/ios_rule_script rule/Loon/TianWeiChengXin/TianWeiChengXin.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,4006663999.cn,PROXY
+  - DOMAIN-SUFFIX,6rencn.com,PROXY
+  - DOMAIN-SUFFIX,dcocsp.cn,PROXY
+  - DOMAIN-SUFFIX,ev-ssl.cn,PROXY
+  - DOMAIN-SUFFIX,ev-ssl.com.cn,PROXY
+  - DOMAIN-SUFFIX,fxg365.cn,PROXY
+  - DOMAIN-SUFFIX,helloid.cn,PROXY
+  - DOMAIN-SUFFIX,itrus.cn,PROXY
+  - DOMAIN-SUFFIX,itrus.com,PROXY
+  - DOMAIN-SUFFIX,itrus.com.cn,PROXY
+  - DOMAIN-SUFFIX,itrus.net.cn,PROXY
+  - DOMAIN-SUFFIX,itruscloud.com,PROXY
+  - DOMAIN-SUFFIX,itrusign.cn,PROXY
+  - DOMAIN-SUFFIX,itrusign.com,PROXY
+  - DOMAIN-SUFFIX,mingjian365.cn,PROXY
+  - DOMAIN-SUFFIX,mingjian365.com,PROXY
+  - DOMAIN-SUFFIX,mingjian365.net,PROXY
+  - DOMAIN-SUFFIX,mj365.club,PROXY
+  - DOMAIN-SUFFIX,mj365.site,PROXY
+  - DOMAIN-SUFFIX,mj365.vip,PROXY
+  - DOMAIN-SUFFIX,nowhttps.com,PROXY
+  - DOMAIN-SUFFIX,yunssl.cn,PROXY
+  - DOMAIN-SUFFIX,yunssl.com,PROXY

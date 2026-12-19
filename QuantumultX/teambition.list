@@ -1,0 +1,13 @@
+# Teambition
+# Source: blackmatrix7/ios_rule_script rule/Loon/Teambition/Teambition.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,jianliao.com,PROXY
+HOST-SUFFIX,project.ai,PROXY
+HOST-SUFFIX,talk.ai,PROXY
+HOST-SUFFIX,tbapp.com,PROXY
+HOST-SUFFIX,tburl.in,PROXY
+HOST-SUFFIX,teambition.com,PROXY
+HOST-SUFFIX,teambition.io,PROXY
+HOST-SUFFIX,teambition.net,PROXY
+HOST-SUFFIX,teambitionapis.com,PROXY
+HOST-SUFFIX,today.ai,PROXY

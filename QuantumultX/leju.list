@@ -1,0 +1,23 @@
+# LeJu
+# Source: blackmatrix7/ios_rule_script rule/Loon/LeJu/LeJu.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,91leju.cn,PROXY
+HOST-SUFFIX,91leju.com.cn,PROXY
+HOST-SUFFIX,91leju.net,PROXY
+HOST-SUFFIX,dichan.com,PROXY
+HOST-SUFFIX,dichan.net,PROXY
+HOST-SUFFIX,esfimg.com,PROXY
+HOST-SUFFIX,fangdudu.com,PROXY
+HOST-SUFFIX,houseimg.com,PROXY
+HOST-SUFFIX,ileju.cn,PROXY
+HOST-SUFFIX,ileju.com,PROXY
+HOST-SUFFIX,jiajuimg.com,PROXY
+HOST-SUFFIX,leju.cn,PROXY
+HOST-SUFFIX,leju.com,PROXY
+HOST-SUFFIX,ljimg.com,PROXY
+HOST-SUFFIX,quanup.com,PROXY
+HOST-SUFFIX,sousea.com,PROXY
+HOST-SUFFIX,xhaiwai.com,PROXY
+HOST-SUFFIX,xhwhouse.cn,PROXY
+HOST-SUFFIX,xhwhouse.com,PROXY
+HOST-SUFFIX,yiqisooimg.com,PROXY

@@ -1,0 +1,6 @@
+# OKX
+# Source: blackmatrix7/ios_rule_script rule/Loon/OKX/OKX.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,okex.com,PROXY
+HOST-SUFFIX,oklink.com,PROXY
+HOST-SUFFIX,okx.com,PROXY

@@ -1,0 +1,13 @@
+# BaiFenDian
+# Source: blackmatrix7/ios_rule_script rule/Loon/BaiFenDian/BaiFenDian.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,baifendian.com,PROXY
+  - DOMAIN-SUFFIX,bfdcdn.com,PROXY
+  - DOMAIN-SUFFIX,bfdcloud.com,PROXY
+  - DOMAIN-SUFFIX,blingoffice.com,PROXY
+  - DOMAIN-SUFFIX,marimall.cn,PROXY
+  - DOMAIN-SUFFIX,mediaforce.cn,PROXY
+  - DOMAIN-SUFFIX,pdeepmatrix.com,PROXY
+  - DOMAIN-SUFFIX,percent.cn,PROXY
+  - DOMAIN-SUFFIX,pertalk.cn,PROXY
+  - DOMAIN-SUFFIX,xworld.net.cn,PROXY

@@ -1,0 +1,10 @@
+# Embl
+# Source: blackmatrix7/ios_rule_script rule/Loon/Embl/Embl.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ebi.ac.uk,PROXY
+HOST-SUFFIX,embl-hamburg.de,PROXY
+HOST-SUFFIX,embl.de,PROXY
+HOST-SUFFIX,embl.fr,PROXY
+HOST-SUFFIX,embl.it,PROXY
+HOST-SUFFIX,embl.org,PROXY
+HOST-SUFFIX,emblstatic.net,PROXY

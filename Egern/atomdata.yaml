@@ -1,0 +1,6 @@
+# Atomdata
+# Source: blackmatrix7/ios_rule_script rule/Loon/Atomdata/Atomdata.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,analytics-data.io,PROXY
+  - DOMAIN-SUFFIX,atom-data.io,PROXY
+  - DOMAIN-SUFFIX,ironbeast.io,PROXY

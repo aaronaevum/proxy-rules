@@ -1,0 +1,11 @@
+# DynDNS
+# Source: blackmatrix7/ios_rule_script rule/Loon/DynDNS/DynDNS.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,blogdns.org,PROXY
+  - DOMAIN-SUFFIX,dyn.com,PROXY
+  - DOMAIN-SUFFIX,dyndns-ip.com,PROXY
+  - DOMAIN-SUFFIX,dyndns-pics.com,PROXY
+  - DOMAIN-SUFFIX,dyndns.org,PROXY
+  - DOMAIN-SUFFIX,from-pr.com,PROXY
+  - DOMAIN-SUFFIX,from-sd.com,PROXY
+  - DOMAIN-SUFFIX,is-a-hunter.com,PROXY

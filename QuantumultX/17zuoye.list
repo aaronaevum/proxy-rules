@@ -1,0 +1,36 @@
+# 17zuoye
+# Source: blackmatrix7/ios_rule_script rule/Loon/17zuoye/17zuoye.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,17beijiang.com,PROXY
+HOST-SUFFIX,17huayuan.com,PROXY
+HOST-SUFFIX,17jzt.com,PROXY
+HOST-SUFFIX,17tiku.com,PROXY
+HOST-SUFFIX,17xueaoshu.com,PROXY
+HOST-SUFFIX,17xueba.com,PROXY
+HOST-SUFFIX,17xueshe.cn,PROXY
+HOST-SUFFIX,17xueshe.com,PROXY
+HOST-SUFFIX,17yunzhijiao.cn,PROXY
+HOST-SUFFIX,17yunzhijiao.com,PROXY
+HOST-SUFFIX,17yunzhijiao.net,PROXY
+HOST-SUFFIX,17zuoye.cn,PROXY
+HOST-SUFFIX,17zuoye.com,PROXY
+HOST-SUFFIX,17zuoye.net,PROXY
+HOST-SUFFIX,17zyw.cn,PROXY
+HOST-SUFFIX,17zyxy.cn,PROXY
+HOST-SUFFIX,17zyxy.com,PROXY
+HOST-SUFFIX,17zyxy.net,PROXY
+HOST-SUFFIX,1j1x.com,PROXY
+HOST-SUFFIX,happystudy.cc,PROXY
+HOST-SUFFIX,kuailexue.com,PROXY
+HOST-SUFFIX,langkoo.com,PROXY
+HOST-SUFFIX,oaloft.cn,PROXY
+HOST-SUFFIX,oaloft.com,PROXY
+HOST-SUFFIX,oaloft.com.cn,PROXY
+HOST-SUFFIX,oaloft.net,PROXY
+HOST-SUFFIX,taomingshi.com,PROXY
+HOST-SUFFIX,ustalk.cn,PROXY
+HOST-SUFFIX,ustalk.com,PROXY
+HOST-SUFFIX,voxlearning.com,PROXY
+HOST-SUFFIX,woshi100.com,PROXY
+HOST-SUFFIX,zuoyebao.com,PROXY
+HOST-SUFFIX,zuoyebao.net,PROXY

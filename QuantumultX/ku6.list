@@ -1,0 +1,14 @@
+# Ku6
+# Source: blackmatrix7/ios_rule_script rule/Loon/Ku6/Ku6.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,feedsp.com,PROXY
+HOST-SUFFIX,juchang.cn,PROXY
+HOST-SUFFIX,juchang.com.cn,PROXY
+HOST-SUFFIX,ku6.cn,PROXY
+HOST-SUFFIX,ku6.com,PROXY
+HOST-SUFFIX,ku6.com.cn,PROXY
+HOST-SUFFIX,ku6.net,PROXY
+HOST-SUFFIX,ku6cdn.com,PROXY
+HOST-SUFFIX,ku6img.com,PROXY
+HOST-SUFFIX,ku6vms.com,PROXY
+HOST-SUFFIX,weiguan.com,PROXY

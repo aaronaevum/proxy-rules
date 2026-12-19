@@ -1,0 +1,7 @@
+# Teams
+# Source: blackmatrix7/ios_rule_script rule/Loon/Teams/Teams.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,teams.events.data.microsoft.com,PROXY
+HOST-SUFFIX,teams.cdn.live.net,PROXY
+HOST-SUFFIX,teams.live.com,PROXY
+HOST-SUFFIX,teams.microsoft.com,PROXY

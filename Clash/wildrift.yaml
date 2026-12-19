@@ -1,0 +1,6 @@
+# WildRift
+# Source: blackmatrix7/ios_rule_script rule/Loon/WildRift/WildRift.list — checked 2026-11-27
+payload:
+  - DOMAIN-SUFFIX,pvp.net
+  - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,riotgames.com

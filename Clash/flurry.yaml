@@ -1,0 +1,4 @@
+# Flurry
+# Source: blackmatrix7/ios_rule_script rule/Loon/Flurry/Flurry.list — checked 2026-11-27
+payload:
+  - DOMAIN-SUFFIX,data.flurry.com

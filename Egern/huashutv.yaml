@@ -1,0 +1,9 @@
+# HuaShuTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/HuaShuTV/HuaShuTV.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,hzcnc.com,PROXY
+  - DOMAIN-SUFFIX,hzdtv.tv,PROXY
+  - DOMAIN-SUFFIX,hzman.net,PROXY
+  - DOMAIN-SUFFIX,wasu.cn,PROXY
+  - DOMAIN-SUFFIX,wasu.tv,PROXY
+  - DOMAIN-SUFFIX,wasumedia.cn,PROXY

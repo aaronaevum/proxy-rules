@@ -1,0 +1,16 @@
+# LianMeng
+# Source: blackmatrix7/ios_rule_script rule/Loon/LianMeng/LianMeng.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,2333333333333.com,PROXY
+HOST-SUFFIX,bqtalk.com,PROXY
+HOST-SUFFIX,faceu.com,PROXY
+HOST-SUFFIX,faceu.com.cn,PROXY
+HOST-SUFFIX,faceu.mobi,PROXY
+HOST-SUFFIX,faceu.net,PROXY
+HOST-SUFFIX,heycan.com,PROXY
+HOST-SUFFIX,qmoji.mobi,PROXY
+HOST-SUFFIX,qmoji.net,PROXY
+HOST-SUFFIX,ulikecam.cn,PROXY
+HOST-SUFFIX,ulikecam.com,PROXY
+HOST-SUFFIX,ulikecam.mobi,PROXY
+HOST-SUFFIX,ulikecam.net,PROXY

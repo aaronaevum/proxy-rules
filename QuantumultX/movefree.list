@@ -1,0 +1,10 @@
+# Movefree
+# Source: blackmatrix7/ios_rule_script rule/Loon/Movefree/Movefree.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,keepmovingwithmovefree.com,PROXY
+HOST-SUFFIX,move-free.net,PROXY
+HOST-SUFFIX,movefree.cn,PROXY
+HOST-SUFFIX,movefreeoffers.com,PROXY
+HOST-SUFFIX,movefreerewards.com,PROXY
+HOST-SUFFIX,movefrees.com,PROXY
+HOST-SUFFIX,schiffvitamins.com,PROXY

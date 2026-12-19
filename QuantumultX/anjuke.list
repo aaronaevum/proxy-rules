@@ -1,0 +1,10 @@
+# Anjuke
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anjuke/Anjuke.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,aifang.com,PROXY
+HOST-SUFFIX,aifcdn.com,PROXY
+HOST-SUFFIX,ajkinclude.com,PROXY
+HOST-SUFFIX,anjuke.cn,PROXY
+HOST-SUFFIX,anjuke.com,PROXY
+HOST-SUFFIX,anjukestatic.com,PROXY
+HOST-SUFFIX,jikejia.cn,PROXY

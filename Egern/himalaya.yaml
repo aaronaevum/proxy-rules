@@ -1,0 +1,21 @@
+# Himalaya
+# Source: blackmatrix7/ios_rule_script rule/Loon/Himalaya/Himalaya.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,9nali.com,PROXY
+  - DOMAIN-SUFFIX,conchdate.com,PROXY
+  - DOMAIN-SUFFIX,himalaya.com,PROXY
+  - DOMAIN-SUFFIX,himalaya.cool,PROXY
+  - DOMAIN-SUFFIX,qingxuetang.com,PROXY
+  - DOMAIN-SUFFIX,soundconch.com,PROXY
+  - DOMAIN-SUFFIX,tableauxmly.com,PROXY
+  - DOMAIN-SUFFIX,xima.tv,PROXY
+  - DOMAIN-SUFFIX,ximalaya.com,PROXY
+  - DOMAIN-SUFFIX,ximalaya.fm,PROXY
+  - DOMAIN-SUFFIX,ximalaya.tv,PROXY
+  - DOMAIN-SUFFIX,ximalayadata.com,PROXY
+  - DOMAIN-SUFFIX,xmcdn.com,PROXY
+  - DOMAIN-SUFFIX,zhishif.com,PROXY
+  - DOMAIN-SUFFIX,zhishinn.com,PROXY
+  - DOMAIN-SUFFIX,zhishiu.com,PROXY
+  - DOMAIN-SUFFIX,zhishiv.com,PROXY
+# Dropped (Egern rule has no USER-AGENT type): USER-AGENT,Himalaya*

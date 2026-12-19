@@ -1,0 +1,17 @@
+# DiLianWangLuo
+# Source: blackmatrix7/ios_rule_script rule/Loon/DiLianWangLuo/DiLianWangLuo.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,acadn.cn,PROXY
+HOST-SUFFIX,acadn.com,PROXY
+HOST-SUFFIX,bbbcdns.com,PROXY
+HOST-SUFFIX,dlgslb.cn,PROXY
+HOST-SUFFIX,dlgslb.net,PROXY
+HOST-SUFFIX,dwion.com,PROXY
+HOST-SUFFIX,fastcdn.com,PROXY
+HOST-SUFFIX,fastcdn.com.cn,PROXY
+HOST-SUFFIX,flxdns.cn,PROXY
+HOST-SUFFIX,flxdns.com,PROXY
+HOST-SUFFIX,globalcdn.cn,PROXY
+HOST-SUFFIX,mcadn.cn,PROXY
+HOST-SUFFIX,tlgslb.cn,PROXY
+HOST-SUFFIX,tlgslb.com,PROXY

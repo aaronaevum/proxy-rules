@@ -1,0 +1,17 @@
+# YiXiaKeJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/YiXiaKeJi/YiXiaKeJi.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,huangka.com,PROXY
+HOST-SUFFIX,iyuezhang.net,PROXY
+HOST-SUFFIX,miaokan.com,PROXY
+HOST-SUFFIX,miaopai.com,PROXY
+HOST-SUFFIX,vbbobo.com,PROXY
+HOST-SUFFIX,vitamio.net,PROXY
+HOST-SUFFIX,vitamio.org,PROXY
+HOST-SUFFIX,vitamio.tv,PROXY
+HOST-SUFFIX,vplayer.net,PROXY
+HOST-SUFFIX,weishipin.com,PROXY
+HOST-SUFFIX,xiaoka.tv,PROXY
+HOST-SUFFIX,xiaokaxiu.com,PROXY
+HOST-SUFFIX,yixia.com,PROXY
+HOST-SUFFIX,yixiatong.com,PROXY

@@ -1,0 +1,19 @@
+# XianYu
+# Source: blackmatrix7/ios_rule_script rule/Loon/XianYu/XianYu.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ewqcxz.com,PROXY
+HOST-SUFFIX,hjkhjkl.com,PROXY
+HOST-SUFFIX,iopiopl.com,PROXY
+HOST-SUFFIX,lkjujm.com,PROXY
+HOST-SUFFIX,mnbvdfg.com,PROXY
+HOST-SUFFIX,nfmrtfv.com,PROXY
+HOST-SUFFIX,poiuytw.com,PROXY
+HOST-SUFFIX,qazasd.com,PROXY
+HOST-SUFFIX,redfcv.com,PROXY
+HOST-SUFFIX,svfrrg.com,PROXY
+HOST-SUFFIX,tfgvb.com,PROXY
+HOST-SUFFIX,uyhjnm.com,PROXY
+HOST-SUFFIX,vbmnmy.com,PROXY
+HOST-SUFFIX,wsxsdf.com,PROXY
+HOST-SUFFIX,xcbbtf.com,PROXY
+HOST-SUFFIX,xianyu.mobi,PROXY

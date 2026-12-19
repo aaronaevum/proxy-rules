@@ -1,0 +1,24 @@
+# YouMengChuangXiang
+# Source: blackmatrix7/ios_rule_script rule/Loon/YouMengChuangXiang/YouMengChuangXiang.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,97973.com,PROXY
+  - DOMAIN-SUFFIX,97973.com.cn,PROXY
+  - DOMAIN-SUFFIX,carrydj.com,PROXY
+  - DOMAIN-SUFFIX,fldvz.cn,PROXY
+  - DOMAIN-SUFFIX,hj-dog.com,PROXY
+  - DOMAIN-SUFFIX,jyjqdn.cn,PROXY
+  - DOMAIN-SUFFIX,lccnxn.cn,PROXY
+  - DOMAIN-SUFFIX,ljnvb.cn,PROXY
+  - DOMAIN-SUFFIX,lzcmm9x.cn,PROXY
+  - DOMAIN-SUFFIX,maozhuar.cn,PROXY
+  - DOMAIN-SUFFIX,maozhuar.com,PROXY
+  - DOMAIN-SUFFIX,maozhuar.com.cn,PROXY
+  - DOMAIN-SUFFIX,shsyfzq.cn,PROXY
+  - DOMAIN-SUFFIX,smmdn.cn,PROXY
+  - DOMAIN-SUFFIX,sylqmn.cn,PROXY
+  - DOMAIN-SUFFIX,xcmy0.cn,PROXY
+  - DOMAIN-SUFFIX,xuanyaodang.cn,PROXY
+  - DOMAIN-SUFFIX,xuanyaodang.com,PROXY
+  - DOMAIN-SUFFIX,xuanyaodang.net,PROXY
+  - DOMAIN-SUFFIX,yblxyp.cn,PROXY
+  - DOMAIN-SUFFIX,youmengchuangxiang.com,PROXY

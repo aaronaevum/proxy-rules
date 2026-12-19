@@ -1,0 +1,11 @@
+# DianCeWangKe
+# Source: blackmatrix7/ios_rule_script rule/Loon/DianCeWangKe/DianCeWangKe.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,pgyer.cc,PROXY
+HOST-SUFFIX,pgyer.com,PROXY
+HOST-SUFFIX,pgyer.im,PROXY
+HOST-SUFFIX,qcers.com,PROXY
+HOST-SUFFIX,qcers.net,PROXY
+HOST-SUFFIX,testin.im,PROXY
+HOST-SUFFIX,tracup.com,PROXY
+HOST-SUFFIX,xcxwo.com,PROXY

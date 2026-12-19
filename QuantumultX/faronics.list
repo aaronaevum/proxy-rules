@@ -1,0 +1,21 @@
+# Faronics
+# Source: blackmatrix7/ios_rule_script rule/Loon/Faronics/Faronics.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,clickedu.co.uk,PROXY
+HOST-SUFFIX,deepfreeze.co.uk,PROXY
+HOST-SUFFIX,deepfreeze.com,PROXY
+HOST-SUFFIX,deepfreeze.com.br,PROXY
+HOST-SUFFIX,deepfreeze.eu,PROXY
+HOST-SUFFIX,deepfreeze.net,PROXY
+HOST-SUFFIX,deepfreeze.tech,PROXY
+HOST-SUFFIX,faronics.ca,PROXY
+HOST-SUFFIX,faronics.co.uk,PROXY
+HOST-SUFFIX,faronics.com,PROXY
+HOST-SUFFIX,faronics.com.au,PROXY
+HOST-SUFFIX,faronics.com.sg,PROXY
+HOST-SUFFIX,faronics.eu,PROXY
+HOST-SUFFIX,faronics.kayako.com,PROXY
+HOST-SUFFIX,faronics.tech,PROXY
+HOST-SUFFIX,faronicslabs.com,PROXY
+HOST-SUFFIX,faronicswise.co.uk,PROXY
+HOST-SUFFIX,faronicswise.com,PROXY

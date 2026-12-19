@@ -1,0 +1,6 @@
+# Anthropic
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anthropic/Anthropic.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai

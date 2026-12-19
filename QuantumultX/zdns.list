@@ -1,0 +1,15 @@
+# ZDNS
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZDNS/ZDNS.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,zcmbc.com.cn,PROXY
+HOST-SUFFIX,zdns.cn,PROXY
+HOST-SUFFIX,zdns.net.cn,PROXY
+HOST-SUFFIX,zdns.org.cn,PROXY
+HOST-SUFFIX,zdnscloud.biz,PROXY
+HOST-SUFFIX,zdnscloud.cn,PROXY
+HOST-SUFFIX,zdnscloud.com,PROXY
+HOST-SUFFIX,zdnscloud.com.cn,PROXY
+HOST-SUFFIX,zdnscloud.info,PROXY
+HOST-SUFFIX,zdnscloud.net,PROXY
+HOST-SUFFIX,zdnscloud.net.cn,PROXY
+HOST-SUFFIX,zdnscloud.org.cn,PROXY

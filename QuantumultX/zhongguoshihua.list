@@ -1,0 +1,8 @@
+# ZhongGuoShiHua
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhongGuoShiHua/ZhongGuoShiHua.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,sinopec-usa.com,PROXY
+HOST-SUFFIX,sinopec.com,PROXY
+HOST-SUFFIX,sinopecgroup.com,PROXY
+HOST-SUFFIX,sinopecnews.com.cn,PROXY
+HOST-SUFFIX,sinopecsales.com,PROXY

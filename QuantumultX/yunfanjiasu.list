@@ -1,0 +1,35 @@
+# YunFanJiaSu
+# Source: blackmatrix7/ios_rule_script rule/Loon/YunFanJiaSu/YunFanJiaSu.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cdndns2.cn,PROXY
+HOST-SUFFIX,cdndns2.net,PROXY
+HOST-SUFFIX,cdnnodedns.cn,PROXY
+HOST-SUFFIX,mogecloud.cn,PROXY
+HOST-SUFFIX,mogecloud.com,PROXY
+HOST-SUFFIX,mogecloud.net,PROXY
+HOST-SUFFIX,mogengyun.cn,PROXY
+HOST-SUFFIX,mogengyun.com,PROXY
+HOST-SUFFIX,mogengyun.net,PROXY
+HOST-SUFFIX,wertalk.com,PROXY
+HOST-SUFFIX,yfcache.cn,PROXY
+HOST-SUFFIX,yfcache.com,PROXY
+HOST-SUFFIX,yfcalc.com,PROXY
+HOST-SUFFIX,yfcdn.cn,PROXY
+HOST-SUFFIX,yfcdn.net,PROXY
+HOST-SUFFIX,yfcloud.com,PROXY
+HOST-SUFFIX,yfcloud.io,PROXY
+HOST-SUFFIX,yfcloud.work,PROXY
+HOST-SUFFIX,yfdns.cn,PROXY
+HOST-SUFFIX,yfdns.net,PROXY
+HOST-SUFFIX,yfdts.net,PROXY
+HOST-SUFFIX,yflive.cn,PROXY
+HOST-SUFFIX,yflive.net,PROXY
+HOST-SUFFIX,yfp2p.net,PROXY
+HOST-SUFFIX,yfscdn.com,PROXY
+HOST-SUFFIX,yfscdn.net,PROXY
+HOST-SUFFIX,yunfancdn.cn,PROXY
+HOST-SUFFIX,yunfancdn.com,PROXY
+HOST-SUFFIX,yunfancdn.com.cn,PROXY
+HOST-SUFFIX,yunfancdn.net,PROXY
+HOST-SUFFIX,yunfandns.cn,PROXY
+HOST-SUFFIX,yunfandns.com,PROXY

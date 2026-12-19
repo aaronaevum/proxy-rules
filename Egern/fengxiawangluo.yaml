@@ -1,0 +1,11 @@
+# FengXiaWangLuo
+# Source: blackmatrix7/ios_rule_script rule/Loon/FengXiaWangLuo/FengXiaWangLuo.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,158c.com,PROXY
+  - DOMAIN-SUFFIX,ali213.net,PROXY
+  - DOMAIN-SUFFIX,fengyx.com,PROXY
+  - DOMAIN-SUFFIX,fhyx.com,PROXY
+  - DOMAIN-SUFFIX,iyouxia.com,PROXY
+  - DOMAIN-SUFFIX,qu2345.com,PROXY
+  - DOMAIN-SUFFIX,wy213.com,PROXY
+  - DOMAIN-SUFFIX,wy213.net,PROXY

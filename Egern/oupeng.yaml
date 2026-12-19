@@ -1,0 +1,12 @@
+# OuPeng
+# Source: blackmatrix7/ios_rule_script rule/Loon/OuPeng/OuPeng.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,adbxb.cn,PROXY
+  - DOMAIN-SUFFIX,adbxb.com,PROXY
+  - DOMAIN-SUFFIX,opfed.com,PROXY
+  - DOMAIN-SUFFIX,opthink.cn,PROXY
+  - DOMAIN-SUFFIX,oupeng.com,PROXY
+  - DOMAIN-SUFFIX,oupeng.net.cn,PROXY
+  - DOMAIN-SUFFIX,oupeng9.com,PROXY
+  - DOMAIN-SUFFIX,oupengcloud.cn,PROXY
+  - DOMAIN-SUFFIX,oupengcloud.net,PROXY

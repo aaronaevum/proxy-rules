@@ -1,0 +1,10 @@
+# Deepin
+# Source: blackmatrix7/ios_rule_script rule/Loon/Deepin/Deepin.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,chinauos.com,PROXY
+  - DOMAIN-SUFFIX,deepin.cn,PROXY
+  - DOMAIN-SUFFIX,deepin.com,PROXY
+  - DOMAIN-SUFFIX,deepin.io,PROXY
+  - DOMAIN-SUFFIX,deepin.org,PROXY
+  - DOMAIN-SUFFIX,linglong.dev,PROXY
+  - DOMAIN-SUFFIX,uniontech.com,PROXY

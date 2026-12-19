@@ -1,0 +1,10 @@
+# Anjuke
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anjuke/Anjuke.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,aifang.com
+DOMAIN-SUFFIX,aifcdn.com
+DOMAIN-SUFFIX,ajkinclude.com
+DOMAIN-SUFFIX,anjuke.cn
+DOMAIN-SUFFIX,anjuke.com
+DOMAIN-SUFFIX,anjukestatic.com
+DOMAIN-SUFFIX,jikejia.cn

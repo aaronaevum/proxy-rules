@@ -1,0 +1,6 @@
+# Anthropic
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anthropic/Anthropic.list — checked 2026-11-27
+rules:
+  - DOMAIN,servd-anthropic-website.b-cdn.net,PROXY
+  - DOMAIN-SUFFIX,anthropic.com,PROXY
+  - DOMAIN-SUFFIX,claude.ai,PROXY

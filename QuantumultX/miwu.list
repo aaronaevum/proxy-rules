@@ -1,0 +1,6 @@
+# MiWu
+# Source: blackmatrix7/ios_rule_script rule/Loon/MiWu/MiWu.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,miiiw.cn,PROXY
+HOST-SUFFIX,miiiw.com,PROXY
+HOST-SUFFIX,miiiw.net,PROXY

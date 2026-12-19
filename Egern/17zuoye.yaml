@@ -1,0 +1,36 @@
+# 17zuoye
+# Source: blackmatrix7/ios_rule_script rule/Loon/17zuoye/17zuoye.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,17beijiang.com,PROXY
+  - DOMAIN-SUFFIX,17huayuan.com,PROXY
+  - DOMAIN-SUFFIX,17jzt.com,PROXY
+  - DOMAIN-SUFFIX,17tiku.com,PROXY
+  - DOMAIN-SUFFIX,17xueaoshu.com,PROXY
+  - DOMAIN-SUFFIX,17xueba.com,PROXY
+  - DOMAIN-SUFFIX,17xueshe.cn,PROXY
+  - DOMAIN-SUFFIX,17xueshe.com,PROXY
+  - DOMAIN-SUFFIX,17yunzhijiao.cn,PROXY
+  - DOMAIN-SUFFIX,17yunzhijiao.com,PROXY
+  - DOMAIN-SUFFIX,17yunzhijiao.net,PROXY
+  - DOMAIN-SUFFIX,17zuoye.cn,PROXY
+  - DOMAIN-SUFFIX,17zuoye.com,PROXY
+  - DOMAIN-SUFFIX,17zuoye.net,PROXY
+  - DOMAIN-SUFFIX,17zyw.cn,PROXY
+  - DOMAIN-SUFFIX,17zyxy.cn,PROXY
+  - DOMAIN-SUFFIX,17zyxy.com,PROXY
+  - DOMAIN-SUFFIX,17zyxy.net,PROXY
+  - DOMAIN-SUFFIX,1j1x.com,PROXY
+  - DOMAIN-SUFFIX,happystudy.cc,PROXY
+  - DOMAIN-SUFFIX,kuailexue.com,PROXY
+  - DOMAIN-SUFFIX,langkoo.com,PROXY
+  - DOMAIN-SUFFIX,oaloft.cn,PROXY
+  - DOMAIN-SUFFIX,oaloft.com,PROXY
+  - DOMAIN-SUFFIX,oaloft.com.cn,PROXY
+  - DOMAIN-SUFFIX,oaloft.net,PROXY
+  - DOMAIN-SUFFIX,taomingshi.com,PROXY
+  - DOMAIN-SUFFIX,ustalk.cn,PROXY
+  - DOMAIN-SUFFIX,ustalk.com,PROXY
+  - DOMAIN-SUFFIX,voxlearning.com,PROXY
+  - DOMAIN-SUFFIX,woshi100.com,PROXY
+  - DOMAIN-SUFFIX,zuoyebao.com,PROXY
+  - DOMAIN-SUFFIX,zuoyebao.net,PROXY

@@ -1,7 +1,7 @@
-# Aaron 的 Loon 配置 → Egern 懒人配置（2026-11-22）
+# Aaron 的 Loon 配置 → Egern 懒人配置（2026-11-27）
 # 按 Aaron iPhone 上 Loon 配置的结构翻译：全球 + 14 个地区测速组 + 10 个服务组。
 # 订阅链接已替换为占位符，导入后把 https://YOUR-SUBSCRIPTION-URL-HERE 换成你自己的订阅链接。
-# 508 个规则文件全部接好（本仓库 raw 链接）；adblock → REJECT 是唯一与原配置不同的地方（原配置没有广告拦截组）。
+# 704 个规则文件全部接好（本仓库 raw 链接）；adblock / advertising → REJECT 是与原配置不同的地方（原配置没有广告拦截组）。
 # LAN_SPLITTER 在本仓库无对应文件，局域网走 forward 的 DNS 分流 + 系统默认直连。本地 emby 等规则保留在 rules 开头。
 http_port: 6152
 socks_port: 6153
@@ -339,6 +339,10 @@ rules:
       policy: REJECT
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/advertising.yaml"
+      policy: REJECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/douyin.yaml"
       policy: 抖音
       update_interval: 86400
@@ -571,11 +575,19 @@ rules:
       policy: DIRECT
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/chinaip.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/115.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/12306.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/1337x.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -585,6 +597,10 @@ rules:
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/178.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/17zuoye.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/2kgames.yaml"
@@ -603,7 +619,19 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/3type.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/4399.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/4chan.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/4paradigm.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -611,12 +639,28 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/51nod.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/56.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/58.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/6jianfang.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/6park.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/8btc.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/9news.yaml"
@@ -647,6 +691,26 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/acplay.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/actalis.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/adcolony.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/addthis.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/addtoany.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/adidas.yaml"
       policy: 全球
       update_interval: 86400
@@ -659,11 +723,19 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/aerogard.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/afdian.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/afp.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/agora.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -673,6 +745,14 @@ rules:
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/airchina.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/airwick.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/aixcoder.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/akamai.yaml"
@@ -707,7 +787,19 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/amazontrust.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/amd.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/americasvoice.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/amp.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -719,8 +811,36 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/anime.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/anjuke.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/anonv.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/anthropic.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/antiankeji.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/antutu.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/aol.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/apifox.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/apkcombo.yaml"
@@ -739,11 +859,23 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/applovin.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/arphic.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/asahi.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/atlassian.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/atomdata.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -759,6 +891,14 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/baifendian.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/baishanyunkeji.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/bbc.yaml"
       policy: 全球
       update_interval: 86400
@@ -767,11 +907,23 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/beats.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/bestbuy.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/bestore.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/bestv.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/bianfeng.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -831,7 +983,19 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/boxun.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/brightcove.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/britboxuk.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/buypass.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -843,7 +1007,15 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cainiao.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/caixinchuanmei.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cake.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -852,6 +1024,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/canon.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cas.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -875,8 +1051,16 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cetv.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cgb.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/chengtongwangpan.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/chinamedia.yaml"
@@ -907,12 +1091,28 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/chuangketie.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/chunyou.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/chutes.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cibn.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cisco.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ckjr.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/clipdrop.yaml"
@@ -947,11 +1147,23 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/collabora.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/comfyui.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/command-code.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/comodo.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/contentful.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -971,6 +1183,14 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cwseed.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/cybertrust.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dailymail.yaml"
       policy: 全球
       update_interval: 86400
@@ -979,12 +1199,32 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/damai.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dandanplay.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dandanzan.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dangdang.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dazn.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dedao.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/deepin.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/deepinfra.yaml"
@@ -1015,12 +1255,28 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/diancewangke.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/didi.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/digicert.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/digitalocean.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dilianwangluo.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dingtalk.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dingxiangyuan.yaml"
@@ -1032,6 +1288,14 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/discoveryplus.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/disifanshi.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/disney.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1051,6 +1315,14 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/domob.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dood.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/douban.yaml"
       policy: 全球
       update_interval: 86400
@@ -1060,6 +1332,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dropbox.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dtdns.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1076,6 +1352,14 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/duowan.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dyndns.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/dynu.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1099,11 +1383,19 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/electron.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/eleme.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/elevenlabs.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/embl.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1116,6 +1408,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/encoretvb.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/entrust.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1143,11 +1439,31 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/fangzhengdianzi.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/faronics.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/feizhu.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/fenghuangwang.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/fengxiawangluo.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/figma.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/fiio.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1155,7 +1471,19 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/flurry.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/fox.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/foxnow.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/freecodecamp.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1167,12 +1495,20 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/funshion.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/gamedownload.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/gamma.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/gaode.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/garena.yaml"
@@ -1188,6 +1524,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/gettyimages.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/gfw.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1208,6 +1548,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/gitlab.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/globalsign.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1239,12 +1583,20 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/guigudongli.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hainanhangkong.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hamivideo.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hanyi.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hashicorp.yaml"
@@ -1263,6 +1615,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hema.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hermes-agent.yaml"
       policy: 全球
       update_interval: 86400
@@ -1279,7 +1635,19 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hibymusic.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/himalaya.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hkbn.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hkedcity.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1297,6 +1665,18 @@ rules:
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hp.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/hpplay.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/huanju.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/huashutv.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/huawei.yaml"
@@ -1340,6 +1720,14 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/icbc.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/icloud.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/identrust.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1427,8 +1815,16 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/jianguoyun.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/jianshu.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/jiguangtuisong.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/jinjiangwenxue.yaml"
@@ -1444,6 +1840,14 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/jsdelivr.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/juejin.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/jwplayer.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1463,6 +1867,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/kingsmith.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/kingsoft.yaml"
       policy: 全球
       update_interval: 86400
@@ -1479,12 +1887,32 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/koudaishishang.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ku6.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/kuaidi100.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/kuaishou.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/kuangshi.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/kugoukuwo.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/kukemusic.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/lanzouyun.yaml"
@@ -1499,6 +1927,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/leju.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/lenovo.yaml"
       policy: 全球
       update_interval: 86400
@@ -1509,6 +1941,10 @@ rules:
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/lg.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/lianmeng.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/limelight.yaml"
@@ -1531,7 +1967,15 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/linux.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/litv.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/liveperson.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1547,6 +1991,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/londonreal.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/lovable.yaml"
       policy: 全球
       update_interval: 86400
@@ -1555,8 +2003,32 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ludashi.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/lvmilianchuang.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/mail.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/mailru.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/majsoul.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/manorama.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/maocloud.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/marketing.yaml"
@@ -1603,8 +2075,16 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/mingluezhaohui.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/miuiprivacy.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/miwu.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/modelscope.yaml"
@@ -1624,6 +2104,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/moov.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/movefree.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1671,6 +2155,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ngaa.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/niconico.yaml"
       policy: 全球
       update_interval: 86400
@@ -1715,6 +2203,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/okx.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/olevod.yaml"
       policy: 全球
       update_interval: 86400
@@ -1755,7 +2247,15 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/oreilly.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/origin.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/oupeng.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1764,6 +2264,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/pandora.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/pandoratv.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1791,6 +2295,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/pchometw.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/pdd.yaml"
       policy: 全球
       update_interval: 86400
@@ -1800,6 +2308,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/phind.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/picsee.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1827,7 +2339,15 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/pixnet.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/playstation.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/potatochat.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1843,6 +2363,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/primevideo.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/privatetracker.yaml"
       policy: 全球
       update_interval: 86400
@@ -1852,6 +2376,18 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/psbc.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/pubmatic.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/purikonejp.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/python.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1875,11 +2411,23 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/quickconnect.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/qyyjt.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/rakuten.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/razer.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/reabble.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -1911,6 +2459,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ruanmei.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/runway.yaml"
       policy: 全球
       update_interval: 86400
@@ -1923,12 +2475,44 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/scaleflex.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/scholar.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/sectigo.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/sfexpress.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/shanghaijuxiao.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/shanling.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/sharethis.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/shenma.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/shijichaoxing.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/shinongzhike.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/shopee.yaml"
@@ -1965,6 +2549,14 @@ rules:
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/smartone.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/smg.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/smzdm.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/snap.yaml"
@@ -2039,6 +2631,14 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/sublimetext.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/suishichuanmei.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/suning.yaml"
       policy: 全球
       update_interval: 86400
@@ -2063,7 +2663,19 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/taihemusic.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/taikang.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/taiwangood.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/talkatone.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2072,6 +2684,14 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/tcl.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/teambition.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/teams.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2107,6 +2727,18 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/tiantiankankan.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/tianweichengxin.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/tianyaforum.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/tidal.yaml"
       policy: 全球
       update_interval: 86400
@@ -2119,7 +2751,23 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/tomatonovel.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/tongcheng.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/tronlink.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/trust.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/trustwave.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2143,7 +2791,15 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ubi.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ubisoft.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ubuntu.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2152,6 +2808,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ucloud.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/udacity.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2180,6 +2840,10 @@ rules:
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/vercel.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/verisign.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2231,8 +2895,28 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/voxmedia.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/w3schools.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wanfang.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wangsukeji.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wangxinkeji.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wankahuanju.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wanmeishijie.yaml"
@@ -2247,6 +2931,10 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/weizhiyundong.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wenjuanxing.yaml"
       policy: 全球
       update_interval: 86400
@@ -2255,7 +2943,27 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wetv.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wetype.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wifimaster.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wikimedia.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wikipedia.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wildrift.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2267,7 +2975,15 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wolai.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wordpress.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/wteam.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2275,8 +2991,20 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/xianyu.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/xiaogoukeji.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/xiaomi.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/xiaoyuankeji.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/xiecheng.yaml"
@@ -2285,6 +3013,10 @@ rules:
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/ximalaya.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/xingkongwuxian.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/xueersi.yaml"
@@ -2303,12 +3035,28 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/yiche.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/yixiakeji.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/yizhibo.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/you.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/youku.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/youmengchuangxiang.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/youmind.yaml"
@@ -2327,11 +3075,23 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/yunfanjiasu.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/yyets.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zdns.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zed.yaml"
+      policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zee.yaml"
       policy: 全球
       update_interval: 86400
   - rule_set:
@@ -2355,8 +3115,32 @@ rules:
       policy: 全球
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zhiyinmanke.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zhiyunzhong.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zhongguoshihua.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zhongweishiji.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zhongxingtongxun.yaml"
       policy: 全球
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zhongyuanyishang.yaml"
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zhuanzhuan.yaml"
+      policy: DIRECT
       update_interval: 86400
   - rule_set:
       match: "https://raw.githubusercontent.com/aaronaevum/proxy-rules/main/Egern/zoho.yaml"

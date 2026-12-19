@@ -1,0 +1,8 @@
+# Buypass
+# Source: blackmatrix7/ios_rule_script rule/Loon/Buypass/Buypass.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,buypass-ssl.com,PROXY
+  - DOMAIN-SUFFIX,buypass.com,PROXY
+  - DOMAIN-SUFFIX,buypass.no,PROXY
+  - DOMAIN-SUFFIX,buypass.se,PROXY
+  - DOMAIN-SUFFIX,minid.no,PROXY

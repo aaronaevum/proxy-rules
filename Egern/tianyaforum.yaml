@@ -1,0 +1,16 @@
+# TianYaForum
+# Source: blackmatrix7/ios_rule_script rule/Loon/TianYaForum/TianYaForum.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,gz12301.com,PROXY
+  - DOMAIN-SUFFIX,hainan.com,PROXY
+  - DOMAIN-SUFFIX,hainan.net,PROXY
+  - DOMAIN-SUFFIX,hi114.cn,PROXY
+  - DOMAIN-SUFFIX,hibusiness.com,PROXY
+  - DOMAIN-SUFFIX,hifortune.net,PROXY
+  - DOMAIN-SUFFIX,laibafile.cn,PROXY
+  - DOMAIN-SUFFIX,tianya.cn,PROXY
+  - DOMAIN-SUFFIX,tianya.com.cn,PROXY
+  - DOMAIN-SUFFIX,tianyablog.com,PROXY
+  - DOMAIN-SUFFIX,tianyaclub.com,PROXY
+  - DOMAIN-SUFFIX,tianyaui.com,PROXY
+  - DOMAIN-SUFFIX,tysurl.com,PROXY

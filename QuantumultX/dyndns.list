@@ -1,0 +1,11 @@
+# DynDNS
+# Source: blackmatrix7/ios_rule_script rule/Loon/DynDNS/DynDNS.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,blogdns.org,PROXY
+HOST-SUFFIX,dyn.com,PROXY
+HOST-SUFFIX,dyndns-ip.com,PROXY
+HOST-SUFFIX,dyndns-pics.com,PROXY
+HOST-SUFFIX,dyndns.org,PROXY
+HOST-SUFFIX,from-pr.com,PROXY
+HOST-SUFFIX,from-sd.com,PROXY
+HOST-SUFFIX,is-a-hunter.com,PROXY

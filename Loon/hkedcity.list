@@ -1,0 +1,5 @@
+# HKedcity
+# Source: blackmatrix7/ios_rule_script rule/Loon/HKedcity/HKedcity.list — checked 2026-11-27
+DOMAIN-SUFFIX,edcity.hk
+DOMAIN-SUFFIX,hkedcity.net
+DOMAIN-SUFFIX,hkreadingcity.net

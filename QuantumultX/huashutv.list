@@ -1,0 +1,9 @@
+# HuaShuTV
+# Source: blackmatrix7/ios_rule_script rule/Loon/HuaShuTV/HuaShuTV.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,hzcnc.com,PROXY
+HOST-SUFFIX,hzdtv.tv,PROXY
+HOST-SUFFIX,hzman.net,PROXY
+HOST-SUFFIX,wasu.cn,PROXY
+HOST-SUFFIX,wasu.tv,PROXY
+HOST-SUFFIX,wasumedia.cn,PROXY

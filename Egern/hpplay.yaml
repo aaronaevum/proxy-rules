@@ -1,0 +1,8 @@
+# Hpplay
+# Source: blackmatrix7/ios_rule_script rule/Loon/Hpplay/Hpplay.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,hpplay.cn,PROXY
+  - DOMAIN-SUFFIX,hpplay.com.cn,PROXY
+  - DOMAIN-SUFFIX,mirrorcast.cn,PROXY
+  - DOMAIN-SUFFIX,mirrorcast.com.cn,PROXY
+  - DOMAIN-SUFFIX,mirrorcast.tv,PROXY

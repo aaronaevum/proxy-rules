@@ -1,0 +1,26 @@
+# TianWeiChengXin
+# Source: blackmatrix7/ios_rule_script rule/Loon/TianWeiChengXin/TianWeiChengXin.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,4006663999.cn,PROXY
+HOST-SUFFIX,6rencn.com,PROXY
+HOST-SUFFIX,dcocsp.cn,PROXY
+HOST-SUFFIX,ev-ssl.cn,PROXY
+HOST-SUFFIX,ev-ssl.com.cn,PROXY
+HOST-SUFFIX,fxg365.cn,PROXY
+HOST-SUFFIX,helloid.cn,PROXY
+HOST-SUFFIX,itrus.cn,PROXY
+HOST-SUFFIX,itrus.com,PROXY
+HOST-SUFFIX,itrus.com.cn,PROXY
+HOST-SUFFIX,itrus.net.cn,PROXY
+HOST-SUFFIX,itruscloud.com,PROXY
+HOST-SUFFIX,itrusign.cn,PROXY
+HOST-SUFFIX,itrusign.com,PROXY
+HOST-SUFFIX,mingjian365.cn,PROXY
+HOST-SUFFIX,mingjian365.com,PROXY
+HOST-SUFFIX,mingjian365.net,PROXY
+HOST-SUFFIX,mj365.club,PROXY
+HOST-SUFFIX,mj365.site,PROXY
+HOST-SUFFIX,mj365.vip,PROXY
+HOST-SUFFIX,nowhttps.com,PROXY
+HOST-SUFFIX,yunssl.cn,PROXY
+HOST-SUFFIX,yunssl.com,PROXY

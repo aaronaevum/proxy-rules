@@ -1,0 +1,9 @@
+# Picsee
+# Source: blackmatrix7/ios_rule_script rule/Loon/Picsee/Picsee.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,pics.ee,PROXY
+  - DOMAIN-SUFFIX,picsee.co,PROXY
+  - DOMAIN-SUFFIX,picsee.pro,PROXY
+  - DOMAIN-SUFFIX,pise.pw,PROXY
+  - DOMAIN-SUFFIX,pros.ee,PROXY
+  - DOMAIN-SUFFIX,pse.is,PROXY

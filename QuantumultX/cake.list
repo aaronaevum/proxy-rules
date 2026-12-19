@@ -1,0 +1,10 @@
+# Cake
+# Source: blackmatrix7/ios_rule_script rule/Loon/Cake/Cake.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,d1koerlbtsmkf8.cloudfront.net,PROXY
+HOST,d31wl6mro6753i.cloudfront.net,PROXY
+HOST,static-mycake.pstatic.net,PROXY
+HOST,vstatic-mycake.pstatic.net,PROXY
+HOST-SUFFIX,cake.day,PROXY
+HOST-SUFFIX,cakeapp.me,PROXY
+HOST-SUFFIX,mycake.me,PROXY

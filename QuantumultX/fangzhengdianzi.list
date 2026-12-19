@@ -1,0 +1,22 @@
+# FangZhengDianZi
+# Source: blackmatrix7/ios_rule_script rule/Loon/FangZhengDianZi/FangZhengDianZi.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,cloudpress.cn,PROXY
+HOST-SUFFIX,cloudpub.cn,PROXY
+HOST-SUFFIX,fangzhengshufa.com,PROXY
+HOST-SUFFIX,founder.com.cn,PROXY
+HOST-SUFFIX,founderfx.cn,PROXY
+HOST-SUFFIX,founderfx.com.cn,PROXY
+HOST-SUFFIX,founderss.cn,PROXY
+HOST-SUFFIX,foundertype.com,PROXY
+HOST-SUFFIX,fzdzyun.cn,PROXY
+HOST-SUFFIX,fzdzyun.com,PROXY
+HOST-SUFFIX,fzdzyun.com.cn,PROXY
+HOST-SUFFIX,fzyun.cn,PROXY
+HOST-SUFFIX,fzyun.net,PROXY
+HOST-SUFFIX,newaircloud.com,PROXY
+HOST-SUFFIX,study-cloud.cn,PROXY
+HOST-SUFFIX,study-cloud.com,PROXY
+HOST-SUFFIX,w2press.cn,PROXY
+HOST-SUFFIX,wisestcloud.com,PROXY
+HOST-SUFFIX,xiezixiansheng.com,PROXY

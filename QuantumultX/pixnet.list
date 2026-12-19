@@ -1,0 +1,12 @@
+# Pixnet
+# Source: blackmatrix7/ios_rule_script rule/Loon/Pixnet/Pixnet.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,pimg.tw,PROXY
+HOST-SUFFIX,pixanalytics.com,PROXY
+HOST-SUFFIX,pixfs.net,PROXY
+HOST-SUFFIX,pixinsight.com.tw,PROXY
+HOST-SUFFIX,pixnet.cc,PROXY
+HOST-SUFFIX,pixnet.net,PROXY
+HOST-SUFFIX,pixnet.pro,PROXY
+HOST-SUFFIX,pixnet.tw,PROXY
+HOST-SUFFIX,pixplug.in,PROXY

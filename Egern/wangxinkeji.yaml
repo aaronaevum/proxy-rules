@@ -1,0 +1,29 @@
+# WangXinKeJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/WangXinKeJi/WangXinKeJi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,0101cdn.com,PROXY
+  - DOMAIN-SUFFIX,hiveshared.com,PROXY
+  - DOMAIN-SUFFIX,ionecloud.cn,PROXY
+  - DOMAIN-SUFFIX,kuiniuca.com,PROXY
+  - DOMAIN-SUFFIX,miuapp.com.cn,PROXY
+  - DOMAIN-SUFFIX,onething.net,PROXY
+  - DOMAIN-SUFFIX,onethingc.com,PROXY
+  - DOMAIN-SUFFIX,onethingcloud.cn,PROXY
+  - DOMAIN-SUFFIX,onethingcloud.com,PROXY
+  - DOMAIN-SUFFIX,onethingd.com,PROXY
+  - DOMAIN-SUFFIX,onethingn.com,PROXY
+  - DOMAIN-SUFFIX,onethingpcs.com,PROXY
+  - DOMAIN-SUFFIX,onethingtech.com.cn,PROXY
+  - DOMAIN-SUFFIX,onethingtech.net,PROXY
+  - DOMAIN-SUFFIX,peiluyou.com,PROXY
+  - DOMAIN-SUFFIX,seekr.com.cn,PROXY
+  - DOMAIN-SUFFIX,uhabo.com,PROXY
+  - DOMAIN-SUFFIX,walk-live.com,PROXY
+  - DOMAIN-SUFFIX,wezhibo.net,PROXY
+  - DOMAIN-SUFFIX,wezhibo.tv,PROXY
+  - DOMAIN-SUFFIX,wzhibo.net,PROXY
+  - DOMAIN-SUFFIX,wzhibo.tv,PROXY
+  - DOMAIN-SUFFIX,xunleioa.com,PROXY
+  - DOMAIN-SUFFIX,xycdn.com,PROXY
+  - DOMAIN-SUFFIX,xycloud.com,PROXY
+  - DOMAIN-SUFFIX,xylive.tv,PROXY

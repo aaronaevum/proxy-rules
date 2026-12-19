@@ -1,0 +1,20 @@
+# ZhiYinManKe
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhiYinManKe/ZhiYinManKe.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,51kanmanhua.com,PROXY
+HOST-SUFFIX,mkdata.top,PROXY
+HOST-SUFFIX,mkpush.com,PROXY
+HOST-SUFFIX,mkzcdn.com,PROXY
+HOST-SUFFIX,mkzhan.cn,PROXY
+HOST-SUFFIX,mkzhan.com,PROXY
+HOST-SUFFIX,mkzhan.com.cn,PROXY
+HOST-SUFFIX,mkzhan.net,PROXY
+HOST-SUFFIX,xiaomingtaiji.cc,PROXY
+HOST-SUFFIX,xiaomingtaiji.cn,PROXY
+HOST-SUFFIX,xiaomingtaiji.com,PROXY
+HOST-SUFFIX,xiaomingtaiji.com.cn,PROXY
+HOST-SUFFIX,xiaomingtaiji.net,PROXY
+HOST-SUFFIX,xiaoshuohui.com.cn,PROXY
+HOST-SUFFIX,xiaoshuohui.net,PROXY
+HOST-SUFFIX,zymk.cn,PROXY
+HOST-SUFFIX,zymkcdn.com,PROXY

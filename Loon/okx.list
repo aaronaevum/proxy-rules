@@ -1,0 +1,5 @@
+# OKX
+# Source: blackmatrix7/ios_rule_script rule/Loon/OKX/OKX.list — checked 2026-11-27
+DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,okx.com

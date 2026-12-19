@@ -1,0 +1,7 @@
+# Jwplayer
+# Source: blackmatrix7/ios_rule_script rule/Loon/Jwplayer/Jwplayer.list — checked 2026-11-27
+DOMAIN-SUFFIX,jwpcdn.com
+DOMAIN-SUFFIX,jwplatform.com
+DOMAIN-SUFFIX,jwplayer.com
+DOMAIN-SUFFIX,jwpltx.com
+DOMAIN-SUFFIX,jwpsrv.com

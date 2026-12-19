@@ -1,0 +1,7 @@
+# DiSiFanShi
+# Source: blackmatrix7/ios_rule_script rule/Loon/DiSiFanShi/DiSiFanShi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,4paradigm.com,PROXY
+  - DOMAIN-SUFFIX,aihero100.com,PROXY
+  - DOMAIN-SUFFIX,tuijianxitong.cn,PROXY
+  - DOMAIN-SUFFIX,v1zhushou.com,PROXY

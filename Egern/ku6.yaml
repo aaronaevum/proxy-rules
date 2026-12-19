@@ -1,0 +1,14 @@
+# Ku6
+# Source: blackmatrix7/ios_rule_script rule/Loon/Ku6/Ku6.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,feedsp.com,PROXY
+  - DOMAIN-SUFFIX,juchang.cn,PROXY
+  - DOMAIN-SUFFIX,juchang.com.cn,PROXY
+  - DOMAIN-SUFFIX,ku6.cn,PROXY
+  - DOMAIN-SUFFIX,ku6.com,PROXY
+  - DOMAIN-SUFFIX,ku6.com.cn,PROXY
+  - DOMAIN-SUFFIX,ku6.net,PROXY
+  - DOMAIN-SUFFIX,ku6cdn.com,PROXY
+  - DOMAIN-SUFFIX,ku6img.com,PROXY
+  - DOMAIN-SUFFIX,ku6vms.com,PROXY
+  - DOMAIN-SUFFIX,weiguan.com,PROXY

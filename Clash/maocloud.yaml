@@ -1,0 +1,6 @@
+# Maocloud
+# Source: blackmatrix7/ios_rule_script rule/Loon/Maocloud/Maocloud.list — checked 2026-11-27
+payload:
+  - DOMAIN-SUFFIX,maoyun.com
+  - DOMAIN-SUFFIX,maoyuncloud.cn
+  - DOMAIN-SUFFIX,maoyuncloud.com

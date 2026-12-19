@@ -1,0 +1,13 @@
+# Funshion
+# Source: blackmatrix7/ios_rule_script rule/Loon/Funshion/Funshion.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,9iwanwan.com,PROXY
+  - DOMAIN-SUFFIX,9ixiuxiu.com,PROXY
+  - DOMAIN-SUFFIX,fspcdn.com,PROXY
+  - DOMAIN-SUFFIX,fun.tv,PROXY
+  - DOMAIN-SUFFIX,funshion.com,PROXY
+  - DOMAIN-SUFFIX,funshion.net,PROXY
+  - DOMAIN-SUFFIX,funshion.tv,PROXY
+  - DOMAIN-SUFFIX,ibidian.com,PROXY
+  - DOMAIN-SUFFIX,jvcsmart.cn,PROXY
+  - DOMAIN-SUFFIX,jvcsmart.com.cn,PROXY

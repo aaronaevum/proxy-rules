@@ -1,0 +1,11 @@
+# TaiheMusic
+# Source: blackmatrix7/ios_rule_script rule/Loon/TaiheMusic/TaiheMusic.list — checked 2026-11-27
+DOMAIN-SUFFIX,91q.com
+DOMAIN-SUFFIX,dmhmusic.com
+DOMAIN-SUFFIX,qianqian.com
+DOMAIN-SUFFIX,submusic.cn
+DOMAIN-SUFFIX,taihe.com
+DOMAIN-SUFFIX,ttplayer.com
+DOMAIN-SUFFIX,youyou.com
+DOMAIN-SUFFIX,youyou001.com
+USER-AGENT,baiduyinyue

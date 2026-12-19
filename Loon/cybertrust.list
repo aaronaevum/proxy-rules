@@ -1,0 +1,4 @@
+# CyberTrust
+# Source: blackmatrix7/ios_rule_script rule/Loon/CyberTrust/CyberTrust.list — checked 2026-11-27
+DOMAIN-SUFFIX,cybertrust.co.jp
+DOMAIN-SUFFIX,cybertrust.ne.jp

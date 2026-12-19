@@ -1,0 +1,5 @@
+# AmazonTrust
+# Source: blackmatrix7/ios_rule_script rule/Loon/AmazonTrust/AmazonTrust.list — checked 2026-11-27
+DOMAIN-SUFFIX,amazontrust.com
+DOMAIN-SUFFIX,awstrust.com
+DOMAIN-SUFFIX,ss2.us

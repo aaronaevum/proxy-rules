@@ -1,0 +1,21 @@
+# MingLueZhaoHui
+# Source: blackmatrix7/ios_rule_script rule/Loon/MingLueZhaoHui/MingLueZhaoHui.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,3wnet.cn,PROXY
+HOST-SUFFIX,admonitor.org,PROXY
+HOST-SUFFIX,grpindex.com,PROXY
+HOST-SUFFIX,miaozhen.cn,PROXY
+HOST-SUFFIX,miaozhen.com,PROXY
+HOST-SUFFIX,mlt.pub,PROXY
+HOST-SUFFIX,momentad.com,PROXY
+HOST-SUFFIX,mzfile.com,PROXY
+HOST-SUFFIX,mzhen.cn,PROXY
+HOST-SUFFIX,mzhen.com,PROXY
+HOST-SUFFIX,mzsvn.com,PROXY
+HOST-SUFFIX,stfile.com,PROXY
+HOST-SUFFIX,supertool.net.cn,PROXY
+HOST-SUFFIX,touchjoin.com,PROXY
+HOST-SUFFIX,touchjoint.com,PROXY
+HOST-SUFFIX,withdata.cn,PROXY
+HOST-SUFFIX,withwinds.com,PROXY
+HOST-SUFFIX,xueto.com,PROXY

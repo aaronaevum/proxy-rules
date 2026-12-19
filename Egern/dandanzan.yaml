@@ -1,0 +1,10 @@
+# DanDanZan
+# Source: blackmatrix7/ios_rule_script rule/Loon/DanDanZan/DanDanZan.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,343480.com,PROXY
+  - DOMAIN-SUFFIX,baduziyuan.com,PROXY
+  - DOMAIN-SUFFIX,com-hs-hkdy.com,PROXY
+  - DOMAIN-SUFFIX,czybjz.com,PROXY
+  - DOMAIN-SUFFIX,dandanzan.com,PROXY
+  - DOMAIN-SUFFIX,fjhps.com,PROXY
+  - DOMAIN-SUFFIX,kuyunbo.club,PROXY

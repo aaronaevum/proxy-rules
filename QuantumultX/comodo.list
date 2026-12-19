@@ -1,0 +1,8 @@
+# Comodo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Comodo/Comodo.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,comodo.com,PROXY
+HOST-SUFFIX,comodoca.com,PROXY
+HOST-SUFFIX,comodoca2.com,PROXY
+HOST-SUFFIX,comodoca3.com,PROXY
+HOST-SUFFIX,comodoca4.com,PROXY

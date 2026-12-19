@@ -1,0 +1,16 @@
+# CKJR
+# Source: blackmatrix7/ios_rule_script rule/Loon/CKJR/CKJR.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,51ckjr.com,PROXY
+HOST-SUFFIX,ckjr001.cn,PROXY
+HOST-SUFFIX,ckjr001.com,PROXY
+HOST-SUFFIX,ckjryy.com,PROXY
+HOST-SUFFIX,meituo.shop,PROXY
+HOST-SUFFIX,myckjr.cn,PROXY
+HOST-SUFFIX,myckjr.com,PROXY
+HOST-SUFFIX,qxckjr.com,PROXY
+HOST-SUFFIX,sxyckjr.com,PROXY
+HOST-SUFFIX,tengkackjr.com,PROXY
+HOST-SUFFIX,tengkaxx.com,PROXY
+HOST-SUFFIX,tjckjr.com,PROXY
+HOST-SUFFIX,tkckjr.com,PROXY

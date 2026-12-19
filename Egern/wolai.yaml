@@ -1,0 +1,8 @@
+# WoLai
+# Source: blackmatrix7/ios_rule_script rule/Loon/WoLai/WoLai.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,wol.tv,PROXY
+  - DOMAIN-SUFFIX,wolai.com,PROXY
+  - DOMAIN-SUFFIX,wolai.ren,PROXY
+  - DOMAIN-SUFFIX,wostatic.cn,PROXY
+  - DOMAIN-SUFFIX,woyun.work,PROXY

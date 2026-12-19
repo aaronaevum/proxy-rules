@@ -1,0 +1,21 @@
+# MingLueZhaoHui
+# Source: blackmatrix7/ios_rule_script rule/Loon/MingLueZhaoHui/MingLueZhaoHui.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,3wnet.cn,PROXY
+  - DOMAIN-SUFFIX,admonitor.org,PROXY
+  - DOMAIN-SUFFIX,grpindex.com,PROXY
+  - DOMAIN-SUFFIX,miaozhen.cn,PROXY
+  - DOMAIN-SUFFIX,miaozhen.com,PROXY
+  - DOMAIN-SUFFIX,mlt.pub,PROXY
+  - DOMAIN-SUFFIX,momentad.com,PROXY
+  - DOMAIN-SUFFIX,mzfile.com,PROXY
+  - DOMAIN-SUFFIX,mzhen.cn,PROXY
+  - DOMAIN-SUFFIX,mzhen.com,PROXY
+  - DOMAIN-SUFFIX,mzsvn.com,PROXY
+  - DOMAIN-SUFFIX,stfile.com,PROXY
+  - DOMAIN-SUFFIX,supertool.net.cn,PROXY
+  - DOMAIN-SUFFIX,touchjoin.com,PROXY
+  - DOMAIN-SUFFIX,touchjoint.com,PROXY
+  - DOMAIN-SUFFIX,withdata.cn,PROXY
+  - DOMAIN-SUFFIX,withwinds.com,PROXY
+  - DOMAIN-SUFFIX,xueto.com,PROXY

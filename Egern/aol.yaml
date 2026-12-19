@@ -1,0 +1,7 @@
+# AOL
+# Source: blackmatrix7/ios_rule_script rule/Loon/AOL/AOL.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,aol.ca,PROXY
+  - DOMAIN-SUFFIX,aol.co.uk,PROXY
+  - DOMAIN-SUFFIX,aol.com,PROXY
+  - DOMAIN-SUFFIX,aolnews.com,PROXY

@@ -1,0 +1,8 @@
+# PChomeTW
+# Source: blackmatrix7/ios_rule_script rule/Loon/PChomeTW/PChomeTW.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,ecapi-pchome.cdn.hinet.net,PROXY
+  - DOMAIN-SUFFIX,ecimg.tw,PROXY
+  - DOMAIN-SUFFIX,pchome.com.tw,PROXY
+  - DOMAIN-SUFFIX,pchomepay.com.tw,PROXY
+  - DOMAIN-SUFFIX,pcloud.tw,PROXY

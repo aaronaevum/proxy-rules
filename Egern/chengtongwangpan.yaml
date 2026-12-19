@@ -1,0 +1,7 @@
+# ChengTongWangPan
+# Source: blackmatrix7/ios_rule_script rule/Loon/ChengTongWangPan/ChengTongWangPan.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,ctfile.com,PROXY
+  - DOMAIN-SUFFIX,ctfile.net,PROXY
+  - DOMAIN-SUFFIX,n802.com,PROXY
+  - DOMAIN-SUFFIX,tv002.com,PROXY

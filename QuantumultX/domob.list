@@ -1,0 +1,29 @@
+# Domob
+# Source: blackmatrix7/ios_rule_script rule/Loon/Domob/Domob.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,dmaow.com,PROXY
+HOST-SUFFIX,dmrta.com,PROXY
+HOST-SUFFIX,dmrtb.cn,PROXY
+HOST-SUFFIX,dmrtb.com,PROXY
+HOST-SUFFIX,dmvideo.cn,PROXY
+HOST-SUFFIX,dmvideo.mobi,PROXY
+HOST-SUFFIX,dmvideo.net,PROXY
+HOST-SUFFIX,dmvideo.org,PROXY
+HOST-SUFFIX,dmyouxi.com,PROXY
+HOST-SUFFIX,domob-inc.cn,PROXY
+HOST-SUFFIX,domob-inc.com,PROXY
+HOST-SUFFIX,domob.cn,PROXY
+HOST-SUFFIX,domob.com.cn,PROXY
+HOST-SUFFIX,domob.org,PROXY
+HOST-SUFFIX,domobcdn.cn,PROXY
+HOST-SUFFIX,domobcdn.com,PROXY
+HOST-SUFFIX,domobnetwork.com,PROXY
+HOST-SUFFIX,duomeng.cn,PROXY
+HOST-SUFFIX,duomeng.net,PROXY
+HOST-SUFFIX,duomeng.org,PROXY
+HOST-SUFFIX,modh.cn,PROXY
+HOST-SUFFIX,modh.com.cn,PROXY
+HOST-SUFFIX,moxz.cn,PROXY
+HOST-SUFFIX,moxz.net,PROXY
+HOST-SUFFIX,ugdesk.cn,PROXY
+HOST-SUFFIX,ugdesk.com,PROXY

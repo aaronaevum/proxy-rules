@@ -1,0 +1,8 @@
+# JianGuoYun
+# Source: blackmatrix7/ios_rule_script rule/Loon/JianGuoYun/JianGuoYun.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,gdfgq.club,PROXY
+HOST-SUFFIX,jianguopuzi.com,PROXY
+HOST-SUFFIX,jianguoyun.com,PROXY
+HOST-SUFFIX,nutstore.net,PROXY
+HOST-SUFFIX,nutstorehq.com,PROXY

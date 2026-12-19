@@ -1,0 +1,22 @@
+# FangZhengDianZi
+# Source: blackmatrix7/ios_rule_script rule/Loon/FangZhengDianZi/FangZhengDianZi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,cloudpress.cn,PROXY
+  - DOMAIN-SUFFIX,cloudpub.cn,PROXY
+  - DOMAIN-SUFFIX,fangzhengshufa.com,PROXY
+  - DOMAIN-SUFFIX,founder.com.cn,PROXY
+  - DOMAIN-SUFFIX,founderfx.cn,PROXY
+  - DOMAIN-SUFFIX,founderfx.com.cn,PROXY
+  - DOMAIN-SUFFIX,founderss.cn,PROXY
+  - DOMAIN-SUFFIX,foundertype.com,PROXY
+  - DOMAIN-SUFFIX,fzdzyun.cn,PROXY
+  - DOMAIN-SUFFIX,fzdzyun.com,PROXY
+  - DOMAIN-SUFFIX,fzdzyun.com.cn,PROXY
+  - DOMAIN-SUFFIX,fzyun.cn,PROXY
+  - DOMAIN-SUFFIX,fzyun.net,PROXY
+  - DOMAIN-SUFFIX,newaircloud.com,PROXY
+  - DOMAIN-SUFFIX,study-cloud.cn,PROXY
+  - DOMAIN-SUFFIX,study-cloud.com,PROXY
+  - DOMAIN-SUFFIX,w2press.cn,PROXY
+  - DOMAIN-SUFFIX,wisestcloud.com,PROXY
+  - DOMAIN-SUFFIX,xiezixiansheng.com,PROXY

@@ -1,0 +1,7 @@
+# WeiZhiYunDong
+# Source: blackmatrix7/ios_rule_script rule/Loon/WeiZhiYunDong/WeiZhiYunDong.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,dicom365.com,PROXY
+  - DOMAIN-SUFFIX,dycom365.com,PROXY
+  - DOMAIN-SUFFIX,wedcm.com,PROXY
+  - DOMAIN-SUFFIX,weiyunyingxiang.com,PROXY

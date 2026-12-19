@@ -1,0 +1,12 @@
+# ZhongYuanYiShang
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhongYuanYiShang/ZhongYuanYiShang.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,bjesound.com,PROXY
+  - DOMAIN-SUFFIX,earlymen.com.cn,PROXY
+  - DOMAIN-SUFFIX,esound.cn,PROXY
+  - DOMAIN-SUFFIX,esound.net.cn,PROXY
+  - DOMAIN-SUFFIX,esound.vip,PROXY
+  - DOMAIN-SUFFIX,flymodem.cn,PROXY
+  - DOMAIN-SUFFIX,flymodem.com.cn,PROXY
+  - DOMAIN-SUFFIX,flymodem.net,PROXY
+  - DOMAIN-SUFFIX,iotboss.cn,PROXY

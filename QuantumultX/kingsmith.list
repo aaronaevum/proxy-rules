@@ -1,0 +1,7 @@
+# KingSmith
+# Source: blackmatrix7/ios_rule_script rule/Loon/KingSmith/KingSmith.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,kingsmith.cn,PROXY
+HOST-SUFFIX,kingsmith.com.cn,PROXY
+HOST-SUFFIX,walkingpad.cn,PROXY
+HOST-SUFFIX,walkingpad.com,PROXY

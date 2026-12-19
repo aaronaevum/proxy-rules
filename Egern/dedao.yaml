@@ -1,0 +1,11 @@
+# Dedao
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dedao/Dedao.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,biji.com,PROXY
+  - DOMAIN-SUFFIX,ddmogo.com,PROXY
+  - DOMAIN-SUFFIX,igetget.cn,PROXY
+  - DOMAIN-SUFFIX,igetget.com,PROXY
+  - DOMAIN-SUFFIX,luojilab.com,PROXY
+  - DOMAIN-SUFFIX,mogoo.com,PROXY
+  - DOMAIN-SUFFIX,sao.cn,PROXY
+  - DOMAIN-SUFFIX,saolife.com,PROXY

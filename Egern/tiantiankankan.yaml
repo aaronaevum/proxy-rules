@@ -1,0 +1,7 @@
+# TianTianKanKan
+# Source: blackmatrix7/ios_rule_script rule/Loon/TianTianKanKan/TianTianKanKan.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,ibangtiao.com,PROXY
+  - DOMAIN-SUFFIX,kankanpro.cn,PROXY
+  - DOMAIN-SUFFIX,kkstudy.cn,PROXY
+  - DOMAIN-SUFFIX,taogepian.com,PROXY

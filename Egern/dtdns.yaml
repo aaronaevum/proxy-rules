@@ -1,0 +1,20 @@
+# DtDNS
+# Source: blackmatrix7/ios_rule_script rule/Loon/DtDNS/DtDNS.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,3d-game.com,PROXY
+  - DOMAIN-SUFFIX,4irc.com,PROXY
+  - DOMAIN-SUFFIX,b0ne.com,PROXY
+  - DOMAIN-SUFFIX,chatnook.com,PROXY
+  - DOMAIN-SUFFIX,darktech.org,PROXY
+  - DOMAIN-SUFFIX,deaftone.com,PROXY
+  - DOMAIN-SUFFIX,dtdns.com,PROXY
+  - DOMAIN-SUFFIX,dtdns.net,PROXY
+  - DOMAIN-SUFFIX,effers.com,PROXY
+  - DOMAIN-SUFFIX,etowns.net,PROXY
+  - DOMAIN-SUFFIX,etowns.org,PROXY
+  - DOMAIN-SUFFIX,flnet.org,PROXY
+  - DOMAIN-SUFFIX,gotgeeks.com,PROXY
+  - DOMAIN-SUFFIX,scieron.com,PROXY
+  - DOMAIN-SUFFIX,slyip.com,PROXY
+  - DOMAIN-SUFFIX,slyip.net,PROXY
+  - DOMAIN-SUFFIX,suroot.com,PROXY

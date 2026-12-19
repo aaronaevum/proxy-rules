@@ -1,0 +1,20 @@
+# XiaoGouKeJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/XiaoGouKeJi/XiaoGouKeJi.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,8moom.com,PROXY
+  - DOMAIN-SUFFIX,moomv.com,PROXY
+  - DOMAIN-SUFFIX,puppy888.com,PROXY
+  - DOMAIN-SUFFIX,xgdq.com,PROXY
+  - DOMAIN-SUFFIX,xgdqsn.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou111.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou222.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou333.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou444.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou555.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou666.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou777.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou888.com,PROXY
+  - DOMAIN-SUFFIX,xiaogou999.com,PROXY
+  - DOMAIN-SUFFIX,xiaogouds.com,PROXY
+  - DOMAIN-SUFFIX,xiaogouzhineng.com,PROXY
+  - DOMAIN-SUFFIX,zhongyangweixiu.com,PROXY

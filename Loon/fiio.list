@@ -1,0 +1,6 @@
+# Fiio
+# Source: blackmatrix7/ios_rule_script rule/Loon/Fiio/Fiio.list — checked 2026-11-27
+DOMAIN-SUFFIX,fiio.cn
+DOMAIN-SUFFIX,fiio.com
+DOMAIN-SUFFIX,fiio.com.cn
+DOMAIN-SUFFIX,fiio.net

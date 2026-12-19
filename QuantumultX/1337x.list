@@ -1,0 +1,13 @@
+# 1337x
+# Source: blackmatrix7/ios_rule_script rule/Loon/1337x/1337x.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,1337x.gd,PROXY
+HOST-SUFFIX,1337x.is,PROXY
+HOST-SUFFIX,1337x.st,PROXY
+HOST-SUFFIX,1337x.to,PROXY
+HOST-SUFFIX,1337x.tw,PROXY
+HOST-SUFFIX,1337xto.to,PROXY
+HOST-SUFFIX,1337xx.to,PROXY
+HOST-SUFFIX,x1337x.eu,PROXY
+HOST-SUFFIX,x1337x.se,PROXY
+HOST-SUFFIX,x1337x.ws,PROXY

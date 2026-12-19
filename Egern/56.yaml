@@ -1,0 +1,13 @@
+# 56
+# Source: blackmatrix7/ios_rule_script rule/Loon/56/56.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,56.com,PROXY
+  - DOMAIN-SUFFIX,56img.com,PROXY
+  - DOMAIN-SUFFIX,56imgs.com,PROXY
+  - DOMAIN-SUFFIX,icaneasy.com,PROXY
+  - DOMAIN-SUFFIX,icanvideo.com,PROXY
+  - DOMAIN-SUFFIX,qf.com.cn,PROXY
+  - DOMAIN-SUFFIX,qianfan.tv,PROXY
+  - DOMAIN-SUFFIX,somama.com,PROXY
+  - DOMAIN-SUFFIX,v-56.com,PROXY
+  - DOMAIN-SUFFIX,vicovico.com,PROXY

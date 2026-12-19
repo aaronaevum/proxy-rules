@@ -1,0 +1,25 @@
+# RuanMei
+# Source: blackmatrix7/ios_rule_script rule/Loon/RuanMei/RuanMei.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,6655.com,PROXY
+  - DOMAIN-SUFFIX,cike.cn,PROXY
+  - DOMAIN-SUFFIX,cooldock.com,PROXY
+  - DOMAIN-SUFFIX,dnsnut.com,PROXY
+  - DOMAIN-SUFFIX,fengkeji.com,PROXY
+  - DOMAIN-SUFFIX,henku.com,PROXY
+  - DOMAIN-SUFFIX,ithome.com,PROXY
+  - DOMAIN-SUFFIX,ithome.net,PROXY
+  - DOMAIN-SUFFIX,jimeng.com,PROXY
+  - DOMAIN-SUFFIX,lapin365.com,PROXY
+  - DOMAIN-SUFFIX,loogoo.com,PROXY
+  - DOMAIN-SUFFIX,ruanmei.cn,PROXY
+  - DOMAIN-SUFFIX,ruanmei.com,PROXY
+  - DOMAIN-SUFFIX,saayaa.com,PROXY
+  - DOMAIN-SUFFIX,souxia.com,PROXY
+  - DOMAIN-SUFFIX,tweakcube.com,PROXY
+  - DOMAIN-SUFFIX,vista123.com,PROXY
+  - DOMAIN-SUFFIX,wanhongbao.com,PROXY
+  - DOMAIN-SUFFIX,win7china.com,PROXY
+  - DOMAIN-SUFFIX,win8china.com,PROXY
+  - DOMAIN-SUFFIX,yaodu365.com,PROXY
+  - DOMAIN-SUFFIX,zuihuimai.com,PROXY

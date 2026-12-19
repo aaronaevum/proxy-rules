@@ -1,0 +1,6 @@
+# Arphic
+# Source: blackmatrix7/ios_rule_script rule/Loon/Arphic/Arphic.list — checked 2026-11-27
+DOMAIN-SUFFIX,arphic.com
+DOMAIN-SUFFIX,arphic.com.cn
+DOMAIN-SUFFIX,arphic.com.tw
+DOMAIN-SUFFIX,ifontcloud.com

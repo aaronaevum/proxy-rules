@@ -1,0 +1,6 @@
+# BeStore
+# Source: blackmatrix7/ios_rule_script rule/Loon/BeStore/BeStore.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,517lppz.com
+DOMAIN-SUFFIX,lppz.com
+DOMAIN-SUFFIX,lppzimg.com

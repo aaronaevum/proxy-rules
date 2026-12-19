@@ -1,0 +1,17 @@
+# DigiCert
+# Source: blackmatrix7/ios_rule_script rule/Loon/DigiCert/DigiCert.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,dcocsp.cn,PROXY
+HOST-SUFFIX,digicert-cn.com,PROXY
+HOST-SUFFIX,digicert-validation.com,PROXY
+HOST-SUFFIX,digicert.cn,PROXY
+HOST-SUFFIX,digicert.com,PROXY
+HOST-SUFFIX,digitalcertvalidation.com,PROXY
+HOST-SUFFIX,freessl.com,PROXY
+HOST-SUFFIX,geotrust.com,PROXY
+HOST-SUFFIX,public-trust.com,PROXY
+HOST-SUFFIX,quovadisglobal.com,PROXY
+HOST-SUFFIX,rapidssl.com,PROXY
+HOST-SUFFIX,thawte.com,PROXY
+HOST-SUFFIX,thawte.de,PROXY
+HOST-SUFFIX,thawte.fr,PROXY

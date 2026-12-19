@@ -1,0 +1,13 @@
+# Funshion
+# Source: blackmatrix7/ios_rule_script rule/Loon/Funshion/Funshion.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,9iwanwan.com,PROXY
+HOST-SUFFIX,9ixiuxiu.com,PROXY
+HOST-SUFFIX,fspcdn.com,PROXY
+HOST-SUFFIX,fun.tv,PROXY
+HOST-SUFFIX,funshion.com,PROXY
+HOST-SUFFIX,funshion.net,PROXY
+HOST-SUFFIX,funshion.tv,PROXY
+HOST-SUFFIX,ibidian.com,PROXY
+HOST-SUFFIX,jvcsmart.cn,PROXY
+HOST-SUFFIX,jvcsmart.com.cn,PROXY

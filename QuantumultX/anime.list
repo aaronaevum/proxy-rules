@@ -1,0 +1,16 @@
+# Anime
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anime/Anime.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,9anime.cz,PROXY
+HOST-SUFFIX,9anime.id,PROXY
+HOST-SUFFIX,9anime.to,PROXY
+HOST-SUFFIX,9anime.ws,PROXY
+HOST-SUFFIX,animedao-tv.com,PROXY
+HOST-SUFFIX,crunchyroll.com,PROXY
+HOST-SUFFIX,funimation.com,PROXY
+HOST-SUFFIX,gogo-load.com,PROXY
+HOST-SUFFIX,gogoanime.vc,PROXY
+HOST-SUFFIX,gogoanime.wiki,PROXY
+HOST-SUFFIX,gogocdn.net,PROXY
+HOST-SUFFIX,hidive.com,PROXY
+HOST-SUFFIX,vrv.co,PROXY

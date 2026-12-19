@@ -1,0 +1,24 @@
+# YouMengChuangXiang
+# Source: blackmatrix7/ios_rule_script rule/Loon/YouMengChuangXiang/YouMengChuangXiang.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,97973.com,PROXY
+HOST-SUFFIX,97973.com.cn,PROXY
+HOST-SUFFIX,carrydj.com,PROXY
+HOST-SUFFIX,fldvz.cn,PROXY
+HOST-SUFFIX,hj-dog.com,PROXY
+HOST-SUFFIX,jyjqdn.cn,PROXY
+HOST-SUFFIX,lccnxn.cn,PROXY
+HOST-SUFFIX,ljnvb.cn,PROXY
+HOST-SUFFIX,lzcmm9x.cn,PROXY
+HOST-SUFFIX,maozhuar.cn,PROXY
+HOST-SUFFIX,maozhuar.com,PROXY
+HOST-SUFFIX,maozhuar.com.cn,PROXY
+HOST-SUFFIX,shsyfzq.cn,PROXY
+HOST-SUFFIX,smmdn.cn,PROXY
+HOST-SUFFIX,sylqmn.cn,PROXY
+HOST-SUFFIX,xcmy0.cn,PROXY
+HOST-SUFFIX,xuanyaodang.cn,PROXY
+HOST-SUFFIX,xuanyaodang.com,PROXY
+HOST-SUFFIX,xuanyaodang.net,PROXY
+HOST-SUFFIX,yblxyp.cn,PROXY
+HOST-SUFFIX,youmengchuangxiang.com,PROXY

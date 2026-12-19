@@ -1,0 +1,8 @@
+# YiZhiBo
+# Source: blackmatrix7/ios_rule_script rule/Loon/YiZhiBo/YiZhiBo.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,hifengli.com,PROXY
+HOST-SUFFIX,liexiulive.com,PROXY
+HOST-SUFFIX,sndks.com,PROXY
+HOST-SUFFIX,yizhibo.com,PROXY
+HOST-SUFFIX,yzbo.tv,PROXY

@@ -1,0 +1,9 @@
+# Oreilly
+# Source: blackmatrix7/ios_rule_script rule/Loon/Oreilly/Oreilly.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,oreil.ly,PROXY
+  - DOMAIN-SUFFIX,oreilly.com,PROXY
+  - DOMAIN-SUFFIX,oreilly.com.cn,PROXY
+  - DOMAIN-SUFFIX,oreilly.review,PROXY
+  - DOMAIN-SUFFIX,oreillystatic.com,PROXY
+  - DOMAIN-SUFFIX,orl.ly,PROXY

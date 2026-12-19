@@ -1,0 +1,12 @@
+# OuPeng
+# Source: blackmatrix7/ios_rule_script rule/Loon/OuPeng/OuPeng.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,adbxb.cn,PROXY
+HOST-SUFFIX,adbxb.com,PROXY
+HOST-SUFFIX,opfed.com,PROXY
+HOST-SUFFIX,opthink.cn,PROXY
+HOST-SUFFIX,oupeng.com,PROXY
+HOST-SUFFIX,oupeng.net.cn,PROXY
+HOST-SUFFIX,oupeng9.com,PROXY
+HOST-SUFFIX,oupengcloud.cn,PROXY
+HOST-SUFFIX,oupengcloud.net,PROXY

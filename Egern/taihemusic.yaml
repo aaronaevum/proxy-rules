@@ -1,0 +1,12 @@
+# TaiheMusic
+# Source: blackmatrix7/ios_rule_script rule/Loon/TaiheMusic/TaiheMusic.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,91q.com,PROXY
+  - DOMAIN-SUFFIX,dmhmusic.com,PROXY
+  - DOMAIN-SUFFIX,qianqian.com,PROXY
+  - DOMAIN-SUFFIX,submusic.cn,PROXY
+  - DOMAIN-SUFFIX,taihe.com,PROXY
+  - DOMAIN-SUFFIX,ttplayer.com,PROXY
+  - DOMAIN-SUFFIX,youyou.com,PROXY
+  - DOMAIN-SUFFIX,youyou001.com,PROXY
+# Dropped (Egern rule has no USER-AGENT type): USER-AGENT,baiduyinyue

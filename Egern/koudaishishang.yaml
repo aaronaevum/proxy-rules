@@ -1,0 +1,25 @@
+# KouDaiShiShang
+# Source: blackmatrix7/ios_rule_script rule/Loon/KouDaiShiShang/KouDaiShiShang.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,91ruyu.com,PROXY
+  - DOMAIN-SUFFIX,bibikan.cn,PROXY
+  - DOMAIN-SUFFIX,fang.xin,PROXY
+  - DOMAIN-SUFFIX,fangxin.com,PROXY
+  - DOMAIN-SUFFIX,geili.cn,PROXY
+  - DOMAIN-SUFFIX,geilicdn.com,PROXY
+  - DOMAIN-SUFFIX,kou6ai.cn,PROXY
+  - DOMAIN-SUFFIX,koudai.cn,PROXY
+  - DOMAIN-SUFFIX,koudai.com,PROXY
+  - DOMAIN-SUFFIX,v5.cc,PROXY
+  - DOMAIN-SUFFIX,vdian.com,PROXY
+  - DOMAIN-SUFFIX,wdfangyi.com,PROXY
+  - DOMAIN-SUFFIX,weidian-inc.com,PROXY
+  - DOMAIN-SUFFIX,weidian.cc,PROXY
+  - DOMAIN-SUFFIX,weidian.cn,PROXY
+  - DOMAIN-SUFFIX,weidian.com,PROXY
+  - DOMAIN-SUFFIX,weidianfans.com,PROXY
+  - DOMAIN-SUFFIX,xihuan.com.cn,PROXY
+  - DOMAIN-SUFFIX,youshop01.com,PROXY
+  - DOMAIN-SUFFIX,youshop02.com,PROXY
+  - DOMAIN-SUFFIX,youshop03.com,PROXY
+  - DOMAIN-SUFFIX,youshop04.com,PROXY

@@ -1,0 +1,19 @@
+# XianYu
+# Source: blackmatrix7/ios_rule_script rule/Loon/XianYu/XianYu.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,ewqcxz.com,PROXY
+  - DOMAIN-SUFFIX,hjkhjkl.com,PROXY
+  - DOMAIN-SUFFIX,iopiopl.com,PROXY
+  - DOMAIN-SUFFIX,lkjujm.com,PROXY
+  - DOMAIN-SUFFIX,mnbvdfg.com,PROXY
+  - DOMAIN-SUFFIX,nfmrtfv.com,PROXY
+  - DOMAIN-SUFFIX,poiuytw.com,PROXY
+  - DOMAIN-SUFFIX,qazasd.com,PROXY
+  - DOMAIN-SUFFIX,redfcv.com,PROXY
+  - DOMAIN-SUFFIX,svfrrg.com,PROXY
+  - DOMAIN-SUFFIX,tfgvb.com,PROXY
+  - DOMAIN-SUFFIX,uyhjnm.com,PROXY
+  - DOMAIN-SUFFIX,vbmnmy.com,PROXY
+  - DOMAIN-SUFFIX,wsxsdf.com,PROXY
+  - DOMAIN-SUFFIX,xcbbtf.com,PROXY
+  - DOMAIN-SUFFIX,xianyu.mobi,PROXY

@@ -1,0 +1,8 @@
+# 8btc
+# Source: blackmatrix7/ios_rule_script rule/Loon/8btc/8btc.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,8btc.com,PROXY
+HOST-SUFFIX,bystack.com,PROXY
+HOST-SUFFIX,chainnode.com,PROXY
+HOST-SUFFIX,matpool.com,PROXY
+HOST-SUFFIX,matpool.net,PROXY

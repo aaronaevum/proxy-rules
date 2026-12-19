@@ -1,0 +1,30 @@
+# PrimeVideo
+# Source: blackmatrix7/ios_rule_script rule/Loon/AmazonPrimeVideo/AmazonPrimeVideo.list — checked 2026-11-27
+rules:
+  - DOMAIN,d1v5ir2lpwr8os.cloudfront.net,PROXY
+  - DOMAIN,d22qjgkvxw22r6.cloudfront.net,PROXY
+  - DOMAIN,d25xi40x97liuc.cloudfront.net,PROXY
+  - DOMAIN,d27xxe7juh1us6.cloudfront.net,PROXY
+  - DOMAIN,dmqdd6hw24ucf.cloudfront.net,PROXY
+  - DOMAIN-SUFFIX,aiv-cdn.net,PROXY
+  - DOMAIN-SUFFIX,aiv-delivery.net,PROXY
+  - DOMAIN-SUFFIX,amazonprimevideo.cn,PROXY
+  - DOMAIN-SUFFIX,amazonprimevideo.com.cn,PROXY
+  - DOMAIN-SUFFIX,amazonprimevideos.com,PROXY
+  - DOMAIN-SUFFIX,amazonvideo.cc,PROXY
+  - DOMAIN-SUFFIX,amazonvideo.com,PROXY
+  - DOMAIN-SUFFIX,atv-ps.amazon.com,PROXY
+  - DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net,PROXY
+  - DOMAIN-SUFFIX,fls-na.amazon.com,PROXY
+  - DOMAIN-SUFFIX,llnwd.net,PROXY
+  - DOMAIN-SUFFIX,media-amazon.com,PROXY
+  - DOMAIN-SUFFIX,prime-video.com,PROXY
+  - DOMAIN-SUFFIX,primevideo.cc,PROXY
+  - DOMAIN-SUFFIX,primevideo.com,PROXY
+  - DOMAIN-SUFFIX,primevideo.info,PROXY
+  - DOMAIN-SUFFIX,primevideo.org,PROXY
+  - DOMAIN-SUFFIX,primevideo.tv,PROXY
+  - DOMAIN-SUFFIX,pv-cdn.net,PROXY
+  - DOMAIN-KEYWORD,avoddashs,PROXY
+# Dropped (Egern rule has no USER-AGENT type): USER-AGENT,InstantVideo.US*
+# Dropped (Egern rule has no USER-AGENT type): USER-AGENT,Prime%20Video*

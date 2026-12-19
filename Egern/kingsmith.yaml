@@ -1,0 +1,7 @@
+# KingSmith
+# Source: blackmatrix7/ios_rule_script rule/Loon/KingSmith/KingSmith.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,kingsmith.cn,PROXY
+  - DOMAIN-SUFFIX,kingsmith.com.cn,PROXY
+  - DOMAIN-SUFFIX,walkingpad.cn,PROXY
+  - DOMAIN-SUFFIX,walkingpad.com,PROXY

@@ -1,0 +1,8 @@
+# AMP
+# Source: blackmatrix7/ios_rule_script rule/Loon/AMP/AMP.list — checked 2026-11-27
+rules:
+  - DOMAIN,amp.akamaized.net,PROXY
+  - DOMAIN-SUFFIX,amp.dev,PROXY
+  - DOMAIN-SUFFIX,ampproject.com,PROXY
+  - DOMAIN-SUFFIX,ampproject.net,PROXY
+  - DOMAIN-SUFFIX,ampproject.org,PROXY

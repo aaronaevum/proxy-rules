@@ -1,0 +1,8 @@
+# CWSeed
+# Source: blackmatrix7/ios_rule_script rule/Loon/CWSeed/CWSeed.list — checked 2026-11-27
+rules:
+  - DOMAIN,cwtv-amd-akamai.akamaized.net,PROXY
+  - DOMAIN,edge.cwtv-vod-ext.top.comcast.net,PROXY
+  - DOMAIN-SUFFIX,cwseed.com,PROXY
+  - DOMAIN-SUFFIX,cwtv.com,PROXY
+  - DOMAIN-SUFFIX,thecwvideo.com,PROXY

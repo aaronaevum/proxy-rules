@@ -1,0 +1,32 @@
+# WanKaHuanJu
+# Source: blackmatrix7/ios_rule_script rule/Loon/WanKaHuanJu/WanKaHuanJu.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,daxianglingke.cn,PROXY
+  - DOMAIN-SUFFIX,daxianglingke.com,PROXY
+  - DOMAIN-SUFFIX,daxianglingke.com.cn,PROXY
+  - DOMAIN-SUFFIX,daxianglink.cn,PROXY
+  - DOMAIN-SUFFIX,daxianglink.com,PROXY
+  - DOMAIN-SUFFIX,daxianglink.com.cn,PROXY
+  - DOMAIN-SUFFIX,gdsa.com,PROXY
+  - DOMAIN-SUFFIX,gm825.cn,PROXY
+  - DOMAIN-SUFFIX,gm825.com,PROXY
+  - DOMAIN-SUFFIX,gm825.com.cn,PROXY
+  - DOMAIN-SUFFIX,gm825.net,PROXY
+  - DOMAIN-SUFFIX,hapjs.org,PROXY
+  - DOMAIN-SUFFIX,ita-alliance.com,PROXY
+  - DOMAIN-SUFFIX,itgsa.com,PROXY
+  - DOMAIN-SUFFIX,mhacn.cn,PROXY
+  - DOMAIN-SUFFIX,mhacn.com,PROXY
+  - DOMAIN-SUFFIX,mhacn.com.cn,PROXY
+  - DOMAIN-SUFFIX,mhacn.net,PROXY
+  - DOMAIN-SUFFIX,quickapp.cn,PROXY
+  - DOMAIN-SUFFIX,quickingdata.com,PROXY
+  - DOMAIN-SUFFIX,quicklyopen.com,PROXY
+  - DOMAIN-SUFFIX,shenyinhudong.cn,PROXY
+  - DOMAIN-SUFFIX,shenyinhudong.com,PROXY
+  - DOMAIN-SUFFIX,so-quick.cn,PROXY
+  - DOMAIN-SUFFIX,wankacn.cn,PROXY
+  - DOMAIN-SUFFIX,wankacn.com,PROXY
+  - DOMAIN-SUFFIX,wankacn.com.cn,PROXY
+  - DOMAIN-SUFFIX,wankacn.net,PROXY
+  - DOMAIN-SUFFIX,wankamall.com,PROXY

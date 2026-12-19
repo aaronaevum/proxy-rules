@@ -1,0 +1,23 @@
+# LeJu
+# Source: blackmatrix7/ios_rule_script rule/Loon/LeJu/LeJu.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,91leju.cn,PROXY
+  - DOMAIN-SUFFIX,91leju.com.cn,PROXY
+  - DOMAIN-SUFFIX,91leju.net,PROXY
+  - DOMAIN-SUFFIX,dichan.com,PROXY
+  - DOMAIN-SUFFIX,dichan.net,PROXY
+  - DOMAIN-SUFFIX,esfimg.com,PROXY
+  - DOMAIN-SUFFIX,fangdudu.com,PROXY
+  - DOMAIN-SUFFIX,houseimg.com,PROXY
+  - DOMAIN-SUFFIX,ileju.cn,PROXY
+  - DOMAIN-SUFFIX,ileju.com,PROXY
+  - DOMAIN-SUFFIX,jiajuimg.com,PROXY
+  - DOMAIN-SUFFIX,leju.cn,PROXY
+  - DOMAIN-SUFFIX,leju.com,PROXY
+  - DOMAIN-SUFFIX,ljimg.com,PROXY
+  - DOMAIN-SUFFIX,quanup.com,PROXY
+  - DOMAIN-SUFFIX,sousea.com,PROXY
+  - DOMAIN-SUFFIX,xhaiwai.com,PROXY
+  - DOMAIN-SUFFIX,xhwhouse.cn,PROXY
+  - DOMAIN-SUFFIX,xhwhouse.com,PROXY
+  - DOMAIN-SUFFIX,yiqisooimg.com,PROXY

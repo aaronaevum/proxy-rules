@@ -1,0 +1,14 @@
+# DaMai
+# Source: blackmatrix7/ios_rule_script rule/Loon/DaMai/DaMai.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,baotoo.com,PROXY
+  - DOMAIN-SUFFIX,damai.cn,PROXY
+  - DOMAIN-SUFFIX,damaicdn.cn,PROXY
+  - DOMAIN-SUFFIX,dmcdn.cn,PROXY
+  - DOMAIN-SUFFIX,jtwsm.cn,PROXY
+  - DOMAIN-SUFFIX,maikr.com,PROXY
+  - DOMAIN-SUFFIX,maitix.com,PROXY
+  - DOMAIN-SUFFIX,maitix.net,PROXY
+  - DOMAIN-SUFFIX,piao.com.cn,PROXY
+  - DOMAIN-SUFFIX,piaogroup.com,PROXY
+  - DOMAIN-SUFFIX,yanchupiaojia.com,PROXY

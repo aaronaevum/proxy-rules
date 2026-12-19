@@ -1,0 +1,6 @@
+# PotatoChat
+# Source: blackmatrix7/ios_rule_script rule/Loon/PotatoChat/PotatoChat.list — checked 2026-11-27
+# Note: upstream also ships a _Resolve variant with the identical rules (resolution enabled); not merged — it is an alternative, not additional rules.
+IP-CIDR,13.251.24.0/24,no-resolve
+IP-CIDR,13.251.41.0/24,no-resolve
+IP-CIDR,17.252.156.0/23,no-resolve

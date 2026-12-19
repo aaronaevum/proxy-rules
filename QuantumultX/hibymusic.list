@@ -1,0 +1,6 @@
+# HibyMusic
+# Source: blackmatrix7/ios_rule_script rule/Loon/HibyMusic/HibyMusic.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,hiby.cd,PROXY
+HOST-SUFFIX,hiby.com,PROXY
+HOST-SUFFIX,hibymusic.com,PROXY

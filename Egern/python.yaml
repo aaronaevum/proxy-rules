@@ -1,0 +1,9 @@
+# Python
+# Source: blackmatrix7/ios_rule_script rule/Loon/Python/Python.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,pycon.org,PROXY
+  - DOMAIN-SUFFIX,pypa.io,PROXY
+  - DOMAIN-SUFFIX,pypi.io,PROXY
+  - DOMAIN-SUFFIX,pypi.org,PROXY
+  - DOMAIN-SUFFIX,python.org,PROXY
+  - DOMAIN-SUFFIX,pythonhosted.org,PROXY

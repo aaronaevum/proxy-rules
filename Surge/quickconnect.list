@@ -1,0 +1,9 @@
+# QuickConnect
+# Source: blackmatrix7/ios_rule_script rule/Loon/QuickConnect/QuickConnect.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN,account.synology.com
+DOMAIN,global.quickconnect.cn
+DOMAIN,sns.synology.com
+DOMAIN-SUFFIX,download.synology.com
+DOMAIN-SUFFIX,quickconnect.com
+DOMAIN-SUFFIX,quickconnect.to

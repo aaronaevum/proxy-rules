@@ -1,0 +1,17 @@
+# SuiShiChuanMei
+# Source: blackmatrix7/ios_rule_script rule/Loon/SuiShiChuanMei/SuiShiChuanMei.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,91friend.com,PROXY
+  - DOMAIN-SUFFIX,adsit.cn,PROXY
+  - DOMAIN-SUFFIX,aojiamarly.com,PROXY
+  - DOMAIN-SUFFIX,ebaidutv.com,PROXY
+  - DOMAIN-SUFFIX,mipujia.cn,PROXY
+  - DOMAIN-SUFFIX,mipujia.com,PROXY
+  - DOMAIN-SUFFIX,mobhui.cn,PROXY
+  - DOMAIN-SUFFIX,mobhui.com,PROXY
+  - DOMAIN-SUFFIX,quyaoya.cn,PROXY
+  - DOMAIN-SUFFIX,quyaoya.com,PROXY
+  - DOMAIN-SUFFIX,smartsocial.cn,PROXY
+  - DOMAIN-SUFFIX,socialjia.com,PROXY
+  - DOMAIN-SUFFIX,socialpls.com,PROXY
+  - DOMAIN-SUFFIX,weibopie.com,PROXY

@@ -1,0 +1,6 @@
+# Anthropic
+# Source: blackmatrix7/ios_rule_script rule/Loon/Anthropic/Anthropic.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST,servd-anthropic-website.b-cdn.net,PROXY
+HOST-SUFFIX,anthropic.com,PROXY
+HOST-SUFFIX,claude.ai,PROXY

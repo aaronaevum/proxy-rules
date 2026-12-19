@@ -1,0 +1,11 @@
+# DianCeWangKe
+# Source: blackmatrix7/ios_rule_script rule/Loon/DianCeWangKe/DianCeWangKe.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,pgyer.cc,PROXY
+  - DOMAIN-SUFFIX,pgyer.com,PROXY
+  - DOMAIN-SUFFIX,pgyer.im,PROXY
+  - DOMAIN-SUFFIX,qcers.com,PROXY
+  - DOMAIN-SUFFIX,qcers.net,PROXY
+  - DOMAIN-SUFFIX,testin.im,PROXY
+  - DOMAIN-SUFFIX,tracup.com,PROXY
+  - DOMAIN-SUFFIX,xcxwo.com,PROXY

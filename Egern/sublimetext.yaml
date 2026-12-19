@@ -1,0 +1,7 @@
+# SublimeText
+# Source: blackmatrix7/ios_rule_script rule/Loon/SublimeText/SublimeText.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,packagecontrol.io,PROXY
+  - DOMAIN-SUFFIX,sublimehq.com,PROXY
+  - DOMAIN-SUFFIX,sublimemerge.com,PROXY
+  - DOMAIN-SUFFIX,sublimetext.com,PROXY

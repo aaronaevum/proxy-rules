@@ -1,0 +1,6 @@
+# CETV
+# Source: blackmatrix7/ios_rule_script rule/Loon/CETV/CETV.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,centv.cn,PROXY
+HOST-SUFFIX,centv.net.cn,PROXY
+HOST-SUFFIX,cetv.cn,PROXY

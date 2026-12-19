@@ -1,0 +1,5 @@
+# LivePerson
+# Source: blackmatrix7/ios_rule_script rule/Loon/LivePerson/LivePerson.list — checked 2026-11-27
+DOMAIN-SUFFIX,liveperson.com
+DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,lpsnmedia.net

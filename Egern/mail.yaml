@@ -1,0 +1,15 @@
+# Mail
+# Source: blackmatrix7/ios_rule_script rule/Loon/Mail/Mail.list — checked 2026-11-27
+rules:
+  - DOMAIN,apple.imap.mail.yahoo.com,PROXY
+  - DOMAIN,apple.smtp.mail.yahoo.com,PROXY
+  - DOMAIN,imap-mail.outlook.com,PROXY
+  - DOMAIN,imap.gmail.com,PROXY
+  - DOMAIN,outlook.office365.com,PROXY
+  - DOMAIN,pop.gmail.com,PROXY
+  - DOMAIN,smtp-mail.outlook.com,PROXY
+  - DOMAIN,smtp.gmail.com,PROXY
+  - DOMAIN,smtp.office365.com,PROXY
+  - DOMAIN-SUFFIX,imap.yandex.com,PROXY
+  - DOMAIN-SUFFIX,m.hotmail.com,PROXY
+  - DOMAIN-SUFFIX,smtp.yandex.com,PROXY

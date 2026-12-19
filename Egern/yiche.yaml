@@ -1,0 +1,8 @@
+# YiChe
+# Source: blackmatrix7/ios_rule_script rule/Loon/YiChe/YiChe.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,bitauto.com,PROXY
+  - DOMAIN-SUFFIX,bitautoimg.com,PROXY
+  - DOMAIN-SUFFIX,cheyisou.com,PROXY
+  - DOMAIN-SUFFIX,yccdn.com,PROXY
+  - DOMAIN-SUFFIX,yiche.com,PROXY

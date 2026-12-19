@@ -1,0 +1,20 @@
+# ZhongWeiShiJi
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhongWeiShiJi/ZhongWeiShiJi.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,afdvr.cc,PROXY
+HOST-SUFFIX,aiwei365.com.cn,PROXY
+HOST-SUFFIX,aiwei365.net.cn,PROXY
+HOST-SUFFIX,cloudsee.com,PROXY
+HOST-SUFFIX,cloudsee.net,PROXY
+HOST-SUFFIX,cloudseetech.com,PROXY
+HOST-SUFFIX,jovcloud.com,PROXY
+HOST-SUFFIX,jovetech.cn,PROXY
+HOST-SUFFIX,jovetech.com,PROXY
+HOST-SUFFIX,jovision.cn,PROXY
+HOST-SUFFIX,jovision.com,PROXY
+HOST-SUFFIX,jovisionai.com,PROXY
+HOST-SUFFIX,jovmall.com,PROXY
+HOST-SUFFIX,nvsip.com,PROXY
+HOST-SUFFIX,soovvi.com,PROXY
+HOST-SUFFIX,sunywo.com,PROXY
+HOST-SUFFIX,xunvision.com,PROXY

@@ -1,0 +1,35 @@
+# YunFanJiaSu
+# Source: blackmatrix7/ios_rule_script rule/Loon/YunFanJiaSu/YunFanJiaSu.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,cdndns2.cn,PROXY
+  - DOMAIN-SUFFIX,cdndns2.net,PROXY
+  - DOMAIN-SUFFIX,cdnnodedns.cn,PROXY
+  - DOMAIN-SUFFIX,mogecloud.cn,PROXY
+  - DOMAIN-SUFFIX,mogecloud.com,PROXY
+  - DOMAIN-SUFFIX,mogecloud.net,PROXY
+  - DOMAIN-SUFFIX,mogengyun.cn,PROXY
+  - DOMAIN-SUFFIX,mogengyun.com,PROXY
+  - DOMAIN-SUFFIX,mogengyun.net,PROXY
+  - DOMAIN-SUFFIX,wertalk.com,PROXY
+  - DOMAIN-SUFFIX,yfcache.cn,PROXY
+  - DOMAIN-SUFFIX,yfcache.com,PROXY
+  - DOMAIN-SUFFIX,yfcalc.com,PROXY
+  - DOMAIN-SUFFIX,yfcdn.cn,PROXY
+  - DOMAIN-SUFFIX,yfcdn.net,PROXY
+  - DOMAIN-SUFFIX,yfcloud.com,PROXY
+  - DOMAIN-SUFFIX,yfcloud.io,PROXY
+  - DOMAIN-SUFFIX,yfcloud.work,PROXY
+  - DOMAIN-SUFFIX,yfdns.cn,PROXY
+  - DOMAIN-SUFFIX,yfdns.net,PROXY
+  - DOMAIN-SUFFIX,yfdts.net,PROXY
+  - DOMAIN-SUFFIX,yflive.cn,PROXY
+  - DOMAIN-SUFFIX,yflive.net,PROXY
+  - DOMAIN-SUFFIX,yfp2p.net,PROXY
+  - DOMAIN-SUFFIX,yfscdn.com,PROXY
+  - DOMAIN-SUFFIX,yfscdn.net,PROXY
+  - DOMAIN-SUFFIX,yunfancdn.cn,PROXY
+  - DOMAIN-SUFFIX,yunfancdn.com,PROXY
+  - DOMAIN-SUFFIX,yunfancdn.com.cn,PROXY
+  - DOMAIN-SUFFIX,yunfancdn.net,PROXY
+  - DOMAIN-SUFFIX,yunfandns.cn,PROXY
+  - DOMAIN-SUFFIX,yunfandns.com,PROXY

@@ -1,0 +1,6 @@
+# Dood
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dood/Dood.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,dood.so,PROXY
+  - DOMAIN-SUFFIX,dood.video,PROXY
+  - DOMAIN-SUFFIX,doodcdn.com,PROXY

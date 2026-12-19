@@ -1,0 +1,8 @@
+# Buypass
+# Source: blackmatrix7/ios_rule_script rule/Loon/Buypass/Buypass.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,buypass-ssl.com,PROXY
+HOST-SUFFIX,buypass.com,PROXY
+HOST-SUFFIX,buypass.no,PROXY
+HOST-SUFFIX,buypass.se,PROXY
+HOST-SUFFIX,minid.no,PROXY

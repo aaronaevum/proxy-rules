@@ -1,0 +1,5 @@
+# Aerogard
+# Source: blackmatrix7/ios_rule_script rule/Loon/Aerogard/Aerogard.list — checked 2026-11-27
+DOMAIN-SUFFIX,aerogard.com.au
+DOMAIN-SUFFIX,aerogard.com.cn
+DOMAIN-SUFFIX,aerogardcn.com

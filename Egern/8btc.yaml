@@ -1,0 +1,8 @@
+# 8btc
+# Source: blackmatrix7/ios_rule_script rule/Loon/8btc/8btc.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,8btc.com,PROXY
+  - DOMAIN-SUFFIX,bystack.com,PROXY
+  - DOMAIN-SUFFIX,chainnode.com,PROXY
+  - DOMAIN-SUFFIX,matpool.com,PROXY
+  - DOMAIN-SUFFIX,matpool.net,PROXY

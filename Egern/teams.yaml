@@ -1,0 +1,7 @@
+# Teams
+# Source: blackmatrix7/ios_rule_script rule/Loon/Teams/Teams.list — checked 2026-11-27
+rules:
+  - DOMAIN,teams.events.data.microsoft.com,PROXY
+  - DOMAIN-SUFFIX,teams.cdn.live.net,PROXY
+  - DOMAIN-SUFFIX,teams.live.com,PROXY
+  - DOMAIN-SUFFIX,teams.microsoft.com,PROXY

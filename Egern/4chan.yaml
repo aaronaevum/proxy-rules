@@ -1,0 +1,6 @@
+# 4chan
+# Source: blackmatrix7/ios_rule_script rule/Loon/4chan/4chan.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,4cdn.org,PROXY
+  - DOMAIN-SUFFIX,4chan.org,PROXY
+  - DOMAIN-SUFFIX,4channel.org,PROXY

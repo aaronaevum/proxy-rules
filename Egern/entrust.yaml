@@ -1,0 +1,10 @@
+# Entrust
+# Source: blackmatrix7/ios_rule_script rule/Loon/Entrust/Entrust.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,affirmtrust.com,PROXY
+  - DOMAIN-SUFFIX,atos.net,PROXY
+  - DOMAIN-SUFFIX,certificat2.com,PROXY
+  - DOMAIN-SUFFIX,entrust.net,PROXY
+  - DOMAIN-SUFFIX,entrustdatacard.com,PROXY
+  - DOMAIN-SUFFIX,myatos.net,PROXY
+  - DOMAIN-SUFFIX,trendmicro.com,PROXY

@@ -1,0 +1,12 @@
+# GaoDe
+# Source: blackmatrix7/ios_rule_script rule/Loon/GaoDe/GaoDe.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,a-map.cn,PROXY
+  - DOMAIN-SUFFIX,a-map.co,PROXY
+  - DOMAIN-SUFFIX,a-map.link,PROXY
+  - DOMAIN-SUFFIX,a-map.vip,PROXY
+  - DOMAIN-SUFFIX,amap.com,PROXY
+  - DOMAIN-SUFFIX,amapauto.com,PROXY
+  - DOMAIN-SUFFIX,anav.com,PROXY
+  - DOMAIN-SUFFIX,autonavi.com,PROXY
+  - DOMAIN-SUFFIX,gaode.com,PROXY

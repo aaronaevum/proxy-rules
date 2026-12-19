@@ -1,0 +1,32 @@
+# WanKaHuanJu
+# Source: blackmatrix7/ios_rule_script rule/Loon/WanKaHuanJu/WanKaHuanJu.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,daxianglingke.cn,PROXY
+HOST-SUFFIX,daxianglingke.com,PROXY
+HOST-SUFFIX,daxianglingke.com.cn,PROXY
+HOST-SUFFIX,daxianglink.cn,PROXY
+HOST-SUFFIX,daxianglink.com,PROXY
+HOST-SUFFIX,daxianglink.com.cn,PROXY
+HOST-SUFFIX,gdsa.com,PROXY
+HOST-SUFFIX,gm825.cn,PROXY
+HOST-SUFFIX,gm825.com,PROXY
+HOST-SUFFIX,gm825.com.cn,PROXY
+HOST-SUFFIX,gm825.net,PROXY
+HOST-SUFFIX,hapjs.org,PROXY
+HOST-SUFFIX,ita-alliance.com,PROXY
+HOST-SUFFIX,itgsa.com,PROXY
+HOST-SUFFIX,mhacn.cn,PROXY
+HOST-SUFFIX,mhacn.com,PROXY
+HOST-SUFFIX,mhacn.com.cn,PROXY
+HOST-SUFFIX,mhacn.net,PROXY
+HOST-SUFFIX,quickapp.cn,PROXY
+HOST-SUFFIX,quickingdata.com,PROXY
+HOST-SUFFIX,quicklyopen.com,PROXY
+HOST-SUFFIX,shenyinhudong.cn,PROXY
+HOST-SUFFIX,shenyinhudong.com,PROXY
+HOST-SUFFIX,so-quick.cn,PROXY
+HOST-SUFFIX,wankacn.cn,PROXY
+HOST-SUFFIX,wankacn.com,PROXY
+HOST-SUFFIX,wankacn.com.cn,PROXY
+HOST-SUFFIX,wankacn.net,PROXY
+HOST-SUFFIX,wankamall.com,PROXY

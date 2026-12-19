@@ -1,0 +1,17 @@
+# SuiShiChuanMei
+# Source: blackmatrix7/ios_rule_script rule/Loon/SuiShiChuanMei/SuiShiChuanMei.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,91friend.com,PROXY
+HOST-SUFFIX,adsit.cn,PROXY
+HOST-SUFFIX,aojiamarly.com,PROXY
+HOST-SUFFIX,ebaidutv.com,PROXY
+HOST-SUFFIX,mipujia.cn,PROXY
+HOST-SUFFIX,mipujia.com,PROXY
+HOST-SUFFIX,mobhui.cn,PROXY
+HOST-SUFFIX,mobhui.com,PROXY
+HOST-SUFFIX,quyaoya.cn,PROXY
+HOST-SUFFIX,quyaoya.com,PROXY
+HOST-SUFFIX,smartsocial.cn,PROXY
+HOST-SUFFIX,socialjia.com,PROXY
+HOST-SUFFIX,socialpls.com,PROXY
+HOST-SUFFIX,weibopie.com,PROXY

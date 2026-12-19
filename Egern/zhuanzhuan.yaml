@@ -1,0 +1,7 @@
+# ZhuanZhuan
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhuanZhuan/ZhuanZhuan.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,zhuan-zhuan.cn,PROXY
+  - DOMAIN-SUFFIX,zhuancorp.com,PROXY
+  - DOMAIN-SUFFIX,zhuanspirit.com,PROXY
+  - DOMAIN-SUFFIX,zhuanzhuan.com,PROXY

@@ -1,0 +1,10 @@
+# Sectigo
+# Source: blackmatrix7/ios_rule_script rule/Loon/Sectigo/Sectigo.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,enterprisessl.com,PROXY
+  - DOMAIN-SUFFIX,hackerguardian.com,PROXY
+  - DOMAIN-SUFFIX,instantssl.com,PROXY
+  - DOMAIN-SUFFIX,optimumssl.com,PROXY
+  - DOMAIN-SUFFIX,positivessl.com,PROXY
+  - DOMAIN-SUFFIX,sectigo.com,PROXY
+  - DOMAIN-SUFFIX,usertrust.com,PROXY

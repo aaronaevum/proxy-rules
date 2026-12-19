@@ -1,0 +1,11 @@
+# ZhiYunZhong
+# Source: blackmatrix7/ios_rule_script rule/Loon/ZhiYunZhong/ZhiYunZhong.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,2taobao2jd.com,PROXY
+HOST-SUFFIX,appgrub.com,PROXY
+HOST-SUFFIX,cloudau.cn,PROXY
+HOST-SUFFIX,iappad.com,PROXY
+HOST-SUFFIX,iapprank.com,PROXY
+HOST-SUFFIX,igo52.com,PROXY
+HOST-SUFFIX,optaim.cn,PROXY
+HOST-SUFFIX,optaim.com,PROXY

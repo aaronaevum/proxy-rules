@@ -1,0 +1,20 @@
+# LuDaShi
+# Source: blackmatrix7/ios_rule_script rule/Loon/LuDaShi/LuDaShi.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,birdpaper.cn,PROXY
+HOST-SUFFIX,dualspace.com,PROXY
+HOST-SUFFIX,dualspacetech.com,PROXY
+HOST-SUFFIX,easyclean.fun,PROXY
+HOST-SUFFIX,kejids.cn,PROXY
+HOST-SUFFIX,kejids.com,PROXY
+HOST-SUFFIX,ludan.cn,PROXY
+HOST-SUFFIX,ludashi.cn,PROXY
+HOST-SUFFIX,ludashi.com,PROXY
+HOST-SUFFIX,monidashi.cn,PROXY
+HOST-SUFFIX,monidashi.com.cn,PROXY
+HOST-SUFFIX,superlitetech.com,PROXY
+HOST-SUFFIX,taojike.cn,PROXY
+HOST-SUFFIX,xiaoluerhuo.com,PROXY
+HOST-SUFFIX,xiaoluhaohuo.com,PROXY
+HOST-SUFFIX,xiaoluyouxuan.com,PROXY
+HOST-SUFFIX,youhua.com,PROXY

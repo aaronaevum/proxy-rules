@@ -1,0 +1,5 @@
+# Scaleflex
+# Source: blackmatrix7/ios_rule_script rule/Loon/Scaleflex/Scaleflex.list — checked 2026-11-27
+DOMAIN-SUFFIX,cloudimage.io
+DOMAIN-SUFFIX,cloudimg.io
+DOMAIN-SUFFIX,scaleflex.com

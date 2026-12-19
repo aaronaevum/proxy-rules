@@ -1,0 +1,46 @@
+# CAS
+# Source: blackmatrix7/ios_rule_script rule/Loon/CAS/CAS.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,acas.ac.cn,PROXY
+  - DOMAIN-SUFFIX,agklab.cn,PROXY
+  - DOMAIN-SUFFIX,berlin8.org,PROXY
+  - DOMAIN-SUFFIX,biotech.ac.cn,PROXY
+  - DOMAIN-SUFFIX,chinaxiv.cn,PROXY
+  - DOMAIN-SUFFIX,chinaxiv.com,PROXY
+  - DOMAIN-SUFFIX,chinaxiv.net,PROXY
+  - DOMAIN-SUFFIX,chinaxiv.org,PROXY
+  - DOMAIN-SUFFIX,cjstp.cn,PROXY
+  - DOMAIN-SUFFIX,cnegov.com,PROXY
+  - DOMAIN-SUFFIX,cnegov.org,PROXY
+  - DOMAIN-SUFFIX,cscd.ac.cn,PROXY
+  - DOMAIN-SUFFIX,csci.ac.cn,PROXY
+  - DOMAIN-SUFFIX,csci.net.cn,PROXY
+  - DOMAIN-SUFFIX,csdl.ac.cn,PROXY
+  - DOMAIN-SUFFIX,csdl.net.cn,PROXY
+  - DOMAIN-SUFFIX,csdl.org.cn,PROXY
+  - DOMAIN-SUFFIX,dataintelligence.ac.cn,PROXY
+  - DOMAIN-SUFFIX,grc-oa.org.cn,PROXY
+  - DOMAIN-SUFFIX,hitech.ac.cn,PROXY
+  - DOMAIN-SUFFIX,iauthor.ac.cn,PROXY
+  - DOMAIN-SUFFIX,iauthor.cn,PROXY
+  - DOMAIN-SUFFIX,infotech.ac.cn,PROXY
+  - DOMAIN-SUFFIX,ipres2020.cn,PROXY
+  - DOMAIN-SUFFIX,jdis.org,PROXY
+  - DOMAIN-SUFFIX,las.ac.cn,PROXY
+  - DOMAIN-SUFFIX,lis.ac.cn,PROXY
+  - DOMAIN-SUFFIX,lndx.ac.cn,PROXY
+  - DOMAIN-SUFFIX,modernization.ac.cn,PROXY
+  - DOMAIN-SUFFIX,museum.ac.cn,PROXY
+  - DOMAIN-SUFFIX,ndpp.ac.cn,PROXY
+  - DOMAIN-SUFFIX,nsl.ac.cn,PROXY
+  - DOMAIN-SUFFIX,open-search.org,PROXY
+  - DOMAIN-SUFFIX,openinnovation.cn,PROXY
+  - DOMAIN-SUFFIX,openinnoviation.cn,PROXY
+  - DOMAIN-SUFFIX,progchem.ac.cn,PROXY
+  - DOMAIN-SUFFIX,sciencechina.ac.cn,PROXY
+  - DOMAIN-SUFFIX,sciencechina.cn,PROXY
+  - DOMAIN-SUFFIX,sciencechina.net.cn,PROXY
+  - DOMAIN-SUFFIX,sciencechina.org.cn,PROXY
+  - DOMAIN-SUFFIX,sciencefocus.ac.cn,PROXY
+  - DOMAIN-SUFFIX,stmjsociety.com,PROXY
+  - DOMAIN-SUFFIX,stpaper.cn,PROXY

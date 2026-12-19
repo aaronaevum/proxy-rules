@@ -1,0 +1,14 @@
+# GuiGuDongLi
+# Source: blackmatrix7/ios_rule_script rule/Loon/GuiGuDongLi/GuiGuDongLi.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,ciweekforum.com,PROXY
+HOST-SUFFIX,enet.com.cn,PROXY
+HOST-SUFFIX,enet16.cn,PROXY
+HOST-SUFFIX,enet16.com,PROXY
+HOST-SUFFIX,enet16.com.cn,PROXY
+HOST-SUFFIX,enet16.net,PROXY
+HOST-SUFFIX,enet369.com,PROXY
+HOST-SUFFIX,ezhu.cn,PROXY
+HOST-SUFFIX,ezhu.com,PROXY
+HOST-SUFFIX,mydor.com,PROXY
+HOST-SUFFIX,xingzhiheyi.com,PROXY

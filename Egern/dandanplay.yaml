@@ -1,0 +1,6 @@
+# Dandanplay
+# Source: blackmatrix7/ios_rule_script rule/Loon/Dandanplay/Dandanplay.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,acplay.net,PROXY
+  - DOMAIN-SUFFIX,dandanplay.com,PROXY
+  - DOMAIN-SUFFIX,dandanplayer.com,PROXY

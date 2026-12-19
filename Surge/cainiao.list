@@ -1,0 +1,12 @@
+# CaiNiao
+# Source: blackmatrix7/ios_rule_script rule/Loon/CaiNiao/CaiNiao.list — checked 2026-11-27
+# Note: Surge format — IP-CIDR/IP-ASN lines have no ,no-resolve suffix.
+DOMAIN-SUFFIX,56che.com
+DOMAIN-SUFFIX,cainiao-inc.cn
+DOMAIN-SUFFIX,cainiao-inc.com
+DOMAIN-SUFFIX,cainiao-inc.net
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,cainiao.com.cn
+DOMAIN-SUFFIX,cainiaoyizhan.com
+DOMAIN-SUFFIX,guoguo-app.com
+DOMAIN-SUFFIX,xiaog.xyz

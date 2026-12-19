@@ -1,0 +1,15 @@
+# Manorama
+# Source: blackmatrix7/ios_rule_script rule/Loon/Manorama/Manorama.list — checked 2026-11-27
+rules:
+  - DOMAIN-SUFFIX,malayalamanorama.com,PROXY
+  - DOMAIN-SUFFIX,manorama.com,PROXY
+  - DOMAIN-SUFFIX,manoramanews.com,PROXY
+  - DOMAIN-SUFFIX,manoramaonline.com,PROXY
+  - DOMAIN-SUFFIX,manoramayearbook.in,PROXY
+  - DOMAIN-SUFFIX,onmanorama.com,PROXY
+  - DOMAIN-SUFFIX,radiomango.fm,PROXY
+  - DOMAIN-SUFFIX,theman.in,PROXY
+  - DOMAIN-SUFFIX,theweek.in,PROXY
+  - DOMAIN-SUFFIX,vanitaonline.com,PROXY
+  - DOMAIN-SUFFIX,vanitha.in,PROXY
+  - DOMAIN-SUFFIX,vanithaveedu.com,PROXY

@@ -1,0 +1,13 @@
+# BaiFenDian
+# Source: blackmatrix7/ios_rule_script rule/Loon/BaiFenDian/BaiFenDian.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,baifendian.com,PROXY
+HOST-SUFFIX,bfdcdn.com,PROXY
+HOST-SUFFIX,bfdcloud.com,PROXY
+HOST-SUFFIX,blingoffice.com,PROXY
+HOST-SUFFIX,marimall.cn,PROXY
+HOST-SUFFIX,mediaforce.cn,PROXY
+HOST-SUFFIX,pdeepmatrix.com,PROXY
+HOST-SUFFIX,percent.cn,PROXY
+HOST-SUFFIX,pertalk.cn,PROXY
+HOST-SUFFIX,xworld.net.cn,PROXY

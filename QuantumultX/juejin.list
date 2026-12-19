@@ -1,0 +1,15 @@
+# JueJin
+# Source: blackmatrix7/ios_rule_script rule/Loon/JueJin/JueJin.list — checked 2026-11-27
+# Note: Quantumult X format — HOST-SUFFIX/HOST-KEYWORD/HOST, policy PROXY is a placeholder; change it to your own policy group name when subscribing.
+HOST-SUFFIX,b-gold-cdn.xitu.io,PROXY
+HOST-SUFFIX,juejin.im,PROXY
+HOST-SUFFIX,mirror-gold-cdn.xitu.io,PROXY
+HOST-SUFFIX,p1-juejin.byteimg.com,PROXY
+HOST-SUFFIX,p2-juejin.byteimg.com,PROXY
+HOST-SUFFIX,p3-juejin.byteimg.com,PROXY
+HOST-SUFFIX,p4-juejin.byteimg.com,PROXY
+HOST-SUFFIX,p5-juejin.byteimg.com,PROXY
+HOST-SUFFIX,p6-juejin.byteimg.com,PROXY
+HOST-SUFFIX,p7-juejin.byteimg.com,PROXY
+HOST-SUFFIX,p8-juejin.byteimg.com,PROXY
+HOST-SUFFIX,p9-juejin.byteimg.com,PROXY

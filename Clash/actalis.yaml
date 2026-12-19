@@ -1,0 +1,5 @@
+# Actalis
+# Source: blackmatrix7/ios_rule_script rule/Loon/Actalis/Actalis.list — checked 2026-11-27
+payload:
+  - DOMAIN-SUFFIX,actalis.com
+  - DOMAIN-SUFFIX,actalis.it
